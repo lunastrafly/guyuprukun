@@ -2,10 +2,24 @@
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeKCIEY8RdMNtZ7yCjma6KOou3aadQZOlNZWhIO-WRXw&s=10" group-title="LIMITED MOVIE", Migration
 https://stream.playcdn.de/playlist/7da8f136ee607fd6323e86b15ea5afe9/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJtU3K6dFAPTmeYD2QQamOMMmkjTrYK6NpfFHtYtxY7w&s=10" group-title="LIMITED MOVIE", The Lion King
+https://stream.dubbindo.site/uvideoweb/movie/The.Lion.King.1994.HS.720p.Dubbing.mp4
 #EXTINF:-1 tvg-logo="https://akcdn.detik.net.id/visual/2026/04/20/film-indonesia-402-rumah-sakit-angker-korea-2026-1776644708101_169.png?w=1200" group-title="LIMITED MOVIE",402 Rumah Sakit Angker Korea
 https://stream.dubbindo.site/upload/videos/2026/11/PBeuG4y29yn5MMBezMa1_15_d3581c7db9b031d3c702ca2d6592151e_video_360p_converted.mp4
 #EXTINF:-1 tvg-logo="https://static.promediateknologi.id/crop/0x0:0x0/1200x0/webp/photo/p1/560/2026/07/06/OFFICIALPOSTER1-IGFEED4x5_copy_3150x1806-1558099675.jpg" group-title="LIMITED MOVIE", Foufo
-https://stream.dubbindo.site/upload/videos/2026/12/v5yq4UcWz24GFbYSQcFX_01_611a1d031990ecd4048f710ee7d36dad_video_720p_converted.mp4
+https://stream.dubbindo.site/upload/videos/2026/12/v5yq4UcWz24GFbYSQcFX_01_611a1d031990ecd4048f710ee7d36dad_video_480p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJPvGmSctxTfMkMnA14rT8DHDivufaNsrrILGYPDSexkYolsOLWy7eEfyg&s=10" group-title="LIMITED MOVIE", Nobody Love Kay
+https://stream.dubbindo.site/upload/videos/2026/11/4shAWPvZw6WCHUHg8QUO_27_aecc424abcf912aa020405c96ab66bee_video_480p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXBwsgvidkW4idTA4s-weJlenlSm7I6O8ySh0SgX0MHQ&s=10" group-title="LIMITED MOVIE", Steven Universe: The Movie
+https://stream.dubbindo.site/upload/videos/2023/11/StevenUniverseTheMovie2019Dubbing_25_d9176a90592c47933009065f630a14fb_video_720p_converted.mp4
+#EXTINF:-1 tvg-logo="https://eu-images.contentstack.com/v3/assets/blt8770191dea35bccc/blt37acabf0ab0b3d75/64d34c18dd94ccc41a24e121/JungleBunchSales314.jpg" group-title="LIMITED MOVIE", The Jungle Bunch
+https://stream.dubbindo.site/uvideoweb/movie/The.Jungle.Bunch.2017.MyPlay.720p.Dubbing.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab9-9PbTtEINoIMBCE7CRaIWs1-LKxt4PGIhWN6IRpSUfbVqVaP1hBOA&s=10" group-title="LIMITED MOVIE", Foster's Movie: Destination Imagination
+https://stream.dubbindo.site/upload/videos/2025/01/iOD1WV9gRKh5mISdBjt2_25_4a795c05653cd8d4c45eed0e287dae0d_video_480p_converted.mp4
+
+
+
+
 =========================================
 <================>
 
@@ -350,6 +364,8 @@ https://stream.dubbindo.site/uvideoweb/movie/Frozen.2013.HS.720p.Dubbing.mp4
 https://stream.dubbindo.site/upload/videos/2025/12/rcLofC1L8d8BShO3UOMR_12_fa7fff873131e3e0a35240e20f89e832_video_360p_converted.mp4
 #EXTINF:-1 tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-750,q:75/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/IVPVodImages/IVP(STB_OTT_STV)_JWBCY_IVP_LAND_917x516_5327A_2025624_191357.jpg" group-title="SPECIAL MOVIES", Zathura: A Space Adventure (2005) - 
 https://stream.dubbindo.site/uvideoweb/movie/Zathura.A.Space.Adventure.2005.TV.720p.Dubbing.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf14j9l8Fw5QhltTCrJ0GeT6uGRvnpQ7iyfelyF9cvowues9g1iZKd3bnk&s=10" group-title="SPECIAL MOVIES", Penguins of Madagascar
+https://stream.dubbindo.site/upload/videos/2022/08/yQIv4ciXnFkHhdtnJm1F_25_21b125d40ab7551864d3b24bfc5dda71_video_720p_converted.mp4
 
 #EXTINF:-1 tvg-logo="https://statik.tempo.co/data/2024/03/05/id_1284981/1284981_720.jpg" group-title=" 🇮🇩 MOVIES", Kuyank
 https://stream.dubbindo.site/upload/videos/2026/10/vry4MQ6Ok4ENcPytJndT_22_665f8a427755d2fea26b66cccd68abad_video_720p_converted.mp4
