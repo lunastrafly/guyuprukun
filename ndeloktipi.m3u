@@ -241,6 +241,8 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951203/hls/playlist.m3u8?ads.xumo_c
 #EXTINF:-1 tvg-id="Foxsports1.us" group-title="LIVE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEpa9FwjMskBPIrhsH5OgTN9xfvyKqqFDsX07yt8vaOg&s=10",FS 1 
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd
 
+#EXTINF:-1 group-title="LIVE FOR YOU" tvg-name="FIFA+" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_KdabABsDymT6F9VC9m-4GvnDvEb1LuSSbmcuBmGbxQ&s=10",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7ymwX6Z3AOeTC3P1iCrppLcTnnEWSUy4U-S4zHyEaP1MqvsBlVFWV-VU&s=10" group-title="LIVE FOR YOU",HBO BOXING
@@ -457,6 +459,8 @@ http://50.7.233.114:8278/Assp3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 4
 http://50.7.233.114:8278/Assp4/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1twnb3vc3n56p1vfg0ulhlj6z0_image-header_pIt_1661948656000&quality=70" group-title="FHD PREMIUM",Milan TV FHD
+http://team-tv.co:81/milan/index.m3u8
 
 
 
