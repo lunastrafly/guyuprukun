@@ -2,6 +2,10 @@
 
 
 <================><================>
+#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://thumbor.prod.vidiocdn.com/utHf_OtkSfN2Y7rYBdIYUH6wGBM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg", MAKKAH - Saudi Quran TV (قناة القرآن الكريم)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+http://op-group1-swiftservesd-1.dens.tv/s/s28/index.m3u8
+
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 1
 http://aflaxtv.xyz:8080/live/F33848/cbd9779b/162138.ts
 
@@ -423,9 +427,30 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/kqftwsvd
 #KODIPROP:inputstream.adaptive.license_key=19fb8464136594ce0c66fe3589e88ef4:6a0efc4a82a1e087f093c3e5de3e2a3e
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash-sd/enc/ln7isfb6fz/out/v1/34c85840b67d46b990cf4e01fb16d24d/cenc-sd.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase
 
+<================>
 
+#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO HD
+http://50.7.233.114:8278/Hbo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO Family
+http://50.7.233.114:8278/Hbofamily/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO Hits
+http://50.7.233.114:8278/Hbohitshd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO Signature
+http://50.7.233.114:8278/Hbosignature/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/zsnA2VTKUZ3CExolay-SqxMB19W_z3ZJFKNt4vhOPtkm9uaoEwO0BSTZGMx27ZYQ7_J_4eJCMIk=s900-c-k-c0x00ffffff-no-rj" group-title="FHD PREMIUM" ,SPOTV 1
+http://50.7.233.114:8278/go_spotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/zsnA2VTKUZ3CExolay-SqxMB19W_z3ZJFKNt4vhOPtkm9uaoEwO0BSTZGMx27ZYQ7_J_4eJCMIk=s900-c-k-c0x00ffffff-no-rj" group-title="FHD PREMIUM" ,SPOTV 2
+http://50.7.233.114:8278/go_spotv2/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 1
+http://50.7.233.114:8278/Assp1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 2
+http://50.7.233.114:8278/Assp2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 3
+http://50.7.233.114:8278/Assp3/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 4
+http://50.7.233.114:8278/Assp4/playlist.m3u8
 
 
 
