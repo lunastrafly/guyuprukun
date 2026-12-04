@@ -3,8 +3,7 @@
 
 <================><================>
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://thumbor.prod.vidiocdn.com/utHf_OtkSfN2Y7rYBdIYUH6wGBM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg", MAKKAH - Saudi Quran TV (قناة القرآن الكريم)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-http://op-group1-swiftservesd-1.dens.tv/s/s28/index.m3u8
+http://50.7.233.114:8278/quran_mido/playlist.m3u8
 
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 1
 http://aflaxtv.xyz:8080/live/F33848/cbd9779b/162138.ts
@@ -223,7 +222,7 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7
 #EXTGRP:LIVE FOR YOU
 http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312824&extension=ts&play_token=3ouilCRXf9
 
-#EXTINF:-1 tvg-id="PlutoTVFishing.se@DK" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyz6cwq49sH0V84uluVvAPvuz7Sd6Df1ur4kkDo2Ztbw&s=10" group-title="LIVE FOR YOU;Sports", Fishing Pluto TV
+#EXTINF:-1 tvg-id="PlutoTVFishing.se@DK" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyz6cwq49sH0V84uluVvAPvuz7Sd6Df1ur4kkDo2Ztbw&s=10" group-title="LIVE FOR YOU", Fishing Pluto TV
 https://jmp2.uk/plu-619e1874e0d3a7000729a036.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
@@ -437,6 +436,12 @@ http://50.7.233.114:8278/Hbofamily/playlist.m3u8
 http://50.7.233.114:8278/Hbohitshd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO Signature
 http://50.7.233.114:8278/Hbosignature/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://deadline.com/wp-content/uploads/2016/12/cinemax-logo-e1523031626161.jpg?w=418" group-title="FHD PREMIUM" ,Cinemax
+http://50.7.233.114:8278/Cinemax/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/kpW60HGA7NI/maxresdefault.jpg" group-title="FHD PREMIUM" ,Boo
+http://50.7.233.114:8278/Boo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k36YvaWAKB6GwaY0X4K37g9xC7JjdgPo6eKPsF1hnHr04=s900-c-k-c0x00ffffff-no-rj" group-title="FHD PREMIUM" ,Music TV
+http://50.7.233.114:8278/MusicTV/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/zsnA2VTKUZ3CExolay-SqxMB19W_z3ZJFKNt4vhOPtkm9uaoEwO0BSTZGMx27ZYQ7_J_4eJCMIk=s900-c-k-c0x00ffffff-no-rj" group-title="FHD PREMIUM" ,SPOTV 1
 http://50.7.233.114:8278/go_spotv/playlist.m3u8
