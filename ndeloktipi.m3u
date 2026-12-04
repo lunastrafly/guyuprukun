@@ -215,12 +215,12 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/wybgz0orr8/out/v1/2
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJlomYvAo4K-JrQrile37K1yZavP0_gUK0DakQ2E66Ew&s=10" group-title="LIVE FOR YOU", ND SPORT PREMIUM
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCfKXGVs_G3TbhdS0CmhsKwIlEUbFApW3nPV6tVEKpEw&s=10" group-title="LIVE FOR YOU", PREMIER LEAGUE FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/144542
-
 #EXTINF:-1 tvg-uid="b06d5186c9a546c7a36eaf8c143548e7" data-source="VietnamCH" tvg-logo="https://m.media-amazon.com/images/I/611NwkDJjOL.png",MUTV
 #EXTGRP:LIVE FOR YOU
 http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312824&extension=ts&play_token=3ouilCRXf9
+
+#EXTINF:-1 tvg-id="PlutoTVFishing.se@DK" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyz6cwq49sH0V84uluVvAPvuz7Sd6Df1ur4kkDo2Ztbw&s=10" group-title="LIVE FOR YOU;Sports", Fishing Pluto TV
+https://jmp2.uk/plu-619e1874e0d3a7000729a036.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
 #KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de 
