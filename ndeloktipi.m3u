@@ -279,12 +279,6 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?ads.xumo_c
 ##KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=121&type=drm
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://www.visionplus.id&referer=https://www.visionplus.id/&user-agent=Vision+/11.3.7 (4.2407240952) Vision+ (Linux;Android 11) ExoPlayerLib/2.19.1
-
-#KODIPROP:inputstream.adaptive.manifest_type=mpd 
-#KODIPROP:inputstream.adaptive.license_type=clearkey 
-#KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca 
-#EXTINF:-1 tvg-id="fancode1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBHZtb9kG4LqRfDFS_jn3zDtboo6GWgKHC3N0pu48thw&s=10" group-title="LIVE FOR YOU",FANCODE First
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd 
  
 ----------
 
@@ -481,6 +475,14 @@ http://50.7.233.114:8278/Assp4/playlist.m3u8
 #EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1twnb3vc3n56p1vfg0ulhlj6z0_image-header_pIt_1661948656000&quality=70" group-title="FHD PREMIUM",Milan TV FHD
 http://team-tv.co:81/milan/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxGSagdusBlVlwHq_Uwrl9N_Z7UL6qByMVd6qhJxSKuKlC7ku9QKe3uPM&s=10" group-title="FHD PREMIUM" ,Thrill
+http://50.7.233.114:8278/Thrill/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:75/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/274_144.png" group-title="FHD PREMIUM" ,tvN Movie
+http://50.7.233.114:8278/Tvnmovie/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk8d-AgAJzE9g9VuIH4vsuiKKQuXuiyS4qy1ZdjVRQTg&s=10" group-title="FHD PREMIUM" ,TvN
+http://50.7.233.114:8278/TVN/playlist.m3u8
 
 
 
