@@ -3,7 +3,7 @@
 
 <================><================>
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://thumbor.prod.vidiocdn.com/utHf_OtkSfN2Y7rYBdIYUH6wGBM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg", MAKKAH - Saudi Quran TV (قناة القرآن الكريم)
-http://50.7.233.114:8278/quran_mido/playlist.m3u8
+https://astatv.karaa.web.id/api/s/i10112.m3u8
 
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 1
 http://aflaxtv.xyz:8080/live/F33848/cbd9779b/162138.ts
@@ -443,47 +443,30 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash-sd/enc/ln7isfb6fz/out/v
 
 <================>
 
-#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO HD
-http://50.7.233.114:8278/Hbo/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO Family
-http://50.7.233.114:8278/Hbofamily/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO Hits
-http://50.7.233.114:8278/Hbohitshd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://decider.com/wp-content/uploads/2017/08/hbo-2.jpg?quality=75&strip=all&w=1200" group-title="FHD PREMIUM" ,HBO Signature
-http://50.7.233.114:8278/Hbosignature/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://deadline.com/wp-content/uploads/2016/12/cinemax-logo-e1523031626161.jpg?w=418" group-title="FHD PREMIUM" ,Cinemax
-http://50.7.233.114:8278/Cinemax/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/kpW60HGA7NI/maxresdefault.jpg" group-title="FHD PREMIUM" ,Boo
-http://50.7.233.114:8278/Boo/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k36YvaWAKB6GwaY0X4K37g9xC7JjdgPo6eKPsF1hnHr04=s900-c-k-c0x00ffffff-no-rj" group-title="FHD PREMIUM" ,Music TV
-http://50.7.233.114:8278/MusicTV/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="RELEASE" ,JTBC GOLF&SPORTS
+http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
 
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/zsnA2VTKUZ3CExolay-SqxMB19W_z3ZJFKNt4vhOPtkm9uaoEwO0BSTZGMx27ZYQ7_J_4eJCMIk=s900-c-k-c0x00ffffff-no-rj" group-title="FHD PREMIUM" ,SPOTV 1
-http://50.7.233.114:8278/go_spotv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/zsnA2VTKUZ3CExolay-SqxMB19W_z3ZJFKNt4vhOPtkm9uaoEwO0BSTZGMx27ZYQ7_J_4eJCMIk=s900-c-k-c0x00ffffff-no-rj" group-title="FHD PREMIUM" ,SPOTV 2
-http://50.7.233.114:8278/go_spotv2/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdbmOu_n2Q27XiB5sbNZB4w2S0aQ5PBhux7_gcOrX3rQ&s=10" group-title="央视" catchup="append" catchup-source="&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="RELEASE" ,CCTV5+体育赛事
+http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=4a3aa9b170f74b96ea1346765627f866&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261207063341&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=39.103.155.149&SecurityKey=20261207063341&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0e3d684af5fe94fb2f863c3a8908f0fa&ddCalcu=a0fev03afdx86a08948aaf35cf3e6984ff2b&sv=10004&ct=android
+#EXTINF:-1 tvg-id="CCTV5体育" tvg-name="CCTV5体育" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqgMD40TV7mNQZvLMWSNfl--dqili_QyLluoCSEqo9rg&s=10" group-title="央视" catchup="append" catchup-source="&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="RELEASE" ,CCTV5体育
+http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=675834a91b330971174611ad493c61de&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261207063339&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261207063339&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=553b8d72ed76bc95032c36ce8158b3fa&ddCalcu=a5f5v33abbw88a5d1782eecd6736cb2c3905&sv=10004&ct=android
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 1
-http://50.7.233.114:8278/Assp1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 2
-http://50.7.233.114:8278/Assp2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 3
-http://50.7.233.114:8278/Assp3/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfGeKDoJhPn7MSQRJx0sUw2SbSAbKGpMi1QKBOSNM7g&s=10" group-title="FHD PREMIUM" ,Supersports 4
-http://50.7.233.114:8278/Assp4/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1twnb3vc3n56p1vfg0ulhlj6z0_image-header_pIt_1661948656000&quality=70" group-title="FHD PREMIUM",Milan TV FHD
-http://team-tv.co:81/milan/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxGSagdusBlVlwHq_Uwrl9N_Z7UL6qByMVd6qhJxSKuKlC7ku9QKe3uPM&s=10" group-title="FHD PREMIUM" ,Thrill
-http://50.7.233.114:8278/Thrill/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:75/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/274_144.png" group-title="FHD PREMIUM" ,tvN Movie
-http://50.7.233.114:8278/Tvnmovie/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk8d-AgAJzE9g9VuIH4vsuiKKQuXuiyS4qy1ZdjVRQTg&s=10" group-title="FHD PREMIUM" ,TvN
-http://50.7.233.114:8278/TVN/playlist.m3u8
+#EXTINF:-1 tvg-id="MusicInformationChannel.id@SD" tvg-logo="https://encrypted-tbn2.gstatic.com/faviconV2?url=https://mic-indo.com&client=VFE&size=64&type=FAVICON&fallback_opts=TYPE,SIZE,URL&nfrp=2" http-referrer="https://mic-indo.com/live" group-title="RELEASE",Music Information Channel (720p)
+https://mic.siar.us/mic/live/mic.m3u8
 
 
 
-<================>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
