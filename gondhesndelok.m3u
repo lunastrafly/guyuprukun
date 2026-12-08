@@ -448,7 +448,7 @@ http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A2
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFNIM_8hMPj_FG2H72xEObzC5OcHxSPsXMixntGdQvg&s=10" group-title="RELEASE",TVRI Sport ▎Klik
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFNIM_8hMPj_FG2H72xEObzC5OcHxSPsXMixntGdQvg&s=10" group-title="RELEASE",TVRI Sport
 https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 
 #EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 1 CN
