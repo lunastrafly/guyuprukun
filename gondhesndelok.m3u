@@ -1,7 +1,6 @@
 #EXTM3U
 
 
-
 <================><================>
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://thumbor.prod.vidiocdn.com/utHf_OtkSfN2Y7rYBdIYUH6wGBM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg", MAKKAH - Saudi Quran TV (قناة القرآن الكريم)
 https://astatv.karaa.web.id/api/s/i10112.m3u8
@@ -446,6 +445,37 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash-sd/enc/ln7isfb6fz/out/v
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="RELEASE" ,JTBC GOLF&SPORTS
 http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFNIM_8hMPj_FG2H72xEObzC5OcHxSPsXMixntGdQvg&s=10" group-title="RELEASE",TVRI Sport ▎Klik
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 1 CN
+http://tv.cloudcdn.me/live.ts?channelId=129128&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 2 CN
+http://tv.cloudcdn.me/live.ts?channelId=129129&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 3 CN
+http://tv.cloudcdn.me/live.ts?channelId=129130&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 4 CN
+http://tv.cloudcdn.me/live.ts?channelId=129131&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 5 CN
+http://tv.cloudcdn.me/live.ts?channelId=129132&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 6 CN
+http://tv.cloudcdn.me/live.ts?channelId=129133&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 7 CN
+http://tv.cloudcdn.me/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:07:07:43
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY SPORTS TEN 1
+http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY SPORTS TEN 2
+http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY TEN 3
+http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY TEN 4
+http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY TEN 5
+http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 
 <================> PLUTOTV <================>
 
