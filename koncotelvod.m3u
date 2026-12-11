@@ -1860,10 +1860,10 @@ https://stream.playcdn.de/playlist/af7a1840117a5c9ce7aa7b12abd24423/4/480.m3u8?x
 https://stream.playcdn.de/playlist/30d5ac3b948c0c6283977af8fdcd694e/5/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Lt50xyhq1Q1l_dWqIc5ZmQR--lbV6UjSw3Ql6s8kLw&s=10" group-title="HORROR AND THRILLER", You're Next
 https://stream.playcdn.de/playlist/47cb7cf085fdc964489748edb92013b2/3/480.m3u8?x=1
-
-
-
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSpH_TWmPX6m1MnTe6ssPIUKiyjE_KvfTXwQuqGuOlMw&s=10" group-title="SPECIAL MOVIES 4", No Mercy
+https://stream.playcdn.de/playlist/f740b5e199c9ecad8efa87db2f7c7c49/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/34b24c0ab93b3dc224c83e1e0482938cc69b9566c24545894bb8062fb05cda75.jpg" group-title="HORROR AND THRILLER", The Last House on the Left
+https://stream.playcdn.de/playlist/93aad2f0d4998ae985e872844b5f120f/4/480.m3u8?x=1
 
 
 
