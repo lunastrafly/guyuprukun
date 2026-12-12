@@ -316,6 +316,12 @@ https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/
 
 <================><================>
 
+#EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://static.fabrik.io/1e0s/792edc4f213201c7.jpg?lossless=1&w=3840&h=5120&fit=max&s=2921bd1a808f4d78e2eebee69bf69450" group-title="RELEASE", AFN - Asian Food Network
+http://013tv.com:8080/F33848/cbd9779b/298503
+
+#EXTINF:-1 tvg-id="" tvg-name="ID: Crime+ Investigation" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB0jVKMLzgdX8iR_W1Dyz_4dwMiSp9zxFBVCoOf3ZLzg&s=10" group-title="Indonesia",Crime+ Investigation
+http://013tv.com:8080/F33848/cbd9779b/165052
+
 #EXTINF:-1 tvg-id="HBOHD.sg" group-title="RELEASE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_v1.png",417 HBO
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -339,7 +345,7 @@ https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=07b138f30ad3441ca5a2f476e550af25:826ee4deef4b45cfafd5f79a591b15c6
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd
+http://013tv.com:8080/F33848/cbd9779b/306485
 
 #EXTINF:-1 tvg-id="HBOHitsHD.sg" group-title="RELEASE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Hits.png",420 HBO Hits
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -383,6 +389,12 @@ http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:0
 #EXTVLCOPT:http-continuous=true
 ###http://bestiptvgo.net:80/live/2E3LJPJ/WNSMMKF/957706.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43
+
+#EXTINF:-1 tvg-id="" tvg-name="ID: SpoTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUiz7ad6C9Zig_6_wb2VjjI9H3quLHMruDqW1hHKYi-G3ySkwHP7v_-Vjs&s=10" group-title="RELEASE",SpoTV Feed
+http://013tv.com:8080/F33848/cbd9779b/165105
+
+#EXTINF:-1 tvg-id="" tvg-name="ID: SpoTV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUiz7ad6C9Zig_6_wb2VjjI9H3quLHMruDqW1hHKYi-G3ySkwHP7v_-Vjs&s=10" group-title="RELEASE",SpoTV 2 Feed
+http://013tv.com:8080/F33848/cbd9779b/298506
 
 #EXTINF:-1 group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI SQUARE DANCE
 http://192.187.124.34:81/live/jcgcw.m3u8
@@ -679,8 +691,11 @@ http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A2
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFNIM_8hMPj_FG2H72xEObzC5OcHxSPsXMixntGdQvg&s=10" group-title="RELEASE",TVRI Sport
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFNIM_8hMPj_FG2H72xEObzC5OcHxSPsXMixntGdQvg&s=10" group-title="RELEASE",TVRI Sport Feed 1
 https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ID: TVRI Sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4vJxNe25pW-MkKcWIsEWkHKo6lzNyJq2OxTetqbkntg&s=10" group-title="RELEASE",TVRI Sport Feed 2
+http://013tv.com:8080/F33848/cbd9779b/166686
 
 #EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 1 CN
 http://tv.cloudcdn.me/live.ts?channelId=129128&uid=10223&deviceMac=00:1A:79:07:07:43
