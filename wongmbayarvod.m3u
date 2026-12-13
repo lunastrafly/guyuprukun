@@ -687,8 +687,6 @@ https://stream.dubbindo.site/upload/videos/2025/07/Aat7RC8xciDh2mABMdMJ_10_bded9
 https://stream.dubbindo.site/upload/videos/2026/08/Tl3FoR4tMN79tBISD5Jq_06_a191f30484ad8d3494136d1e3ebbd649_video_720p_converted.mp4
 #EXTINF:-1 tvg-logo="https://ntvb.tmsimg.com/assets/p32422647_v_h8_ab.jpg?w=1280&h=720" group-title="SPECIAL MOVIES 2", Matchbox the Movie 
 https://stream.playcdn.de/playlist/54dfbcab88c6c251fd81dd601f809a60/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/25ad9d_43461bc2f18f40dcb7a7dc41c6abd035~mv2.jpg/v1/fill/w_533,h_266,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/25ad9d_43461bc2f18f40dcb7a7dc41c6abd035~mv2.jpg" group-title="SPECIAL MOVIES 2", Mutiny
-https://stream.playcdn.de/playlist/f076a7a7d091ec197c1bfb71d211183d/1/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://img.okezone.com/content/2023/03/20/206/2784341/sinopsis-film-taken-misi-mantan-agen-cia-selamatkan-putrinya-WwUfLfvIZy.jpg" group-title="SPECIAL MOVIES 2", Taken
 https://stream.playcdn.de/playlist/9a85477a2a145957db4c93d40ee6944a/5/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://awsimages.detik.net.id/community/media/visual/2026/05/03/poster-film-semua-akan-baik-baik-saja-foto-dok-tiger-wong-entertainment-1777801815038_169.png" group-title=" 🇮🇩 MOVIES", Semua Akan Baik Baik Saja
@@ -1009,6 +1007,26 @@ https://stream.playcdn.de/playlist/08430761cc454122d4d2e6b2f0ff01a1/5/480.m3u8?x
 https://stream.playcdn.de/playlist/55202cd3c809f7081f1fec1b949a9b25/3/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://spoilertown.com/wp-content/uploads/2026/01/ballerina-2025-768x384.webp" group-title="SPECIAL MOVIES 2", Ballerina - World Of John Wick
 https://stream.playcdn.de/playlist/d70b71d7420a2175a3663e3e2362f59b/4/480.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9yYfOIz6SloND3ByfeN9rHKpXRcuaCc5mhWO-wOPd4g&s=10" group-title="Jason Statham", The Transporter
+https://stream.playcdn.de/playlist/afc69a44d6629250c39fb8f259e234fb/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA0-depd1bvTgjusmaeXLG8YIMQ8lAVNSGQmaxkNMJ1g&s=10" group-title="Jason Statham", The Italian Job
+https://stream.playcdn.de/playlist/03d19a68fc0564ec63f4629cfe7dd2b8/5/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGLTSX6JC1W_bHXf9e3nPGsVL_v3zHin1mQS37dx60cg&s=10" group-title="Jason Statham", Revolver
+https://stream.playcdn.de/playlist/d7021b648b7ba48046b334ceeaba370c/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://ntvb.tmsimg.com/assets/p179350_v_h10_aa.jpg?w=1280&h=720" group-title="Jason Statham", Chaos
+https://stream.playcdn.de/playlist/7edfe42bb1ed209085c9f2dce43acb79/3/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/HmfBRIp1iQE/maxresdefault.jpg" group-title="Jason Statham", London
+https://stream.playcdn.de/playlist/aac8f1efe5548e683f02d0107c653287/5/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://ntvb.tmsimg.com/assets/p36280_v_h10_aa.jpg?w=960&h=540" group-title="Jason Statham", Transporter 2
+https://stream.playcdn.de/playlist/6a320571f249a666c6f3e9565b1d8f77/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaSqsEscdqAIbsjmOov15A_gA_7xGnAxTBmFvGJki1VA&s=10" group-title="Jason Statham", Crank
+https://stream.playcdn.de/playlist/6f1d40d32554d198f6640bf80c7b54cf/4/480.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/25ad9d_43461bc2f18f40dcb7a7dc41c6abd035~mv2.jpg/v1/fill/w_533,h_266,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/25ad9d_43461bc2f18f40dcb7a7dc41c6abd035~mv2.jpg" group-title="Jason Statham", Mutiny
+https://stream.playcdn.de/playlist/f076a7a7d091ec197c1bfb71d211183d/1/480.m3u8?x=1
+
+
 #EXTINF:-1 tvg-logo="https://spoilertown.com/wp-content/uploads/2025/05/mission-impossible-1996-768x384.webp" group-title="MISSION IMPOSSIBLE", Mission Impossible
 https://stream.playcdn.de/playlist/8fffc05f2a740ab72f87d2cf5eaebc63/4/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://spoilertown.com/wp-content/uploads/2025/05/mission-impossible-2-2000-768x384.webp" group-title="MISSION IMPOSSIBLE", Mission Impossible II
@@ -1864,7 +1882,6 @@ https://stream.playcdn.de/playlist/47cb7cf085fdc964489748edb92013b2/3/480.m3u8?x
 https://stream.playcdn.de/playlist/f740b5e199c9ecad8efa87db2f7c7c49/4/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/34b24c0ab93b3dc224c83e1e0482938cc69b9566c24545894bb8062fb05cda75.jpg" group-title="HORROR AND THRILLER", The Last House on the Left
 https://stream.playcdn.de/playlist/93aad2f0d4998ae985e872844b5f120f/4/480.m3u8?x=1
-
 
 
 
