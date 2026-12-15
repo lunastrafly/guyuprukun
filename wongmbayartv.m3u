@@ -393,6 +393,13 @@ http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:0
 ###http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
 
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://i.imgur.com/WK3keM9.png" tvg-id="CCTVBilliards.cn@HD" ,CCTV-Billiards FHD
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://i.imgur.com/iqJJTmH.png" tvg-id="CCTVGolfTennis.cn@HD" ,CCTV-Golf & Tennis FHD
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://i.imgur.com/Fy6HkX0.png" tvg-id="CCTVStormFootball.cn@HD" ,CCTV-Storm Football FHD
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+
 #EXTINF:-1 tvg-id="SPOTV" group-title="RELEASE" tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV.png",828 SPOTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -1614,7 +1621,6 @@ https://jmp2.uk/rok-a1e38b83ae2a56f09f4d2ee8ed206b35.m3u8
 
 
  <================> <================>  <================> 
-
 
 
 
