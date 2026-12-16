@@ -347,6 +347,20 @@ http://013tv.com:8080/F33848/cbd9779b/298503
 #EXTINF:-1 tvg-id="" tvg-name="ID: Crime+ Investigation" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB0jVKMLzgdX8iR_W1Dyz_4dwMiSp9zxFBVCoOf3ZLzg&s=10" group-title="RELEASE",Crime+ Investigation
 http://013tv.com:8080/F33848/cbd9779b/165052
 
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/251_144.png" tvg-id="AstroBoo" ,BOO
+http://pic.ktiptv.online:2095/kt3029/29337850/834387
+
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ15FclAUXDi-f_U4GboLJJxkTrrpIo1PgLzapkdO6JiQ&s=10" , Comedy Hits by Sony
+http://pic.ktiptv.online:2095/kt3029/29337850/1125886
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://wtion.com/wp-content/uploads/Sony-One-FAVES.jpg" , Faves by Sony
+http://pic.ktiptv.online:2095/kt3029/29337850/1125887
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU4600002WX_20261117T051617SQUARE.png&h=250" , Action Hits by Sony
+http://pic.ktiptv.online:2095/kt3029/29337850/1125888
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/a/a7/Sony_Comedy.svg/revision/latest/scale-to-width-down/280?cb=20210610171119" , Comedy By Sony
+http://pic.ktiptv.online:2095/kt3029/29337850/1125889
+#EXTINF:-1 group-title="RELEASE" tvg-logo="https://i.ytimg.com/vi/R_P0_UIGSsQ/maxresdefault.jpg" ,Thriller By Sony
+http://pic.ktiptv.online:2095/kt3029/29337850/1125890
+
 #EXTINF:-1 tvg-id="HBOHD.sg" group-title="RELEASE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_v1.png",417 HBO
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
