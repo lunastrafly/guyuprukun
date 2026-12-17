@@ -1013,10 +1013,20 @@ https://stream.playcdn.de/playlist/aac8f1efe5548e683f02d0107c653287/5/480.m3u8?x
 https://stream.playcdn.de/playlist/6a320571f249a666c6f3e9565b1d8f77/4/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaSqsEscdqAIbsjmOov15A_gA_7xGnAxTBmFvGJki1VA&s=10" group-title="Jason Statham", Crank
 https://stream.playcdn.de/playlist/6f1d40d32554d198f6640bf80c7b54cf/4/480.m3u8?x=1
-
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/25ad9d_43461bc2f18f40dcb7a7dc41c6abd035~mv2.jpg/v1/fill/w_533,h_266,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/25ad9d_43461bc2f18f40dcb7a7dc41c6abd035~mv2.jpg" group-title="Jason Statham", Mutiny
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz6XV0YPWEbSGyqAt6zlBYI6ngGJInDX5ZHrmsYnAtig&s=10" group-title="Jason Statham", War
+https://stream.playcdn.de/playlist/cbded4e1bcb63e05bdcf1f13cccf2f0d/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLOvJ1xWiXf9sGgyrmAFG3jvSi1l7HEOadN_Q-wc6cHg&s=10" group-title="Jason Statham", Transporter 3
+https://stream.playcdn.de/playlist/62cffcc73fb4720c4e6d6ca892c171f1/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKAoBkyFNg_h3hBmG2_r-ebtQXpAY0OQsnOSd3oQnGAQ&s=10" group-title="Jason Statham", The Bank Job
+https://stream.playcdn.de/playlist/e2b35f4669e32c4db5da9514056563d0/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSai77J1OfRMoD5-_C7S0SuttHUXHcMHfcBecXEv5aE8g&s=10" group-title="Jason Statham", Crank: High Voltage
+https://stream.playcdn.de/playlist/6db10e9cb24907a4aa88369de04255a0/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf1X4FmvhhhiLYnS8G0vjhF_nqiBCThRGukMtQTh_HYA&s=10" group-title="Jason Statham", 13
+https://stream.playcdn.de/playlist/e42f4b05674ee6ddef6be7844fdc76f2/3/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfdCzE9rqdjl2glsj2fwRJ_Z1H4V6bmzpq1tXK7y7jmw&s=10" group-title="Jason Statham", The Expendables
+https://stream.playcdn.de/playlist/59b35dfdeee825a06b26193ae9be0dcc/3/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-sxt4375T93bkCMrGguP8LCz1tIATkU-Q-8GazieXfA&s=10" group-title="Jason Statham", Mutiny
 https://stream.playcdn.de/playlist/f076a7a7d091ec197c1bfb71d211183d/1/480.m3u8?x=1
-
 
 #EXTINF:-1 tvg-logo="https://spoilertown.com/wp-content/uploads/2025/05/mission-impossible-1996-768x384.webp" group-title="MISSION IMPOSSIBLE", Mission Impossible
 https://stream.playcdn.de/playlist/8fffc05f2a740ab72f87d2cf5eaebc63/4/480.m3u8?x=1
