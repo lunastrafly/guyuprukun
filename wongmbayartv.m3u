@@ -263,14 +263,12 @@ https://dsgtq5sngxkde.cloudfront.net/originals/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/superrix/index.m3u8
 
-#EXTINF:-1 tvg-id="CinemachiXtra.uk@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_6.png" group-title="MOVIE FOR YOU",Uniquest
+#EXTINF:-1 tvg-id="CinemachiXtra.uk@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_6.png" group-title="MOVIE FOR YOU",UNIQUEST
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/uniques/index.m3u8
 
-EXTINF:-1 tvg-id="" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_8.png" group-title="MOVIE FOR YOU",Cineedge
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTINF:-1 tvg-id="CINEEDGE.id" tvg-name="CineEdge" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCq_fXK1Fc3oCO7066wekJ9p-x6cRjjUUvxmbxdCIitg&s=10" group-title="MOVIE FOR YOU",CINEEDGE
 https://dsgtq5sngxkde.cloudfront.net/cineedge/index.m3u8
 
 #EXTINF:-1 group-title="MOVIE FOR YOU" tvg-id="ZeeBioskop.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_23.png",Zee Bioskop (Vision+)
@@ -340,11 +338,14 @@ https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=7dc3abc5027b234af5af237d9ba1fb16:2542140d96078c87eca2a2b2fd7529aa
 https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/out/v1/c622abb40a8143d08135f5d8a5fccdc9/cenc.mpd?encoding=segmentBase
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/ZsyUHEU-Vm4/maxresdefault.jpg" group-title="MOVIE FOR YOU", ID: IMC
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/ZsyUHEU-Vm4/maxresdefault.jpg" group-title="MOVIE FOR YOU", IMC
 http://aflaxtv.xyz:8080/F33848/cbd9779b/264769
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGFJ9A9dkeN3b70Q_EXQAxNJzZsZiSwUBZ_F6zIa7dGQ&s=10" group-title="MOVIE FOR YOU", ID: FLIK
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGFJ9A9dkeN3b70Q_EXQAxNJzZsZiSwUBZ_F6zIa7dGQ&s=10" group-title="MOVIE FOR YOU", FLIK
 http://aflaxtv.xyz:8080/F33848/cbd9779b/165095
+
+#EXTINF:-1 tvg-logo ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR1JOUs0SdJNPcRATMha31wrc4LQfIHGrup2PKj0hw&s=10" group-title="MOVIE FOR YOU", Bioskop Indonesia
+http://aflaxtv.xyz:8080/F33848/cbd9779b/264801
 
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
@@ -363,6 +364,21 @@ https://a153aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/krh
 #EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://static.fabrik.io/1e0s/792edc4f213201c7.jpg?lossless=1&w=3840&h=5120&fit=max&s=2921bd1a808f4d78e2eebee69bf69450" group-title="RELEASE", AFN - Asian Food Network
 http://013tv.com:8080/F33848/cbd9779b/298503
 
+#EXTINF:-1 tvg-id="HBO" group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRKl5dFti5WpOL1O8zERxYc1IU8pkYiylhXbAPXKxEvQ&s=10",HBO - C
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjl6miUTk4Op-1ICovtRj1U
+
+#EXTINF:-1 tvg-id="HBOHits" group-title="RELEASE" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/054D31F0-3639-4ADB-AB0D-9B8621E0190D/0-16x9.jpg?width=1920&updatedTime=2026-10-04T12:58:15Z&dt=MobileWeb",HBO Hits - C
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpc-1t4LEeLQyxZHCIGw1Rg
+
+#EXTINF:-1 tvg-id="HBOFamily" group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk89uQUD93mTTj6UQzdjKKBUPP25YiD7S9Hk93LQHpqw&s=10",HBO Family - C
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhsDDLoK-u_CBVwGp6kuYFg
+
+#EXTINF:-1 tvg-id="HBOSig" group-title="RELEASE" tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/11009b10875589.560ecd02d6f61.jpg",HBO Signature - C
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpGOBCsRf05KwaGURH4ypWY
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn2.gstatic.com/faviconV2?url=https://deadline.com&client=VFE&size=64&type=FAVICON&fallback_opts=TYPE,SIZE,URL&nfrp=2" group-title="RELEASE", Cinemax
+http://aflaxtv.xyz:8080/F33848/cbd9779b/197964
+
 #EXTINF:-1 tvg-id="HBOHD.sg" group-title="RELEASE" tvg-logo="https://yt3.googleusercontent.com/xrXPx6zj9lXDumnGmxo1BMS3NhyOjHaO3io8FXK1yqbojj3eMJpbJ-b92ODieH2hsY8KYuXs_w=s900-c-k-c0x00ffffff-no-rj",417 HBO
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
@@ -374,12 +390,6 @@ http://013tv.com:8080/F33848/cbd9779b/298503
 http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:07:43
 ###https://caonima.898757.xyz/l/GatWiVUwjl1sI7ptoUFe90o5yrVRcIvLXj9UaYDGQqOgsCCHZWEijctSYK6j1Tkl/video/index.m3u8
 
-#EXTINF:-1 tvg-id="CinemaxHD.sg" group-title="RELEASE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Cinemax_v1.png",418 Cinemax
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f48caba466394e93b50780f21798787a:9a074a10db4342e7937076b3e52f6029
-#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 
 #EXTINF:-1 tvg-id="HBOFamilyHD.sg" group-title="RELEASE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Family.png",419 HBO Family
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
