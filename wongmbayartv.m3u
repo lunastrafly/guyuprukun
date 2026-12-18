@@ -64,6 +64,10 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://i.imgur.com/hQqPxNY.png?raw=true", DRAMA HEBAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_1/dash.mpd
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGeucJXUGa4Ahkev_1_tK5C-OSRFC9Xc5LGgE_3n8DQ&s=10" group-title="LIVE TV FOR YOU",TRAVEL XP
+https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
+
 <================><================>
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd 
@@ -413,25 +417,25 @@ https://a153aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/krh
 
 <================><================>
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://static.fabrik.io/1e0s/792edc4f213201c7.jpg?lossless=1&w=3840&h=5120&fit=max&s=2921bd1a808f4d78e2eebee69bf69450" group-title="RELEASE", AFN - Asian Food Network
+#EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://static.fabrik.io/1e0s/792edc4f213201c7.jpg?lossless=1&w=3840&h=5120&fit=max&s=2921bd1a808f4d78e2eebee69bf69450" group-title="MOVIE FOR YOU", AFN - Asian Food Network
 http://013tv.com:8080/F33848/cbd9779b/298503
 
-#EXTINF:-1 tvg-id="HBO" group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRKl5dFti5WpOL1O8zERxYc1IU8pkYiylhXbAPXKxEvQ&s=10",HBO - C
+#EXTINF:-1 tvg-id="HBO" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRKl5dFti5WpOL1O8zERxYc1IU8pkYiylhXbAPXKxEvQ&s=10",HBO - C
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjl6miUTk4Op-1ICovtRj1U
 
-#EXTINF:-1 tvg-id="HBOHits" group-title="RELEASE" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/054D31F0-3639-4ADB-AB0D-9B8621E0190D/0-16x9.jpg?width=1920&updatedTime=2026-10-04T12:58:15Z&dt=MobileWeb",HBO Hits - C
+#EXTINF:-1 tvg-id="HBOHits" group-title="MOVIE FOR YOU" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/054D31F0-3639-4ADB-AB0D-9B8621E0190D/0-16x9.jpg?width=1920&updatedTime=2026-10-04T12:58:15Z&dt=MobileWeb",HBO Hits - C
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpc-1t4LEeLQyxZHCIGw1Rg
 
-#EXTINF:-1 tvg-id="HBOFamily" group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk89uQUD93mTTj6UQzdjKKBUPP25YiD7S9Hk93LQHpqw&s=10",HBO Family - C
+#EXTINF:-1 tvg-id="HBOFamily" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk89uQUD93mTTj6UQzdjKKBUPP25YiD7S9Hk93LQHpqw&s=10",HBO Family - C
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhsDDLoK-u_CBVwGp6kuYFg
 
-#EXTINF:-1 tvg-id="HBOSig" group-title="RELEASE" tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/11009b10875589.560ecd02d6f61.jpg",HBO Signature - C
+#EXTINF:-1 tvg-id="HBOSig" group-title="MOVIE FOR YOU" tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/11009b10875589.560ecd02d6f61.jpg",HBO Signature - C
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpGOBCsRf05KwaGURH4ypWY
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTta2Gyxer_15Cd_IN8aRx8-23Il2jgscL_a6hkkWaQoA&s=10" group-title="RELEASE", Cinemax
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTta2Gyxer_15Cd_IN8aRx8-23Il2jgscL_a6hkkWaQoA&s=10" group-title="SPORT FOR YOU", Cinemax
 http://aflaxtv.xyz:8080/F33848/cbd9779b/197964
 
-#EXTINF:-1 tvg-id="HBOHD.sg" group-title="RELEASE" tvg-logo="https://yt3.googleusercontent.com/xrXPx6zj9lXDumnGmxo1BMS3NhyOjHaO3io8FXK1yqbojj3eMJpbJ-b92ODieH2hsY8KYuXs_w=s900-c-k-c0x00ffffff-no-rj",417 HBO
+#EXTINF:-1 tvg-id="HBOHD.sg" group-title="MOVIE FOR YOU" tvg-logo="https://yt3.googleusercontent.com/xrXPx6zj9lXDumnGmxo1BMS3NhyOjHaO3io8FXK1yqbojj3eMJpbJ-b92ODieH2hsY8KYuXs_w=s900-c-k-c0x00ffffff-no-rj",417 HBO
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -443,14 +447,14 @@ http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:0
 ###https://caonima.898757.xyz/l/GatWiVUwjl1sI7ptoUFe90o5yrVRcIvLXj9UaYDGQqOgsCCHZWEijctSYK6j1Tkl/video/index.m3u8
 
 
-#EXTINF:-1 tvg-id="HBOFamilyHD.sg" group-title="RELEASE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Family.png",419 HBO Family
+#EXTINF:-1 tvg-id="HBOFamilyHD.sg" group-title="MOVIE FOR YOU" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Family.png",419 HBO Family
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=07b138f30ad3441ca5a2f476e550af25:826ee4deef4b45cfafd5f79a591b15c6
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://013tv.com:8080/F33848/cbd9779b/306485
 
-#EXTINF:-1 tvg-id="HBOHitsHD.sg" group-title="RELEASE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Hits.png",420 HBO Hits
+#EXTINF:-1 tvg-id="HBOHitsHD.sg" group-title="MOVIE FOR YOU" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Hits.png",420 HBO Hits
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -460,7 +464,7 @@ http://013tv.com:8080/F33848/cbd9779b/306485
 #EXTVLCOPT:http-continuous=true
 http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 tvg-id="HBOSignatureHD.sg" group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch114_425_305",421 HBO Signature
+#EXTINF:-1 tvg-id="HBOSignatureHD.sg" group-title="MOVIE FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch114_425_305",421 HBO Signature
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -471,14 +475,40 @@ http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:0
 ###http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://i.imgur.com/WK3keM9.png" tvg-id="CCTVBilliards.cn@HD" ,CCTV-Billiards FHD
+<================><================>
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 01 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1326
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 02 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1325
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 03 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1324
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 04 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1323
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 05 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1322
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 06 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1321
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 07 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1320
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 08 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1319
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 09 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1318
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 10 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1317
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 11 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
+
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.imgur.com/WK3keM9.png" tvg-id="CCTVBilliards.cn@HD" ,CCTV-Billiards FHD
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://i.imgur.com/iqJJTmH.png" tvg-id="CCTVGolfTennis.cn@HD" ,CCTV-Golf & Tennis FHD
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.imgur.com/iqJJTmH.png" tvg-id="CCTVGolfTennis.cn@HD" ,CCTV-Golf & Tennis FHD
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://i.imgur.com/Fy6HkX0.png" tvg-id="CCTVStormFootball.cn@HD" ,CCTV-Storm Football FHD
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.imgur.com/Fy6HkX0.png" tvg-id="CCTVStormFootball.cn@HD" ,CCTV-Storm Football FHD
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 
-#EXTINF:-1 tvg-id="SPOTV" group-title="RELEASE" tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV.png",828 SPOTV
+#EXTINF:-1 tvg-id="SPOTV" group-title="SPORT FOR YOU" tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV.png",828 SPOTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -489,7 +519,7 @@ http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 ###http://bestiptvgo.net:80/live/2E3LJPJ/WNSMMKF/1052592.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 tvg-id="SPOTV2" group-title="RELEASE" tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV2.png",829 SPOTV2
+#EXTINF:-1 tvg-id="SPOTV2" group-title="SPORT FOR YOU" tvg-logo="https://linear-poster.astro.com.my/prod/logo/SPOTV2.png",829 SPOTV2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -500,22 +530,22 @@ http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:0
 ###http://bestiptvgo.net:80/live/2E3LJPJ/WNSMMKF/957706.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: SpoTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUiz7ad6C9Zig_6_wb2VjjI9H3quLHMruDqW1hHKYi-G3ySkwHP7v_-Vjs&s=10" group-title="RELEASE",SpoTV Feed
+#EXTINF:-1 tvg-id="" tvg-name="ID: SpoTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUiz7ad6C9Zig_6_wb2VjjI9H3quLHMruDqW1hHKYi-G3ySkwHP7v_-Vjs&s=10" group-title="SPORT FOR YOU",SpoTV Feed
 http://013tv.com:8080/F33848/cbd9779b/165105
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: SpoTV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUiz7ad6C9Zig_6_wb2VjjI9H3quLHMruDqW1hHKYi-G3ySkwHP7v_-Vjs&s=10" group-title="RELEASE",SpoTV 2 Feed
+#EXTINF:-1 tvg-id="" tvg-name="ID: SpoTV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUiz7ad6C9Zig_6_wb2VjjI9H3quLHMruDqW1hHKYi-G3ySkwHP7v_-Vjs&s=10" group-title="SPORT FOR YOU",SpoTV 2 Feed
 http://013tv.com:8080/F33848/cbd9779b/298506
 
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI SQUARE DANCE
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI SQUARE DANCE
 http://192.187.124.34:81/live/jcgcw.m3u8
 
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI COMPETITION
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI COMPETITION
 http://192.187.124.34:81/live/jcjj.m3u8
 
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI YOUTH
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI YOUTH
 http://192.187.124.34:81/live/jcqs.m3u8
 
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI BASKETBALL
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI BASKETBALL
 http://192.187.124.34:81/live/jclq.m3u8
 
 
@@ -797,41 +827,41 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash-sd/enc/ln7isfb6fz/out/v
 
 <================>
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="RELEASE" ,JTBC GOLF&SPORTS
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="SPORT FOR YOU" ,JTBC GOLF&SPORTS
 http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFNIM_8hMPj_FG2H72xEObzC5OcHxSPsXMixntGdQvg&s=10" group-title="RELEASE",TVRI Sport Feed 1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFNIM_8hMPj_FG2H72xEObzC5OcHxSPsXMixntGdQvg&s=10" group-title="SPORT FOR YOU",TVRI Sport Feed 1
 https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: TVRI Sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4vJxNe25pW-MkKcWIsEWkHKo6lzNyJq2OxTetqbkntg&s=10" group-title="RELEASE",TVRI Sport Feed 2
+#EXTINF:-1 tvg-id="" tvg-name="ID: TVRI Sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4vJxNe25pW-MkKcWIsEWkHKo6lzNyJq2OxTetqbkntg&s=10" group-title="SPORT FOR YOU",TVRI Sport Feed 2
 http://013tv.com:8080/F33848/cbd9779b/166686
 
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 1 CN
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 1 CN
 http://tv.cloudcdn.me/live.ts?channelId=129128&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 2 CN
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 2 CN
 http://tv.cloudcdn.me/live.ts?channelId=129129&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 3 CN
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 3 CN
 http://tv.cloudcdn.me/live.ts?channelId=129130&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 4 CN
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 4 CN
 http://tv.cloudcdn.me/live.ts?channelId=129131&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 5 CN
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 5 CN
 http://tv.cloudcdn.me/live.ts?channelId=129132&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 6 CN
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 6 CN
 http://tv.cloudcdn.me/live.ts?channelId=129133&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 group-title="RELEASE" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 7 CN
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch630_425_305", NOW SPORTS 7 CN
 http://tv.cloudcdn.me/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY SPORTS TEN 1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY SPORTS TEN 1
 http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=15301&deviceMac=00:1A:79:0E:F8:A1
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY SPORTS TEN 2
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY SPORTS TEN 2
 http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=15301&deviceMac=00:1A:79:0E:F8:A1
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY TEN 3
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY TEN 3
 http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=15301&deviceMac=00:1A:79:0E:F8:A1
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY TEN 4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY TEN 4
 http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0E:F8:A1
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="RELEASE", SONY TEN 5
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY TEN 5
 http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 
 <================><================>
