@@ -16,6 +16,9 @@ http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34327.ts
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 3
 http://31.43.191.125:8080/live/vip9781785523997/cf645f65dca1/34327.ts
 
+#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/ott_image/9af17a67-02da-48db-a0fd-563a5e0098ec.png" ,Indosiar TEST
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/2791689
+
 <================><================>
 
 #EXTINF:-1 tvg-id="Movies.my" group-title="LIVE TV FOR YOU" tvg-logo="https://i.ibb.co/rGPGVFgD/Movies.png",904 Movies
