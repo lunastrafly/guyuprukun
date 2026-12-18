@@ -280,6 +280,8 @@ https://dsgtq5sngxkde.cloudfront.net/superrix/index.m3u8
 https://dsgtq5sngxkde.cloudfront.net/uniques/index.m3u8
 
 #EXTINF:-1 tvg-id="CINEEDGE.id" tvg-name="CineEdge" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCq_fXK1Fc3oCO7066wekJ9p-x6cRjjUUvxmbxdCIitg&s=10" group-title="MOVIE FOR YOU",CINEEDGE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/cineedge/index.m3u8
 
 #EXTVLCOPT:http-referrer=https://visionplus.id/
@@ -479,6 +481,11 @@ http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:0
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
 
 <================><================>
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUGP79pWP4ulCrDsNLZXGOMOibaYxJe_nkD2JOtqN8Ug&s=10",Astro Premier League
+http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146816
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUGP79pWP4ulCrDsNLZXGOMOibaYxJe_nkD2JOtqN8Ug&s=10",Astro Premier League 2
+http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146815
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 01 
 http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1326
