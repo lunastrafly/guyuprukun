@@ -1077,16 +1077,7 @@ https://stream.playcdn.de/playlist/7ddbe2fa7dd3bd37202631e8d3f135ba/3/480.m3u8?x
 https://stream.playcdn.de/playlist/b1f1359c1809a72ed5c6a7d3b24287c5/3/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://cms.disway.id/uploads/049ce3d834d43cdff139803f9b2d54f6.jpg", group-title="BEST SERIES", Twelve S1E8
 https://stream.playcdn.de/playlist/efca72b5821e97f2c576df8429a1b246/3/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://www.voxmedia.com/wp-content/uploads/2025/11/ME_Horizontal_EN_POST.jpg?resize=768,432", group-title="DOCUMENTARY", Money, Explained E1
-https://stream.playcdn.de/playlist/6be331c4310ace887ebba6faca06c384/2/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://www.voxmedia.com/wp-content/uploads/2025/11/ME_Horizontal_EN_POST.jpg?resize=768,432", group-title="DOCUMENTARY", Money, Explained E2
-https://stream.playcdn.de/playlist/c1ce1443f686a3ccdcb859acfd7b62ab/2/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://www.voxmedia.com/wp-content/uploads/2025/11/ME_Horizontal_EN_POST.jpg?resize=768,432", group-title="DOCUMENTARY", Money, Explained E3
-https://stream.playcdn.de/playlist/0c0e8781864b6509ed87562dca127e43/5/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://www.voxmedia.com/wp-content/uploads/2025/11/ME_Horizontal_EN_POST.jpg?resize=768,432", group-title="DOCUMENTARY", Money, Explained E4
-https://stream.playcdn.de/playlist/1162e51cf111e73bd7ff3703da020a6e/5/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://www.voxmedia.com/wp-content/uploads/2025/11/ME_Horizontal_EN_POST.jpg?resize=768,432", group-title="DOCUMENTARY", Money, Explained E5
-https://stream.playcdn.de/playlist/71e1f22b4a0503ace777147cb6336544/2/480.m3u8?x=1
+
 #EXTINF:-1 tvg-logo="https://showpoiler.com/wp-content/uploads/2022/01/The-Autopsy-of-Jane-Doe_Poster_.webp" group-title="HORROR AND THRILLER", The Autopsy of Jane Doe
 https://stream.playcdn.de/playlist/aa5e6a21b24f255d62d280692713bbd3/4/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://spoilertown.com/wp-content/uploads/2025/09/kung-fu-hustle-2004-768x384.webp" group-title="CHINESE SPECIAL", Kung Fu Hustle
@@ -1893,8 +1884,8 @@ https://stream.dubbindo.site/upload/videos/2024/12/hmqJMqUnPEwexoelpdjo_07_b513e
 https://stream.dubbindo.site/upload/videos/2025/10/nLCJ88kr2W2pybOYzyQc_02_5a253aa0bc7620864cf54eac97cec573_video_720p_converted.mp4
 #EXTINF:-1 tvg-logo="https://spoilertown.com/wp-content/uploads/2025/09/chungking-express-1994.webp" group-title="CHINESE SPECIAL", Chungking Express
 https://stream.playcdn.de/playlist/d8283dd8b9f540b1a69a0bb35b95563d/3/480.m3u8?x=1
-
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTqM1EmzsPyi-HnXl_mobcg3tAr1lUP3zFqq7dyKdeRQ&s=10" group-title="SPECIAL MOVIES 3", War of the Worlds
+https://stream.playcdn.de/playlist/d251370ff9c681800d5671fd457e2700/3/480.m3u8?x=1
 
 
 
