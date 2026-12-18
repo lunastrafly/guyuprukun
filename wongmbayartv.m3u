@@ -74,6 +74,9 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGeucJXUGa4Ahkev_1_tK5C-OSRFC9Xc5LGgE_3n8DQ&s=10" group-title="LIVE TV FOR YOU",TRAVEL XP
 https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="vevo-pop-uk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSq8cEU0Gfxq5WvHrHCb3bBI2M-hn3qA8kWg1APvXqSCjRldnhZZ4L11L&s=10" group-title="LIVE TV FOR YOU",Vevo Pop
+https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=922&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=vevo-pop-uk_uk&ads_rtv_content_id=5978&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=5e490832-5ca9-4ed9-ba2a-52500caa0c67&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+
 <================><================>
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd 
@@ -365,7 +368,7 @@ https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/xCCoseJjZAE/maxresdefault.jpg" group-title="MOVIE FOR YOU", BOO - C
 http://tv.cloudcdn.me/live.ts?channelId=133064&uid=10223&deviceMac=00:1A:79:07:07:43
 
-#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://i.ytimg.com/vi/LeqkfVZXFqw/maxresdefault.jpg" tvg-id="TV1" ,Astro Daebak
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://i.ytimg.com/vi/LeqkfVZXFqw/maxresdefault.jpg" tvg-id="TV1" ,Astro Daebak (Feed)
 http://pic.ktiptv.online:2095/kt3029/29337850/26009
 
 #EXTVLCOPT:http-referrer=https://visionplus.id/
@@ -384,13 +387,13 @@ https://dsgtq5sngxkde.cloudfront.net/visionprime/index.m3u8
 #EXTINF:-1 tvg-id="Animax.id" tvg-name="Animax HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMWGRjCNVAvBJisPnF-LgULrVyJm4mdbjZ4TxJ_YE2JA&s=10" group-title="MOVIE FOR YOU",ANIMAX 
 https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 
-#EXTINF:-1 tvg-id="Cinemax" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWst491EkBx-wTiSiALbdRW0sI4EJer2SRCJ9Eg-bF3g&s=10",astro FAM time
+#EXTINF:-1 tvg-id="Cinemax" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWst491EkBx-wTiSiALbdRW0sI4EJer2SRCJ9Eg-bF3g&s=10",astro FAM time (Feed)
 http://31.43.191.125:8080/restream/restream/34572
 
-#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQvFhz_FfGhaXLtOA253QRYnZ31CrBZNxTguQdPPZAEA&s=10" tvg-id="RockXStream" ,Rock x Stream HD
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQvFhz_FfGhaXLtOA253QRYnZ31CrBZNxTguQdPPZAEA&s=10" tvg-id="RockXStream" ,Rock x Stream HD (Feed)
 http://pic.ktiptv.online:2095/kt3029/29337850/915593
 
-#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKCH1lNcW7fYUtzGQ7cILDzNcN80qPPlzDxdPIsoMhyQ&s=10" tvg-id="iQIYI" ,  iQiyi
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKCH1lNcW7fYUtzGQ7cILDzNcN80qPPlzDxdPIsoMhyQ&s=10" tvg-id="iQIYI" ,  iQiyi (Feed)
 http://pic.ktiptv.online:2095/kt3029/29337850/25961
 
 
@@ -406,13 +409,19 @@ http://aflaxtv.xyz:8080/F33848/cbd9779b/264801
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
 #KODIPROP:inputstream.adaptive.license_key=A948CCE6CB93C4B9D648C9ADA274D246:783e9e314d375f27cade69595fb94bca 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZk7C79_8Db2u00JUgRnA9SDy8En4PhS5fC5FzlqUcQ&s=10" group-title="MOVIE FOR YOU", THRILLER TV Sony
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZk7C79_8Db2u00JUgRnA9SDy8En4PhS5fC5FzlqUcQ&s=10" group-title="MOVIE FOR YOU", THRILLER TV | Sony One
 https://a153aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/qbnukt8csn/out/v1/90f1b14e4b534193b81e0c263ee7810b/cenc.mpd
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
 #KODIPROP:inputstream.adaptive.license_key=F923872B58CB63C827A402ED0B52857A:c7fa135ed77f7c42389234846b402b71 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1oCRR2n9nt2Brpoy9qjef1E9VuNenGtw3akUwEOvssw&s" group-title="MOVIE FOR YOU", ACTION HITS Sony
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1oCRR2n9nt2Brpoy9qjef1E9VuNenGtw3akUwEOvssw&s" group-title="MOVIE FOR YOU", ACTION HITS | Sony One
 https://a153aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/krhwmfeoay/out/v1/c5408fc1dc204decb0c5065effed0f79/cenc.mpd
+
+#EXTINF:-1 tvg-id="sony-one-comedy-tv-en" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ15FclAUXDi-f_U4GboLJJxkTrrpIo1PgLzapkdO6JiQ&s=10" group-title="MOVIE FOR YOU",Sony One | Comedy TV
+https://771434b66d724be4b46e2f2a97312707.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-RAKUTEN_UK/playlist.m3u8?ads.QP_amznbrmid&ads.QP_amznregion&ads.QP_amznslots&ads.QP_app_version&ads.QP_channel_id=804&ads.QP_device_make&ads.QP_device_type=web&ads.QP_device_year&ads.QP_env=prod&ads.QP_market=uk&ads.QP_os_language&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7931&ads.QP_streaming_id=e5c599eb-e9f1-48b4-8047-1fc7758ab3ed&ads.QP_tivo_devcountry&ads.QP_tivo_devmakedate&ads.QP_tivo_mvpd&ads.QP_tivo_platform&ads.QP_tivo_usid&ads.QP_tivo_uxloc&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string&ads.content_categories=IAB1&ads.content_genre=comedy%2Centertainment&ads.content_livestream=0&ads.device_id&ads.device_language&ads.device_make&ads.device_model&ads.dnt=1&ads.extra_eids&ads.gam_correlator&ads.gdpr_applies=1&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.limit_ad_tracking=1&ads.nonce&ads.placement=1&ads.player_height&ads.player_width&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=sony-one-comedy-tv-en_uk&ads.rtv_content_language=en
+
+#EXTINF:-1 tvg-id="sony-one-faves-en" tvg-logo="https://wtion.com/wp-content/uploads/Sony-One-FAVES.jpg" group-title="MOVIE FOR YOU",Sony One | Faves
+https://bd773ab2407a4e02bd84c0d5f13bd0a1.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-RAKUTEN_UK/playlist.m3u8?ads.QP_amznbrmid&ads.QP_amznregion&ads.QP_amznslots&ads.QP_app_version&ads.QP_channel_id=806&ads.QP_device_make&ads.QP_device_type=web&ads.QP_device_year&ads.QP_env=prod&ads.QP_market=uk&ads.QP_os_language&ads.QP_pod_type=playerpage_midroll&ads.QP_rtv_content_id=7932&ads.QP_streaming_id=7236e4d1-8d0f-45e4-be4f-ec3796515a1e&ads.QP_tivo_devcountry&ads.QP_tivo_devmakedate&ads.QP_tivo_mvpd&ads.QP_tivo_platform&ads.QP_tivo_usid&ads.QP_tivo_uxloc&ads.QP_user_type=visitor&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.consent_string&ads.content_categories=IAB1&ads.content_genre=comedy%2Centertainment%2Csitcom&ads.content_livestream=0&ads.device_id&ads.device_language&ads.device_make&ads.device_model&ads.dnt=1&ads.extra_eids&ads.gam_correlator&ads.gdpr_applies=1&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.limit_ad_tracking=1&ads.nonce&ads.placement=1&ads.player_height&ads.player_width&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=sony-one-faves-en_uk&ads.rtv_content_language=en
 
 #EXTINF:-1 channel-id="5812b7d3249444e05d09cc49-us" tvg-id="5812b7d3249444e05d09cc49" tvg-chno="3980" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/5812b7d3249444e05d09cc49/colorLogoPNG_1748797351518.png" group-title="MOVIE FOR YOU",Pluto TV Anime
 https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
