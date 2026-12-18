@@ -7,7 +7,7 @@
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://thumbor.prod.vidiocdn.com/utHf_OtkSfN2Y7rYBdIYUH6wGBM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg", MAKKAH - Saudi Quran TV (قناة القرآن الكريم)
 https://astatv.karaa.web.id/api/s/i10112.m3u8
 
-#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 1
+#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqoZ9SQAAnQQbmnufU3K-NQ1_EwcQBi_ipcjcczhf7bg&s", TEST 1
 http://aflaxtv.xyz:8080/live/F33848/cbd9779b/162138.ts
 
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 2
@@ -18,6 +18,9 @@ http://31.43.191.125:8080/live/vip9781785523997/cf645f65dca1/34327.ts
 
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/ott_image/9af17a67-02da-48db-a0fd-563a5e0098ec.png" ,Indosiar TEST
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/2791689
+
+#EXTINF:-1 tvg-id="" tvg-name="ID: Moji" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/e7f70e39cc40ff59938530edbd768d4f.png" group-title="TEST CHANNEL", Moji TEST
+http://013tv.com:8080/F33848/cbd9779b/298550
 
 <================><================>
 
@@ -1842,4 +1845,91 @@ https://jmp2.uk/rok-a1e38b83ae2a56f09f4d2ee8ed206b35.m3u8
 
 
 
-NGANU
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+NUMPANG 
