@@ -115,7 +115,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 
-#EXTINF:-1 tvg-id="SindoNewsTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdRlDBYy6g44Tqe8SwpEZgX8boEWSDTHeaWbfKF39MUQ-_bLe4TpckLNs&s=10" group-title="LIVE TV FOR YOU",SindoNews (Vision+)
+#EXTINF:-1 tvg-id="SindoNewsTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdRlDBYy6g44Tqe8SwpEZgX8boEWSDTHeaWbfKF39MUQ-_bLe4TpckLNs&s=10" group-title="LIVE TV FOR YOU",SindoNews
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
@@ -279,6 +279,14 @@ https://dsgtq5sngxkde.cloudfront.net/uniques/index.m3u8
 #EXTINF:-1 tvg-id="CINEEDGE.id" tvg-name="CineEdge" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCq_fXK1Fc3oCO7066wekJ9p-x6cRjjUUvxmbxdCIitg&s=10" group-title="MOVIE FOR YOU",CINEEDGE
 https://dsgtq5sngxkde.cloudfront.net/cineedge/index.m3u8
 
+#EXTVLCOPT:http-referrer=https://visionplus.id/
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://www.visionplus.id&referer=https://www.visionplus.id/&user-agent=Vision+/11.3.7 (4.2407240952) Vision+ (Linux;Android 11) ExoPlayerLib/2.19.1
+#EXTINF:-1 tvg-id="BUDDY.STARS.id" tvg-name="Buddy Star" tvg-logo="https://i.ytimg.com/vi/Woxd7pTIp-M/maxresdefault.jpg" group-title="MOVIE FOR YOU",BUDDY STAR
+https://dsgtq5sngxkde.cloudfront.net/buddystars/index.m3u8
+
 #EXTINF:-1 group-title="MOVIE FOR YOU" tvg-id="ZeeBioskop.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_23.png",Zee Bioskop (Vision+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -367,6 +375,12 @@ https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinemax" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWst491EkBx-wTiSiALbdRW0sI4EJer2SRCJ9Eg-bF3g&s=10",astro FAM time
 http://31.43.191.125:8080/restream/restream/34572
+
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQvFhz_FfGhaXLtOA253QRYnZ31CrBZNxTguQdPPZAEA&s=10" tvg-id="RockXStream" ,Rock x Stream HD
+http://pic.ktiptv.online:2095/kt3029/29337850/915593
+
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKCH1lNcW7fYUtzGQ7cILDzNcN80qPPlzDxdPIsoMhyQ&s=10" tvg-id="iQIYI" ,  iQiyi
+http://pic.ktiptv.online:2095/kt3029/29337850/25961
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/ZsyUHEU-Vm4/maxresdefault.jpg" group-title="MOVIE FOR YOU", IMC
@@ -474,6 +488,12 @@ http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1318
 http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1317
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 11 
 http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
+
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16072" ,Star Sports Select 1
+http://pic.ktiptv.online:2095/kt3029/29337850/905937
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16074" , Star Sports Select 2
+http://pic.ktiptv.online:2095/kt3029/29337850/905938
 
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.imgur.com/WK3keM9.png" tvg-id="CCTVBilliards.cn@HD" ,CCTV-Billiards FHD
