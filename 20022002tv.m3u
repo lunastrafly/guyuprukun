@@ -1125,15 +1125,9 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash-sd/enc/ln7isfb6fz/out/v
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SRxgLhWT/ezgif-421d49f0a70b777e.png" group-title="SPORT FOR YOU" ,SKY SPORTS PREMIER LEAGUE
 http://6e4d1ed1.edmonst.net/iptv/ZLRHFYSV5TCUS5FYPSPUR29F/9334/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/NjQvzCYs/ezgif-494f04735f0303f3.png"group-title="SPORT FOR YOU" ,SKY SPORTS F1
-#EXTVLCOPT:http-referrer=https://cdn.stmify.com/
-https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qq8Sk5dt/ezgif-220cd37ec7619cae.png"group-title="SPORT FOR YOU" ,SKY SPORTS FOOTBALL
 http://6e4d1ed1.edmonst.net/iptv/ZLRHFYSV5TCUS5FYPSPUR29F/9289/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/8zmZBW81/ezgif-379c7d6bbef087f7.png"group-title="SPORT FOR YOU" ,SKY SPORTS GOLF
-http://167.88.62.43:64023/0.ts
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fT7KBB8W/sky-sport-bundesliga-de.png" group-title="SPORT FOR YOU",SKY SPORT BUNDESLIGA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1195,11 +1189,6 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/l1pw9fzori/out/v1
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Pqf9m45r/ezgif-89578ec66e59c541.png".group-title="SPORT FOR YOU" ,SKY SPORT MOTO GP
-http://sansat.life:25461/live/02081216742655/bMKwqKe4cOvNKlx/193130.ts
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/G3W7MBrq/sky-sport-24-it.png" group-title="SPORT FOR YOU" ,SKY SPORT 24
-http://sansat.life:25461/live/02081216742655/bMKwqKe4cOvNKlx/193124.ts
 
 <================>
 
