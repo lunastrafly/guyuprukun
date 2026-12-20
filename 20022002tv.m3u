@@ -42,6 +42,9 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_8/dash.mpd
 
+#EXTINF:-1 tvg-logo="https://mediaready.vr.ctrp.astro.com.my/astro/image/fetch/f_auto,fl_lossy,q_100,h_auto,w_300/https://datastore.vr.ctrp.sooka.my/content/images/a38dacKCM_NEW_IVP_LAND_1280x720.jpg"group-title="LIVE TV FOR YOU",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+
 <================><================>
 
 #EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQqCqAgNvcXSa_JrIcGinhxdTC69Pn13WYV8JSVAIDbA&s", OH MY CERIA
@@ -252,6 +255,9 @@ https://a156aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/utc
 #EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffbf50c99-ff55-46e0-b97a-c8cd1edf1eeb%2FPBSNature_artwork_horizontal_w_text_RDX.jpg" group-title="LIVE TV FOR YOU",PBS NATURE
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qi23sqygqv/out/v1/cb1c6fe397164335b456dd8a33cb821b/cenc.mpd?encoding=segmentBase
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="LIVE TV FOR YOU",DISCOVERY TURBO
+http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:A1
+
 
 
 
@@ -370,15 +376,25 @@ https://dsgtq5sngxkde.cloudfront.net/hitsnow/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/lifetime/index.m3u8
 
-#EXTINF:-1 tvg-id="tvNAsia.hk@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthmXeQJF-EDTeh4eJF4b8-kmux5SuT_6jIYrr2plMqQ&s=10" group-title="MOVIE FOR YOU",TVN (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/tvn/1024.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWK3BZzGxsQlphvhqpzrc7Hb63KvNWgS4RwxB1r4BGcg&s=10" group-title="MOVIE FOR YOU",TVN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvn/index.m3u8
 
-#EXTINF:-1 tvg-id="tvNMoviesAsia.hk@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpUamhoimzRCyUbKubuxr4OMcd72ZEIOKOrN6n2jrKiA&s" group-title="MOVIE FOR YOU",TvN movies HD (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/tvnmovies/1024.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSntREjLdDR4rClJzY-jZsgc0d_o72-7aqusq_bDsKugg&s=10" group-title="MOVIE FOR YOU",TVN MOVIES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvnmovies/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROEh1lLF-HV3e-Qtr1ch9h9cD_hr77gNBAq6som4BaUA&s=10" group-title="MOVIE FOR YOU",HISTORY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://content.osgnetworks.tv/shows/oc-generic-about.jpg" group-title="MOVIE FOR YOU",OUTDOOR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/outdoor/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr9rKyUxs--c71bG2vzurTPHPia1nnZ-Xv33_lCnU4vOpqAaNzyQAWnh_y&s=10" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" group-title="MOVIE FOR YOU",K-DRAMA+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
@@ -1118,198 +1134,7 @@ http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/856.ts
 
 <================><================>
 
-#EXTINF:-1 tvg-id="124" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS82MTEvODY0NjExLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Women's Super League 2026/27 • Aston Villa vs London City Lionesses (19:35 WIB • 19/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_124
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/index.mpd
-
-#EXTINF:-1 tvg-id="123" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS82MzUvODY0NjM1LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Women's Super League 2026/27 • Brighton vs Chelsea (19:35 WIB • 19/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_123
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8yMTIvODY0MjEyLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Sevilla vs Racing de Santander (19:55 WIB • 19/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8yMjIvODY0MjIyLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Valencia vs Espanyol (22:10 WIB • 19/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="119" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS83MjUvODY0NzI1LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Saudi Super Cup 26/27 • Al Qadisiyah vs Al Ahli - Semifinal (22:55 WIB • 19/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_119
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS81MzgvODY0NTM4LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Osasuna vs Villarreal (00:25 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="1012" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS83ODEvODYzNzgxLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Bundesliga 2026/27 • RB Leipzig vs Borussia Dortmund (00:25 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_1012
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/113af3d432214f62bd6815f976bf2cd6/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS81NDUvODY0NTQ1LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Barcelona vs Real Sociedad (02:55 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="112" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS83NzEvODY0NzcxLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Hydroplus KejurNas 2026 Final (10:00 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_112
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd
-
-#EXTINF:-1 tvg-id="113" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8wMjQvODY0MDI0LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Men's Korean V-League 2026/27 • Samsung Bluefangs vs OK Savingbank (12:00 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_113
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd
-
-#EXTINF:-1 tvg-id="113" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8xOTcvODQ2MTk3LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Women's Korean V-League 2026/27 • Soop vs Jungkwangjang (14:00 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_113
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd
-
-#EXTINF:-1 tvg-id="124" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8yOTQvODY1Mjk0LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Women's Super League 2026/27 • Man City vs Everton (18:50 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_124
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS81NjIvODY0NTYyLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Rayo Vallecano vs Malaga (19:55 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS81ODIvODY0NTgyLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Celta Vigo vs Atletico Madrid (22:10 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="119" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS83NDEvODY0NzQxLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Saudi Super Cup 26/27 • Al Nassr vs Al Kholood - Semifinal (22:55 WIB • 20/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_119
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd
-
-#EXTINF:-1 tvg-id="123" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS81ODgvODY0NTg4LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Getafe vs Levante (00:25 WIB • 21/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_123
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8zMjgvODY1MzI4LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Alaves vs Elche (00:25 WIB • 21/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="123" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS80NTUvODY1NDU1LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2 2026/27 • Castellon vs Granada (02:52 WIB • 21/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_123
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8zMzgvODY1MzM4LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Deportivo vs Real Madrid (02:55 WIB • 21/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="119" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8yMjcvODI0MjI3LVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Roshn Saudi League 26/27 • Al Riyadh vs Al Hilal (21:40 WIB • 21/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_119
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd
-
-#EXTINF:-1 tvg-id="122" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8zODEvODY1MzgxLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] LaLiga 2026/27 • Athletic Bilbao vs Real Betis (02:55 WIB • 22/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_122
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-
-#EXTINF:-1 tvg-id="115" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8zNTMvODY1MzUzLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Drawing AFC U17 Women's Asian Cup China 2027 (14:00 WIB • 22/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_115
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/63c0da12bb4d48afbaf053f51dff2353/index.mpd
-
-#EXTINF:-1 tvg-id="112" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8yNTMvODMxMjUzLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Women's Korean V-League 2026/27 • GS Caltex vs Korea Ex Corp (17:00 WIB • 22/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://abajamu.shop/l3v2/drm/no_112
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd
-
-#EXTINF:-1 tvg-id="113" tvg-logo="https://visiondarigroup.maling.pl/cover2.php?url=aHR0cHM6Ly93d3cudmlzaW9ucGx1cy5pZC9pbWFnZXMvcmVwb3NpdG9yeS8yMzIvODMxMjMyLVNOQVBTSE9ULW0uanBn&status=JADWAL&v=36" group-title="🔴EVENT UPCOMING",⏳ [Upcoming] Men's Korean V-League 2026/27 • Korean Air vs Hyundai Skywalkers (17:00 WIB • 22/12/2026)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://l3v3.maling.pl/drm/no_113
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd
-
+MALINGAN
 
 <================><================>
 <================> PLUTOTV <================>
