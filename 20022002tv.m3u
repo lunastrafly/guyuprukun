@@ -237,7 +237,7 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnnS5Nl95tjkHp2Yy10i2XHw
 #EXTINF:-1 tvg-logo="https://blog.logomyway.com/wp-content/uploads/2017/01/nba-logo-design.jpg" group-title="LIVE FOR YOU",NBA VIP
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd
 
-#EXTINF:-1 tvg-id="FightSports.us@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" group-title="LIVE TV FOR YOU" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_fightsport.png",Fight Sports
+#EXTINF:-1 tvg-id="FightSports.us@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" group-title="LIVE FOR YOU" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_fightsport.png",Fight Sports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/fightsports/index.m3u8
@@ -738,7 +738,10 @@ http://pic.ktiptv.online:2095/kt3029/29337850/905938
 #KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
 #KODIPROP:http-referrer="http://starhub.pro"
 #KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/9400.m3u8
+https://sflex.fun/SFlex-StarShare/98864.m3u8
+
+##https://sflex.fun/SFlex-StarShare/9400.m3u8
+
 
 #EXTINF:-1 tvg-id="9401" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgTkv7Dx_W8Fj7Yelz5DFFUXIWK09DFmyVriSrnB-QQ&s=10" group-title="SPORT FOR YOU",Star Sports Select 2 (FHD)
 #KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
