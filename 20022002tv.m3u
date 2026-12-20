@@ -858,7 +858,7 @@ http://192.187.124.34:81/live/jcqs.m3u8
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI BASKETBALL
 http://192.187.124.34:81/live/jclq.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="EXYU: PREMIER LEAGUE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXdt5ShpJWI_Xu-Gp2NK_aa_2OiIfSZAymYRtAV4EdwA&s=10" group-title="SPORT FOR YOU", PREMIER LEAGUE - XY
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: PREMIER LEAGUE" tvg-logo="https://www.vidio.com/blog/wp-content/uploads/sites/2/2020/06/Liga-Inggris-1.png" group-title="SPORT FOR YOU", PREMIER LEAGUE - XY
 http://31.43.191.125:8080/VIP013211728933530110/a1ab7f001e54/144542
 
 #EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_HG9s1q4DAYkAts21o9HfW1o6zZoElFNik37tiMC9Zw&s=10" group-title="SPORT FOR YOU",GR: NOVA SPORTS 1
@@ -885,7 +885,7 @@ http://31.43.191.125:8080/VIP013211728933530110/a1ab7f001e54/157422
 http://31.43.191.125:8080/VIP013211728933530110/a1ab7f001e54/157424
 #EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS PRIME" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFR43TfwU5EFaL-4f4nH-HhbAM5DGMrCRDBkZ0Zmru&s" group-title="SPORT FOR YOU",GR: NOVA SPORTS PRIME
 http://31.43.191.125:8080/VIP013211728933530110/a1ab7f001e54/157425
-#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS START" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f5/Nova_Sports_Start_V2021.svg/revision/latest?cb=20231011042126" group-title="SPORT FOR YOU",GR: NOVA SPORTS START
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS START" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDhSK4GVIj7Cnoxmdv6DE84BYr9v7CJm1TUmGncxVfsA&s=10" group-title="SPORT FOR YOU",GR: NOVA SPORTS START
 http://31.43.191.125:8080/VIP013211728933530110/a1ab7f001e54/157426
 
 #EXTINF:-1 group-title="LIVE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlxe6595b2feXeadx4C7Mc88zwXtR0_NNA923a6qOw_w&s", BEIN SPORTS 1
