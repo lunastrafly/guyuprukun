@@ -740,9 +740,6 @@ http://pic.ktiptv.online:2095/kt3029/29337850/905938
 #KODIPROP:http-origin="http://starhub.pro/"
 https://sflex.fun/SFlex-StarShare/98864.m3u8
 
-##https://sflex.fun/SFlex-StarShare/9400.m3u8
-
-
 #EXTINF:-1 tvg-id="9401" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgTkv7Dx_W8Fj7Yelz5DFFUXIWK09DFmyVriSrnB-QQ&s=10" group-title="SPORT FOR YOU",Star Sports Select 2 (FHD)
 #KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
 #KODIPROP:http-referrer="http://starhub.pro"
