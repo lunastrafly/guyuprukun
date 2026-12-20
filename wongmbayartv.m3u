@@ -6,9 +6,6 @@
 
 
 
-<================><================>
-
-
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://thumbor.prod.vidiocdn.com/utHf_OtkSfN2Y7rYBdIYUH6wGBM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg", MAKKAH - Saudi Quran TV (قناة القرآن الكريم)
 https://astatv.karaa.web.id/api/s/i10112.m3u8
 
@@ -44,6 +41,9 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTINF:-1 tvg-id="Asian.my" group-title="LIVE TV FOR YOU" tvg-logo="https://i.ibb.co/bDttQhh/Asian.png",903 Asian
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_8/dash.mpd
+
+#EXTINF:-1 tvg-logo="https://mediaready.vr.ctrp.astro.com.my/astro/image/fetch/f_auto,fl_lossy,q_100,h_auto,w_300/https://datastore.vr.ctrp.sooka.my/content/images/a38dacKCM_NEW_IVP_LAND_1280x720.jpg"group-title="LIVE TV FOR YOU",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 
 <================><================>
 
@@ -86,6 +86,150 @@ https://amg01314-cgtn-amg01314c7-rakuten-gb-10206.playouts.now.amagi.tv/ts-eu-w1
 https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=922&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=vevo-pop-uk_uk&ads_rtv_content_id=5978&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=5e490832-5ca9-4ed9-ba2a-52500caa0c67&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 
 <================><================>
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU" ,BEIN SPORTS 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=122&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU",BEIN SPORTS 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/bein1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU",BEIN SPORTS 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=123&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU",BEIN SPORTS 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/bein2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU",BEIN SPORTS 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=124&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/index.mpd
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU",BEIN SPORTS 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/bein3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU",BEIN SPORTS 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=125&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/2e55bc8199044c27b1dbb827af65a04f/index.mpd
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWM8pVDrSNSj-n7D9JJ6pjD8AjZFKtcjudSEzMxkr_dg&s=10" group-title="LIVE FOR YOU",BEIN SPORTS 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=126&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/fe4d00f07e2f43b789102b84b4d243a9/index.mpd
+
+<================><================>
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nrHZgsfm/sportstars-id.png" group-title="LIVE FOR YOU",SPORTSTARS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=112&type=license
+https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nrHZgsfm/sportstars-id.png",SPORTSTARS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2SqYsRMX/sportstars-2-id.png" group-title="LIVE FOR YOU",SPORTSTARS 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=113&type=license
+https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2SqYsRMX/sportstars-2-id.png",SPORTSTARS 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hjnqQJjy/sportstars-3-id.png" group-title="LIVE FOR YOU",SPORTSTARS 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=114&type=license
+https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hjnqQJjy/sportstars-3-id.png",SPORTSTARS 3
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=114
+##https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=114
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hjnqQJjy/sportstars-3-id.png",SPORTSTARS 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/ss3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4yNkwrpp/sportstars-4-id.png",SPORTSTARS 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=205&type=license
+##https://d2xz2v5wuvgur6.cloudfront.net/out/v1/2fcc58ccec8c45e9aa094fb980eb642d/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4yNkwrpp/sportstars-4-id.png",SPORTSTARS 4
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=205
+##https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=205
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4yNkwrpp/sportstars-4-id.png" group-title="LIVE FOR YOU",SPORTSTARS 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+##https://dsgtq5sngxkde.cloudfront.net/ss4/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHpbxjF/soccer-channel-id.png",SOCCER CHANNEL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=115&type=license
+##https://d2xz2v5wuvgur6.cloudfront.net/out/v1/63c0da12bb4d48afbaf053f51dff2353/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHpbxjF/soccer-channel-id.png",SOCCER CHANNEL
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=115
+##https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=115
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHpbxjF/soccer-channel-id.png" group-title="LIVE FOR YOU",SOCCER CHANNEL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnnS5Nl95tjkHp2Yy10i2XHw
+
+
+<================><================>
+
+
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
@@ -202,6 +346,9 @@ https://a156aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/utc
 #KODIPROP:inputstream.adaptive.license_key=c9d9ff22763b83b4ff72001f9ce632c5:b55821341a79541aba79b759cc823be1
 #EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffbf50c99-ff55-46e0-b97a-c8cd1edf1eeb%2FPBSNature_artwork_horizontal_w_text_RDX.jpg" group-title="LIVE TV FOR YOU",PBS NATURE
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qi23sqygqv/out/v1/cb1c6fe397164335b456dd8a33cb821b/cenc.mpd?encoding=segmentBase
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="LIVE TV FOR YOU",DISCOVERY TURBO
+http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:A1
 
 
 
@@ -321,15 +468,25 @@ https://dsgtq5sngxkde.cloudfront.net/hitsnow/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/lifetime/index.m3u8
 
-#EXTINF:-1 tvg-id="tvNAsia.hk@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthmXeQJF-EDTeh4eJF4b8-kmux5SuT_6jIYrr2plMqQ&s=10" group-title="MOVIE FOR YOU",TVN (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/tvn/1024.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWK3BZzGxsQlphvhqpzrc7Hb63KvNWgS4RwxB1r4BGcg&s=10" group-title="MOVIE FOR YOU",TVN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvn/index.m3u8
 
-#EXTINF:-1 tvg-id="tvNMoviesAsia.hk@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpUamhoimzRCyUbKubuxr4OMcd72ZEIOKOrN6n2jrKiA&s" group-title="MOVIE FOR YOU",TvN movies HD (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/tvnmovies/1024.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSntREjLdDR4rClJzY-jZsgc0d_o72-7aqusq_bDsKugg&s=10" group-title="MOVIE FOR YOU",TVN MOVIES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvnmovies/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROEh1lLF-HV3e-Qtr1ch9h9cD_hr77gNBAq6som4BaUA&s=10" group-title="MOVIE FOR YOU",HISTORY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://content.osgnetworks.tv/shows/oc-generic-about.jpg" group-title="MOVIE FOR YOU",OUTDOOR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/outdoor/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr9rKyUxs--c71bG2vzurTPHPia1nnZ-Xv33_lCnU4vOpqAaNzyQAWnh_y&s=10" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" group-title="MOVIE FOR YOU",K-DRAMA+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
@@ -447,6 +604,58 @@ https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/
 
 
 <================><================>
+#EXTINF:-1 tvg-id="98842" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSaVUhuMv6nxjUx-czBdQ4Kt2j2u09jCCSFqmxcGIMrA&s=10" group-title="MOVIE FOR YOU",IN: STAR MOVIE
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98842.m3u8
+
+#EXTINF:-1 tvg-id="98843" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2O9mGumYQxNUGKFVTYNfOHwgvMd3vDwNoSOwW5TzSWg&s=10" group-title="MOVIE FOR YOU",IN: STAR MOVIE SELECT
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98843.m3u8
+
+#EXTINF:-1 tvg-id="98879" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbjkTRW9F_bDqR-zgVxo9Ahu-O1MMOGo0Xtez8_9MqJ7BZi8WdQ-tQrTQ&s=10" group-title="MOVIE FOR YOU",IN: Colors INFINITY
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98879.m3u8
+
+#EXTINF:-1 tvg-id="232" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_1170,h_658,c_scale/resources/0-9-tvhd_0/list/1920x1080list8cecf80ef6884ff09063a5abd21f81d6.jpg" group-title="MOVIE FOR YOU",IN: & TV HD
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/232.m3u8
+
+#EXTINF:-1 tvg-id="231" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVdv_RU6RYd0t6LxCF2pwi55i0GWQ25_voml0P29QtSw&s" group-title="MOVIE FOR YOU",IN: & PICTURES HD
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/231.m3u8
+
+#EXTINF:-1 tvg-id="20648" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSac_obwJ8U1sHl_LXrnvqTUuSTLCl9vhy_ReTLmEszvA&s=10" group-title="MOVIE FOR YOU",IN: & XPLOR (FHD)
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/20648.m3u8
+
+#EXTINF:-1 tvg-id="151" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkLdGKwDViKOs91kKeaxyQkFTKV-NxRsY1WAbordmgQ&s=10" group-title="MOVIE FOR YOU",IN: SONY MAX
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98857.m3u8
+
+#EXTINF:-1 tvg-id="98846" tvg-logo="https://www.epgschedule.com/images/channels/sony-pix-hd.png" group-title="MOVIE FOR YOU",IN: SONY PIX
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98846.m3u8
+
+
+<================><================>
+
+
 
 #EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://static.fabrik.io/1e0s/792edc4f213201c7.jpg?lossless=1&w=3840&h=5120&fit=max&s=2921bd1a808f4d78e2eebee69bf69450" group-title="MOVIE FOR YOU", AFN - Asian Food Network
 http://013tv.com:8080/F33848/cbd9779b/298503
@@ -513,34 +722,41 @@ http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146816
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-QqdE4ERqdNVZOoGKvM7ehdg3RHYYThgkkyFK-PLng&s=10",Astro Premier League 2
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146815
 
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 01 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1326
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 02 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1325
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 03 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1324
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 04 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1323
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 05 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1322
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 06 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1321
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 07 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1320
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 08 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1319
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 09 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1318
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 10 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1317
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 11 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTBMGvc2f-fsaBh8qMkB3_11-ElgM3SfVqqJT_VySIUg&s=10" group-title="SPORT FOR YOU",SBS SPORTS
+http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_sports
+http://167.88.62.43:64029/0.ts
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="SPORT FOR YOU" ,JTBC GOLF&SPORTS
+http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16072" ,Star Sports Select 1
 http://pic.ktiptv.online:2095/kt3029/29337850/905937
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16074" , Star Sports Select 2
 http://pic.ktiptv.online:2095/kt3029/29337850/905938
+
+#EXTINF:-1 tvg-id="9400" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgTkv7Dx_W8Fj7Yelz5DFFUXIWK09DFmyVriSrnB-QQ&s=10" group-title="SPORT FOR YOU",Star Sports Select 1 (FHD)
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/9400.m3u8
+
+#EXTINF:-1 tvg-id="9401" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgTkv7Dx_W8Fj7Yelz5DFFUXIWK09DFmyVriSrnB-QQ&s=10" group-title="SPORT FOR YOU",Star Sports Select 2 (FHD)
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/9401.m3u8
+
+#EXTINF:-1 tvg-id="659426" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQulTX-CFcdEfgMYUbQdKHkXAbE08huA8yV1JaHeox7Kg&s=10" group-title="SPORT FOR YOU",DAZN 1 -HD (Ger) ''hevc h.265''
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/659426.m3u8
+
+#EXTINF:-1 tvg-id="659427" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQulTX-CFcdEfgMYUbQdKHkXAbE08huA8yV1JaHeox7Kg&s=10" group-title="SPORT FOR YOU",DAZN 2 -HD (Ger) ''hevc h.265''
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/659427.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7fRJCznTcBlBV6-HyO0hNkClgIbuxk0GlkBhgJ7fE1A&s=10" group-title="SPORT FOR YOU", SportTV 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -641,7 +857,6 @@ http://192.187.124.34:81/live/jcqs.m3u8
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI BASKETBALL
 http://192.187.124.34:81/live/jclq.m3u8
-
 
 #EXTINF:-1 group-title="LIVE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlxe6595b2feXeadx4C7Mc88zwXtR0_NNA923a6qOw_w&s", BEIN SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -930,8 +1145,71 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash-sd/enc/ln7isfb6fz/out/v
 
 <================>
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="SPORT FOR YOU" ,JTBC GOLF&SPORTS
-http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0O-yFA3NUbqjsG5WSfvEhbBaej522MVNs-8O3RxND9Q&s=10" group-title="SPORT FOR YOU" ,SKY SPORT + PREMIER LEAGUE 
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fT7KBB8W/sky-sport-bundesliga-de.png" group-title="SPORT FOR YOU",SKY SPORT BUNDESLIGA
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fT7KBB8W/sky-sport-bundesliga-de.png" group-title="SPORT FOR YOU" ,SKY SPORT BUNDESLIGA 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fT7KBB8W/sky-sport-bundesliga-de.png".group-title="SPORT FOR YOU" ,SKY SPORT BUNDESLIGA 3
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fT7KBB8W/sky-sport-bundesliga-de.png".group-title="SPORT FOR YOU" ,SKY SPORT BUNDESLIGA 4
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J7GvYVXG/sky-sport-mix-de.png" group-title="SPORT FOR YOU" ,SKY SPORT MIX
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cJx5QVZd/sky-sport-top-event-de.png".group-title="SPORT FOR YOU" ,SKY SPORT TOP EVENT
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d1MZMK1c/sky-sport-golf-de.png".group-title="SPORT FOR YOU" ,SKY SPORT GOLF
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C1DDdxtv/sky-sport-tennis-de.png". group-title="SPORT FOR YOU" ,SKY SPORT TENNIS
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gJTNF83P/sky-sport-f1-de.png" group-title="SPORT FOR YOU" ,SKY SPORT F1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+
+
+
+
+<================>
+
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
@@ -967,6 +1245,30 @@ http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY TEN 5
 http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 01 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1326
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 02 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1325
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 03 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1324
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 04 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1323
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 05 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1322
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 06 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1321
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 07 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1320
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 08 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1319
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 09 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1318
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 10 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1317
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 11 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
+
+
 <================><================>
 
 #EXTINF:-1 tvg-logo="https://prod.beinsports.com/_next/image?url=%2Fimages%2Fsmart_banner_logo.png&w=128&q=75" group-title="BEIN-AR", AR: BEIN SPORTS 1 AR
@@ -993,6 +1295,11 @@ http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/847.ts
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/M56SWHlf6rqIBA==/aa71a8f9-ba53-4a67-be44-b0e7a0fb6bbe/CPwDEJ0COgUxLjEuOQ==" group-title="BEIN-AR", AR: BEIN SPORTS XTRA AR
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/856.ts
 #http://31.43.191.125:8080/vip7201770826573/415c945b71e8/856
+
+
+<================><================>
+
+MALINGAN
 
 <================><================>
 <================> PLUTOTV <================>
