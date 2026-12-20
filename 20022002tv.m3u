@@ -746,6 +746,18 @@ https://sflex.fun/SFlex-StarShare/9400.m3u8
 #KODIPROP:http-origin="http://starhub.pro/"
 https://sflex.fun/SFlex-StarShare/9401.m3u8
 
+#EXTINF:-1 tvg-id="659426" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQulTX-CFcdEfgMYUbQdKHkXAbE08huA8yV1JaHeox7Kg&s=10" group-title="SPORT FOR YOU",DAZN 1 -HD (Ger) ''hevc h.265''
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/659426.m3u8
+
+#EXTINF:-1 tvg-id="659427" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQulTX-CFcdEfgMYUbQdKHkXAbE08huA8yV1JaHeox7Kg&s=10" group-title="SPORT FOR YOU",DAZN 2 -HD (Ger) ''hevc h.265''
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/659427.m3u8
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7fRJCznTcBlBV6-HyO0hNkClgIbuxk0GlkBhgJ7fE1A&s=10" group-title="SPORT FOR YOU", SportTV 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
