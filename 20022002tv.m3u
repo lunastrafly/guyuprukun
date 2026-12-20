@@ -604,13 +604,13 @@ https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/
 
 
 <================><================>
-#EXTINF:-1 tvg-id="98842" tvg-logo="https://adgully.com/img/800/2010-07-Star-Movies.jpg" group-title="MOVIE FOR YOU",IN: STAR MOVIE
+#EXTINF:-1 tvg-id="98842" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSaVUhuMv6nxjUx-czBdQ4Kt2j2u09jCCSFqmxcGIMrA&s=10" group-title="MOVIE FOR YOU",IN: STAR MOVIE
 #KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
 #KODIPROP:http-referrer="http://starhub.pro"
 #KODIPROP:http-origin="http://starhub.pro/"
 https://sflex.fun/SFlex-StarShare/98842.m3u8
 
-#EXTINF:-1 tvg-id="98843" tvg-logo="https://adgully.com/img/800/202003/star-movies-select-hd.png.jpg" group-title="MOVIE FOR YOU",IN: STAR MOVIE SELECT
+#EXTINF:-1 tvg-id="98843" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2O9mGumYQxNUGKFVTYNfOHwgvMd3vDwNoSOwW5TzSWg&s=10" group-title="MOVIE FOR YOU",IN: STAR MOVIE SELECT
 #KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
 #KODIPROP:http-referrer="http://starhub.pro"
 #KODIPROP:http-origin="http://starhub.pro/"
@@ -640,11 +640,11 @@ https://sflex.fun/SFlex-StarShare/231.m3u8
 #KODIPROP:http-origin="http://starhub.pro/"
 https://sflex.fun/SFlex-StarShare/20648.m3u8
 
-#EXTINF:-1 tvg-id="151" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkLdGKwDViKOs91kKeaxyQkFTKV-NxRsY1WAbordmgQ&s=10" group-title="MOVIE FOR YOU",IN: SONY MAX HD
+#EXTINF:-1 tvg-id="151" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkLdGKwDViKOs91kKeaxyQkFTKV-NxRsY1WAbordmgQ&s=10" group-title="MOVIE FOR YOU",IN: SONY MAX
 #KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
 #KODIPROP:http-referrer="http://starhub.pro"
 #KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/151.m3u8
+https://sflex.fun/SFlex-StarShare/98857.m3u8
 
 #EXTINF:-1 tvg-id="98846" tvg-logo="https://www.epgschedule.com/images/channels/sony-pix-hd.png" group-title="MOVIE FOR YOU",IN: SONY PIX
 #KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
