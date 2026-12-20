@@ -758,6 +758,18 @@ http://pic.ktiptv.online:2095/kt3029/29337850/905937
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16074" , Star Sports Select 2
 http://pic.ktiptv.online:2095/kt3029/29337850/905938
 
+#EXTINF:-1 tvg-id="9400" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgTkv7Dx_W8Fj7Yelz5DFFUXIWK09DFmyVriSrnB-QQ&s=10" group-title="SPORT FOR YOU",Star Sports Select 1 (FHD)
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/9400.m3u8
+
+#EXTINF:-1 tvg-id="9401" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgTkv7Dx_W8Fj7Yelz5DFFUXIWK09DFmyVriSrnB-QQ&s=10" group-title="SPORT FOR YOU",Star Sports Select 2 (FHD)
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/9401.m3u8
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7fRJCznTcBlBV6-HyO0hNkClgIbuxk0GlkBhgJ7fE1A&s=10" group-title="SPORT FOR YOU", SportTV 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
