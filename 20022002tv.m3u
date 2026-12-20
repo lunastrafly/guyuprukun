@@ -604,6 +604,58 @@ https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/
 
 
 <================><================>
+#EXTINF:-1 tvg-id="98842" tvg-logo="https://adgully.com/img/800/2010-07-Star-Movies.jpg" group-title="MOVIE FOR YOU",IN: STAR MOVIE
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98842.m3u8
+
+#EXTINF:-1 tvg-id="98843" tvg-logo="https://adgully.com/img/800/202003/star-movies-select-hd.png.jpg" group-title="MOVIE FOR YOU",IN: STAR MOVIE SELECT
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98843.m3u8
+
+#EXTINF:-1 tvg-id="98879" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbjkTRW9F_bDqR-zgVxo9Ahu-O1MMOGo0Xtez8_9MqJ7BZi8WdQ-tQrTQ&s=10" group-title="MOVIE FOR YOU",IN: Colors INFINITY
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98879.m3u8
+
+#EXTINF:-1 tvg-id="232" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_1170,h_658,c_scale/resources/0-9-tvhd_0/list/1920x1080list8cecf80ef6884ff09063a5abd21f81d6.jpg" group-title="MOVIE FOR YOU",IN: & TV HD
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/232.m3u8
+
+#EXTINF:-1 tvg-id="231" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVdv_RU6RYd0t6LxCF2pwi55i0GWQ25_voml0P29QtSw&s" group-title="MOVIE FOR YOU",IN: & PICTURES HD
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/231.m3u8
+
+#EXTINF:-1 tvg-id="20648" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSac_obwJ8U1sHl_LXrnvqTUuSTLCl9vhy_ReTLmEszvA&s=10" group-title="MOVIE FOR YOU",IN: & XPLOR (FHD)
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/20648.m3u8
+
+#EXTINF:-1 tvg-id="151" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkLdGKwDViKOs91kKeaxyQkFTKV-NxRsY1WAbordmgQ&s=10" group-title="MOVIE FOR YOU",IN: SONY MAX HD
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/151.m3u8
+
+#EXTINF:-1 tvg-id="98846" tvg-logo="https://www.epgschedule.com/images/channels/sony-pix-hd.png" group-title="MOVIE FOR YOU",IN: SONY PIX
+#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
+#KODIPROP:http-referrer="http://starhub.pro"
+#KODIPROP:http-origin="http://starhub.pro/"
+https://sflex.fun/SFlex-StarShare/98846.m3u8
+
+
+<================><================>
+
+
 
 #EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://static.fabrik.io/1e0s/792edc4f213201c7.jpg?lossless=1&w=3840&h=5120&fit=max&s=2921bd1a808f4d78e2eebee69bf69450" group-title="MOVIE FOR YOU", AFN - Asian Food Network
 http://013tv.com:8080/F33848/cbd9779b/298503
