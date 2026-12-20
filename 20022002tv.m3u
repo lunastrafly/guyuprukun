@@ -729,30 +729,6 @@ http://167.88.62.43:64029/0.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="SPORT FOR YOU" ,JTBC GOLF&SPORTS
 http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
 
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 01 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1326
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 02 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1325
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 03 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1324
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 04 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1323
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 05 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1322
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 06 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1321
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 07 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1320
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 08 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1319
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 09 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1318
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 10 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1317
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 11 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
-
-
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16072" ,Star Sports Select 1
 http://pic.ktiptv.online:2095/kt3029/29337850/905937
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16074" , Star Sports Select 2
@@ -869,9 +845,6 @@ http://192.187.124.34:81/live/jcqs.m3u8
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAnxJzvv6GvzwCXvP5YxrsyCwiTfmdXlq33iDu2PdoVQ&s=10",BSPORT JINGCAI BASKETBALL
 http://192.187.124.34:81/live/jclq.m3u8
-
-
-
 
 #EXTINF:-1 group-title="LIVE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlxe6595b2feXeadx4C7Mc88zwXtR0_NNA923a6qOw_w&s", BEIN SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -1259,6 +1232,30 @@ http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=15301&deviceMac=00:1A:79:0E:F
 http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY TEN 5
 http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 01 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1326
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 02 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1325
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 03 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1324
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 04 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1323
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 05 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1322
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 06 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1321
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 07 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1320
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 08 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1319
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 09 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1318
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 10 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1317
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 11 
+http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
+
 
 <================><================>
 
