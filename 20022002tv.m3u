@@ -1235,8 +1235,43 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
 
+<=========KILAT=======>
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLyNrmkVe21HGE-U10GwAuSujI09hhsDVvEI9_S_ZqCVKcZNJ1UA22CSE&s=10",SKY SPORT F1
+#EXTGRP:LIVE FOR YOU
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://tv.canal86.my.id/kilatlive/live/0b845691-3eaa-48f2-b977-8e56ca6014c5.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNm0YtybPvfnIfK7yZrnb9JW-KHSsEUXfsr2KphtlFQ&s=10",SKY SPORT Moto GP
+#EXTGRP:LIVE FOR YOU
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://tv.canal86.my.id/kilatlive/live/34218202-6e67-42b1-9d35-511ff2838a99.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNqOaNokScbQdOHw_-FfpjqsgsW1U8bMjx2uLROoU6hQ&s=10",SKY Sports Premier League
+#EXTGRP:LIVE FOR YOU
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://tv.canal86.my.id/kilatlive/live/6fcd386a-4c29-43db-bcee-9d8bafd0fafb.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9EwNsOYsiB4CwGyL40UeHUIC9nTLoSK02SgnN24sqUg&s=10",Sky Sports Football
+#EXTGRP:LIVE FOR YOU
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://tv.canal86.my.id/kilatlive/live/f73c69e7-a44b-4426-afb8-039bb864dd9a.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrdxYIolPA6XrCRkrtGdmVeQcJJ7Ph_lBP9a6TeGYceQ&s=10",SKY Sport Arena
+#EXTGRP:LIVE FOR YOU
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://tv.canal86.my.id/kilatlive/live/3ad71d6b-2279-4a29-99a0-5827c163c1d1.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLW9VwJlSF8d80vI49yZDzNurjyA2Xb7LKZoSeE_nX7Q&s=10",SKY SPORT MIX
+#EXTGRP:LIVE FOR YOU
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+https://tv.canal86.my.id/kilatlive/live/f50347bf-6769-49ec-a8c1-8d5b5d220aef.m3u8
 
 <================>
 
