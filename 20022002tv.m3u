@@ -79,6 +79,9 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGeucJXUGa4Ahkev_1_tK5C-OSRFC9Xc5LGgE_3n8DQ&s=10" group-title="LIVE TV FOR YOU",TRAVEL XP
 https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 
+#EXTINF:-1 channel-id="65367e914f123d000877d021-ca" tvg-id="65367e914f123d000877d021" tvg-chno="790" tvg-name="River Monsters" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUs9sYAY1pBuOh720i5mzBKbnh8Tqb56BZOzs1NZNxfg&s=10" group-title="LIVE TV FOR YOU",River Monsters
+https://jmp2.uk/plu-65367e914f123d000877d021.m3u8
+
 #EXTINF:-1 tvg-id="cgtn-china-travel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Role3Snk9r56sneHGGTbtlUbJ68C1S8h_0viEilm_A&s=10" group-title="LIVE TV FOR YOU",China Travel | CGTN
 https://amg01314-cgtn-amg01314c7-rakuten-gb-10206.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnchinatravel-rakutengb/playlist.m3u8?ads_amagi_channel_id=1067&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary%2Carts%2Coutdoors&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-china-travel_uk&ads_rtv_content_id=7331&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=d11fccbf-c267-41cf-86e6-070480944494&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 
@@ -715,6 +718,16 @@ http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:0
 ###http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
 
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://i.postimg.cc/zvGZSh7s/ezgif-2dcbfe21e36f2e9c.png",NATIONAL GEOGRAPHIC
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+http://23.237.104.106:8080/USA_NAT_GEO/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://i.postimg.cc/CLbXBmwb/ezgif-227e6edc55f8dc15.png",NAT GEO WILD
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/tracks-v1a1/mono.m3u8
+http://88.212.15.29/live/test_ngw/playlist.m3u8
+
+
 <================><================>
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-QqdE4ERqdNVZOoGKvM7ehdg3RHYYThgkkyFK-PLng&s=10",Astro Premier League
@@ -963,6 +976,9 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7
 #EXTINF:-1 tvg-uid="b06d5186c9a546c7a36eaf8c143548e7" data-source="VietnamCH" tvg-logo="https://m.media-amazon.com/images/I/611NwkDJjOL.png",MUTV
 #EXTGRP:LIVE FOR YOU
 http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312824&extension=ts&play_token=3ouilCRXf9
+
+#EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1twnb3vc3n56p1vfg0ulhlj6z0_image-header_pIt_1661948656000&quality=70" group-title="LIVE FOR YOU",Milan TV
+http://team-tv.co:81/milan/index.m3u8
 
 #EXTINF:-1 tvg-id="inter-24-7-eng" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3CWTdo2SUsb2dvZOODnPaPcasY9i1m5kISsY3fpM3yQ&s=10" group-title="LIVE FOR YOU",INTER 24/7
 https://amg27604-amg27604c1-amgplt0165.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1044&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=inter-24-7-eng_uk&ads_rtv_content_id=7046&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=5a65553e-893a-47ff-b351-e51f6f1a6c4a&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
