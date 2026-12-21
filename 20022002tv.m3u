@@ -734,6 +734,26 @@ http://88.212.15.29/live/test_ngw/playlist.m3u8
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146816
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-QqdE4ERqdNVZOoGKvM7ehdg3RHYYThgkkyFK-PLng&s=10",Astro Premier League 2
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146815
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.postimg.cc/FsV7xycL/astro-football-my-png-(132-99).png",ASTRO FOOTBALL
+http://tv.cloudcdn.me:80/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.postimg.cc/3xLNs3nq/astro-sports-plus-my-png-(132-99).png",ASTRO SPORTS PLUS
+http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.postimg.cc/cLd3HT1r/astro-golf-my.png",ASTRO GOLF
+http://tv.cloudcdn.me:80/live.ts?channelId=133089&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.postimg.cc/7YnCp73s/astro-arena-my.png",ASTRO ARENA
+http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.postimg.cc/N0SL1xtF/astro-arena-2-my.png",ASTRO ARENA 2
+http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.postimg.cc/ZqB5KyNk/astro-arena-bola-my.png",ASTRO ARENA BOLA
+http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://i.postimg.cc/hPsjCngg/astro-arena-bola-2-my.png",ASTRO ARENA BOLA 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTBMGvc2f-fsaBh8qMkB3_11-ElgM3SfVqqJT_VySIUg&s=10" group-title="SPORT FOR YOU",SBS SPORTS
 http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_sports
@@ -1005,8 +1025,14 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951203/hls/playlist.m3u8?ads.xumo_c
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="Foxsports1.us" group-title="LIVE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEpa9FwjMskBPIrhsH5OgTN9xfvyKqqFDsX07yt8vaOg&s=10",FS 1 
+#EXTINF:-1 tvg-id="Foxsports1.us" group-title="LIVE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3BfeG-lBmI1PSD6yQ5-HyUe6zerJ2PD--hWZd5hzjxro8y0yasNqI07k&s=10",FS1 
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd
+
+#EXTINF:-1 group-title="LIVE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4hph6TJI5DKqrdW3o8_kfVugGPlvHM_R6bzCkp6rQHg&s=10",FS2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
 
 #EXTINF:-1 group-title="LIVE FOR YOU" tvg-name="FIFA+" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_KdabABsDymT6F9VC9m-4GvnDvEb1LuSSbmcuBmGbxQ&s=10",FIFA+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
