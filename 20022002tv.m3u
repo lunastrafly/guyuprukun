@@ -767,9 +767,9 @@ http://167.88.62.43:64029/0.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="SPORT FOR YOU" ,JTBC GOLF&SPORTS
 http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP3pEBvPEa9bKZukOh_Nc5vN_HbUARi__MVL-aFyFUXA&s=10" group-title="SPORT FOR YOU", StarSports Select 1 HD
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwB7Bqnl0ZueOI88LXF9Ov9tGa7jhNFai1LRWw9G7EhQ&s" group-title="SPORT FOR YOU", StarSports Select 1 HD
 http://tv.cloudcdn.me:80/live.ts?channelId=299&uid=15301&deviceMac=00:1A:79:0E:F8:A1
-#EXTINF:-1 tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7227/597227-h" group-title="SPORT FOR YOU", StarSports Select 2 HD
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwB7Bqnl0ZueOI88LXF9Ov9tGa7jhNFai1LRWw9G7EhQ&s" group-title="SPORT FOR YOU", StarSports Select 2 HD
 http://tv.cloudcdn.me:80/live.ts?channelId=300&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16072" ,Star Sports Select 1
