@@ -1,6 +1,15 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA8Ou6ukluwMCr2mQjLdYz8svNhd_60-8seeUJZnNdvw&s=10" group-title="INFO",LIVE MAKKAH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64)
+https://flv.intechmedia.net/live/ch14.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxYkUAD1KWtOyCWHeptD1uzK0MsD71gCCSJ5cysJQzCw&s=10" group-title="INFO",LIVE MADINAH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64)
+https://flv.intechmedia.net/live/ch13.m3u8
+
+
 <================><================>
 
 <================>NASIONAL<================>
@@ -41,7 +50,16 @@ https://live.cnbcindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://video.detik.com/
 https://live.cnnindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://i.postimg.cc/mr5QpD3T/ezgif-1-5b5ec93378.png",MOJI
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://i.ytimg.com/vi/R7uVgjrXMeg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBngPa7jrJmWGxDcQtn2OTf8WsfQg" group-title="NASIONAL",TVRI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8
+
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-kEy-nNtsjSHiZKAy_8JAwjwBDjGvxXHfUPZnQiwC2g&s=10" group-title="NASIONAL",TVRI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvri/index.m3u8
+
+#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKvrb_phz-qInbsQWuUif9x7yJHwjOIyHWeSgehTahYA6hkSuip2Q4nEg&s=10",MOJI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
 ###https://siger-1.streams.my.id/moji/ngising.m3u8
