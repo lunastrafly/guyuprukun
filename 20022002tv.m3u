@@ -245,6 +245,11 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/fightsports/index.m3u8
 
+#EXTINF:-1 group-title="LIVE FOR YOU" tvg-logo="https://i.postimg.cc/mr5QpD3T/ezgif-1-5b5ec93378.png",MOJI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
+###https://siger-1.streams.my.id/moji/ngising.m3u8
+
 #EXTINF:-1 tvg-logo="https://marketech-apac.com/wp-content/uploads/2025/07/one-championship-relocate-to-thailand.jpg" group-title="LIVE FOR YOU",ONE CHAMPIONSHIP
 #EXTVLCOPT:http-user-agent=VLC/3.0.18
 #KODIPROP:inputstream.adaptive.license_type=clearkey
