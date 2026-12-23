@@ -347,66 +347,84 @@ http://013tv.com:8080/F33848/cbd9779b/298550
 
 <================><================>
 
-#EXTINF:-1 tvg-id="Movies.my" group-title="LIVE TV FOR YOU" tvg-logo="https://i.ibb.co/rGPGVFgD/Movies.png",904 Movies
+#EXTINF:-1 tvg-id="Movies.my" group-title="ENT AND EDU" tvg-logo="https://i.ibb.co/rGPGVFgD/Movies.png",904 Movies
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_11/dash.mpd
 
-#EXTINF:-1 tvg-id="Lifestyle.my" group-title="LIVE TV FOR YOU" tvg-logo="https://i.ibb.co/ymB0zrGW/Lifestyle.png",901 Lifestyle
+#EXTINF:-1 tvg-id="Lifestyle.my" group-title="ENT AND EDU" tvg-logo="https://i.ibb.co/ymB0zrGW/Lifestyle.png",901 Lifestyle
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_10/dash.mpd
 
-#EXTINF:-1 tvg-id="Local.my" group-title="LIVE TV FOR YOU" tvg-logo="https://i.ibb.co/nN95xLMg/Local.png",902 Local
+#EXTINF:-1 tvg-id="Local.my" group-title="ENT AND EDU" tvg-logo="https://i.ibb.co/nN95xLMg/Local.png",902 Local
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_9/dash.mpd
 
-#EXTINF:-1 tvg-id="Asian.my" group-title="LIVE TV FOR YOU" tvg-logo="https://i.ibb.co/bDttQhh/Asian.png",903 Asian
+#EXTINF:-1 tvg-id="Asian.my" group-title="ENT AND EDU" tvg-logo="https://i.ibb.co/bDttQhh/Asian.png",903 Asian
 #EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_8/dash.mpd
 
-#EXTINF:-1 tvg-logo="https://mediaready.vr.ctrp.astro.com.my/astro/image/fetch/f_auto,fl_lossy,q_100,h_auto,w_300/https://datastore.vr.ctrp.sooka.my/content/images/a38dacKCM_NEW_IVP_LAND_1280x720.jpg"group-title="LIVE TV FOR YOU",KCM
+#EXTINF:-1 tvg-logo="https://mediaready.vr.ctrp.astro.com.my/astro/image/fetch/f_auto,fl_lossy,q_100,h_auto,w_300/https://datastore.vr.ctrp.sooka.my/content/images/a38dacKCM_NEW_IVP_LAND_1280x720.jpg"group-title="ENT AND EDU",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 
 <================><================>
 
-#EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQqCqAgNvcXSa_JrIcGinhxdTC69Pn13WYV8JSVAIDbA&s", OH MY CERIA
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQqCqAgNvcXSa_JrIcGinhxdTC69Pn13WYV8JSVAIDbA&s", OH MY CERIA
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 https://f9169865dbd747b4a24602e856a9c7a2.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/951fbca46ac9b52422f8e3d6d4d6dab33623c3cc/FASTOO_CH7_CERIA/dash.mpd
 
-#EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXY3Nu6jLer-k2u7m3y-eI94RoeWGLaFWIPmd5M_lEtQ&s=10",JOM NGAJI
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXY3Nu6jLer-k2u7m3y-eI94RoeWGLaFWIPmd5M_lEtQ&s=10",JOM NGAJI
 https://827f31c3f2824c0c95c7a5190e96e284.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/951fbca46ac9b52422f8e3d6d4d6dab33623c3cc/FASTOO_CH6_JOMNGAJI/dash.mpd
 
-#EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx8APO3jhcJAsQz9wGlpAIC7UJWE_WaSclzTBQQMpo0Q&s=10", TRAVEL & TASTE
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx8APO3jhcJAsQz9wGlpAIC7UJWE_WaSclzTBQQMpo0Q&s=10", TRAVEL & TASTE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
 
-#EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZ13_EitsTc_0uleHZhRQntWj0Eze6lBbh_ZoYWtBrw&s=10", DRAMA HOTPOT
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZ13_EitsTc_0uleHZhRQntWj0Eze6lBbh_ZoYWtBrw&s=10", DRAMA HOTPOT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
 
-#EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPsdDIEaRrfJ289u9a3aDcQI5vsgOnVjGFkaSMtMoOTg&s=10", FILEM MANTAP
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPsdDIEaRrfJ289u9a3aDcQI5vsgOnVjGFkaSMtMoOTg&s=10", FILEM MANTAP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_2/dash.mpd
 
-#EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2IXTqDKboYG3bW3M1Lyk24obx7pi1bNMqwKQGxvAHpg&s=10", LAWAK SENTRAL
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2IXTqDKboYG3bW3M1Lyk24obx7pi1bNMqwKQGxvAHpg&s=10", LAWAK SENTRAL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_3/dash.mpd
 
-#EXTINF:-1 group-title="LIVE TV FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCzT6bGLKT3oivJ9wNkbSXAlV0hNUvwKTH5teG4fp8Xg&s=10", DRAMA HEBAT
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCzT6bGLKT3oivJ9wNkbSXAlV0hNUvwKTH5teG4fp8Xg&s=10", DRAMA HEBAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_1/dash.mpd
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGeucJXUGa4Ahkev_1_tK5C-OSRFC9Xc5LGgE_3n8DQ&s=10" group-title="LIVE TV FOR YOU",TRAVEL XP
+#EXTINF:-1 channel-id="696997049889f8db34c936c2-us" tvg-id="696997049889f8db34c936c2" tvg-chno="4022" tvg-name="Boruto: Naruto Next Generations" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTko9WS_ZWnvsBJW-CLnmcBbib5o-HkVOaaWKSsEJ1gHw&s=10" group-title="ENT AND EDU",Boruto Pluto: Naruto Next Generations
+https://jmp2.uk/plu-696997049889f8db34c936c2.m3u8
+
+#EXTINF:-1 channel-id="5da0c85bd2c9c10009370984-us" tvg-id="5da0c85bd2c9c10009370984" tvg-chno="4020" tvg-name="Naruto" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMzb7uDbzrOVTbT1KgVYJushOlgs6TLY6yJZfxZ0uYxQ&s=10" group-title="United States",Naruto Pluto
+https://jmp2.uk/plu-5da0c85bd2c9c10009370984.m3u8
+
+#EXTINF:-1 channel-id="5812b7d3249444e05d09cc49-us" tvg-id="5812b7d3249444e05d09cc49" tvg-chno="3980" tvg-name="Pluto TV Anime" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzKeGje0J9cgmJBRE5bYXFxTHOCy-PqfgpSVo-xHDUDw&s=10" group-title="ENT AND EDU",Anime TV Pluto
+https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGeucJXUGa4Ahkev_1_tK5C-OSRFC9Xc5LGgE_3n8DQ&s=10" group-title="ENT AND EDU",TRAVEL XP
 https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 channel-id="65367e914f123d000877d021-ca" tvg-id="65367e914f123d000877d021" tvg-chno="790" tvg-name="River Monsters" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUs9sYAY1pBuOh720i5mzBKbnh8Tqb56BZOzs1NZNxfg&s=10" group-title="LIVE TV FOR YOU",River Monsters
+#EXTINF:-1 channel-id="65367e914f123d000877d021-ca" tvg-id="65367e914f123d000877d021" tvg-chno="790" tvg-name="River Monsters" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUs9sYAY1pBuOh720i5mzBKbnh8Tqb56BZOzs1NZNxfg&s=10" group-title="ENT AND EDU",River Monsters
 https://jmp2.uk/plu-65367e914f123d000877d021.m3u8
 
-#EXTINF:-1 tvg-id="cgtn-china-travel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Role3Snk9r56sneHGGTbtlUbJ68C1S8h_0viEilm_A&s=10" group-title="LIVE TV FOR YOU",China Travel | CGTN
+#EXTINF:-1 channel-id="691cf0410a78a9ce61ad2121-us" tvg-id="691cf0410a78a9ce61ad2121" tvg-chno="385" tvg-name="America's Funniest Home Videos" tvg-logo="https://static.wikia.nocookie.net/afhv/images/4/41/AFV21.png/revision/latest?cb=20240208173851" group-title="ENT AND EDU",America's Funniest Home Videos
+https://jmp2.uk/plu-691cf0410a78a9ce61ad2121.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiiewtBo8sYyPf1WqYZdje4d9viQMqlXI81mzGkeoREtHqF_ZR5i5s5iM&s=10" group-title="ENT AND EDU",FAIL ARMY
+https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl1To9ErQ-ibRSwP9ZlhoOA5wOpBb0ALuL7t-DEU5H1y_jYCgLOzS_kh8L&s=10",MR. BEAN CLASSIC
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="cgtn-china-travel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Role3Snk9r56sneHGGTbtlUbJ68C1S8h_0viEilm_A&s=10" group-title="ENT AND EDU",China Travel | CGTN
 https://amg01314-cgtn-amg01314c7-rakuten-gb-10206.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnchinatravel-rakutengb/playlist.m3u8?ads_amagi_channel_id=1067&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary%2Carts%2Coutdoors&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-china-travel_uk&ads_rtv_content_id=7331&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=d11fccbf-c267-41cf-86e6-070480944494&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 
-#EXTINF:-1 tvg-id="vevo-pop-uk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSq8cEU0Gfxq5WvHrHCb3bBI2M-hn3qA8kWg1APvXqSCjRldnhZZ4L11L&s=10" group-title="LIVE TV FOR YOU",Vevo Pop
+#EXTINF:-1 tvg-id="vevo-pop-uk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSq8cEU0Gfxq5WvHrHCb3bBI2M-hn3qA8kWg1APvXqSCjRldnhZZ4L11L&s=10" group-title="ENT AND EDU",Vevo Pop
 https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=922&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=vevo-pop-uk_uk&ads_rtv_content_id=5978&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=5e490832-5ca9-4ed9-ba2a-52500caa0c67&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 
 <================><================>
@@ -593,17 +611,17 @@ https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cec4c3c055a7f7e496cbe3abe06ae7c3:6b96bdc30b53ae19d40b4e17c66e5afd
-#EXTINF:-1 tvg-id="LOVE_NATURE" tvg-name="Love Nature" tvg-logo="https://canvas-lb.tubitv.com/opts/0t23LxpNNeSA2A==/1f43310e-180f-47a8-ab28-e3a43d58fa9c/CPwDEJ0COgUxLjEuOQ==" group-title="LIVE TV FOR YOU",LOVE NATURE
+#EXTINF:-1 tvg-id="LOVE_NATURE" tvg-name="Love Nature" tvg-logo="https://canvas-lb.tubitv.com/opts/0t23LxpNNeSA2A==/1f43310e-180f-47a8-ab28-e3a43d58fa9c/CPwDEJ0COgUxLjEuOQ==" group-title="ENT AND EDU",LOVE NATURE
 https://a156aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/utcsjvt6qk/out/v1/8ee87ae683ec4b458720621cb2244937/cenc.mpd?encoding=segmentBase
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c9d9ff22763b83b4ff72001f9ce632c5:b55821341a79541aba79b759cc823be1
-#EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffbf50c99-ff55-46e0-b97a-c8cd1edf1eeb%2FPBSNature_artwork_horizontal_w_text_RDX.jpg" group-title="LIVE TV FOR YOU",PBS NATURE
+#EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffbf50c99-ff55-46e0-b97a-c8cd1edf1eeb%2FPBSNature_artwork_horizontal_w_text_RDX.jpg" group-title="ENT AND EDU",PBS NATURE
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qi23sqygqv/out/v1/cb1c6fe397164335b456dd8a33cb821b/cenc.mpd?encoding=segmentBase
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="LIVE TV FOR YOU",DISCOVERY TURBO
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="ENT AND EDU",DISCOVERY TURBO
 http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:A1
 
 
