@@ -878,53 +878,7 @@ https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/
 
 
 <================><================>
-#EXTINF:-1 tvg-id="98842" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSaVUhuMv6nxjUx-czBdQ4Kt2j2u09jCCSFqmxcGIMrA&s=10" group-title="MOVIE FOR YOU",IN: STAR MOVIE
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/98842.m3u8
 
-#EXTINF:-1 tvg-id="98843" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2O9mGumYQxNUGKFVTYNfOHwgvMd3vDwNoSOwW5TzSWg&s=10" group-title="MOVIE FOR YOU",IN: STAR MOVIE SELECT
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/98843.m3u8
-
-#EXTINF:-1 tvg-id="98879" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbjkTRW9F_bDqR-zgVxo9Ahu-O1MMOGo0Xtez8_9MqJ7BZi8WdQ-tQrTQ&s=10" group-title="MOVIE FOR YOU",IN: Colors INFINITY
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/98879.m3u8
-
-#EXTINF:-1 tvg-id="232" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_1170,h_658,c_scale/resources/0-9-tvhd_0/list/1920x1080list8cecf80ef6884ff09063a5abd21f81d6.jpg" group-title="MOVIE FOR YOU",IN: & TV HD
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/232.m3u8
-
-#EXTINF:-1 tvg-id="231" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVdv_RU6RYd0t6LxCF2pwi55i0GWQ25_voml0P29QtSw&s" group-title="MOVIE FOR YOU",IN: & PICTURES HD
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/231.m3u8
-
-#EXTINF:-1 tvg-id="20648" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSac_obwJ8U1sHl_LXrnvqTUuSTLCl9vhy_ReTLmEszvA&s=10" group-title="MOVIE FOR YOU",IN: & XPLOR (FHD)
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/20648.m3u8
-
-#EXTINF:-1 tvg-id="151" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDkLdGKwDViKOs91kKeaxyQkFTKV-NxRsY1WAbordmgQ&s=10" group-title="MOVIE FOR YOU",IN: SONY MAX
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/98857.m3u8
-
-#EXTINF:-1 tvg-id="98846" tvg-logo="https://www.epgschedule.com/images/channels/sony-pix-hd.png" group-title="MOVIE FOR YOU",IN: SONY PIX
-#KODIPROP:http-user-agent=Mozilla/5.0 (StreamFlex0719; U; Linux; C)
-#KODIPROP:http-referrer="http://starhub.pro"
-#KODIPROP:http-origin="http://starhub.pro/"
-https://sflex.fun/SFlex-StarShare/98846.m3u8
 
 
 <================><================>
@@ -1000,6 +954,12 @@ http://88.212.15.29/live/test_ngw/playlist.m3u8
 
 
 <================><================>
+
+#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVH7pRCqarl49RqdF8gGXx2i0M6qUblYYtL5FrulVN7w&s=10" group-title="SPORT FOR YOU",ESPN HD (US)
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmXY-c4mcxBAYKXP03HxnmQwTMEC-cix6V77KIXTcisg&s=10" group-title="SPORT FOR YOU",ESPN 2 HD
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-QqdE4ERqdNVZOoGKvM7ehdg3RHYYThgkkyFK-PLng&s=10",Astro Premier League
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146816
@@ -1284,6 +1244,9 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7
 #EXTGRP:LIVE FOR YOU
 http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312824&extension=ts&play_token=3ouilCRXf9
 
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAuF3ygtgyq0YK0mvizJRZOm7pnDLVWoPTUizmfmXFPA&s" group-title="LIVE FOR YOU",Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+
 #EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1twnb3vc3n56p1vfg0ulhlj6z0_image-header_pIt_1661948656000&quality=70" group-title="LIVE FOR YOU",Milan TV
 http://team-tv.co:81/milan/index.m3u8
 
@@ -1295,6 +1258,12 @@ https://f88ba9c3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 
 #EXTINF:-1 tvg-id="top-barca-eng" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT763HtDxBwpL961TZLYkCVJfgCeBtybETVqZWvow-FOA&s=10" group-title="LIVE FOR YOU",Barça 24H English
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8?ads_amagi_channel_id=940&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=top-barca-eng_uk&ads_rtv_content_id=6348&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=f99bd835-3ab2-4cb8-8546-b47aa0cca333&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL-s0nZRra0W6e-Q0ADFpPWmc7-sQCIrcW-rqidYJikA&s=10" group-title="LIVE FOR YOU",American Ninja Warrior - Xumo
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+
+#EXTINF:-1 tvg-id="Hunt Fish TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6NEFAvTEZMFdFJnlLVB5Er_by7buN6MqzynajOioDjr2LMh55cvMqJJo&s=10" group-title="LIVE FOR YOU",Hunt Fish TV
+https://amg00585-sportstribal-amg00585c3-sportstribal-emea-2177.playouts.now.amagi.tv/playlist/amg00585-sportstribaltvfast-huntfishtv-sportstribalemea/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVFishing.se@DK" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyz6cwq49sH0V84uluVvAPvuz7Sd6Df1ur4kkDo2Ztbw&s=10" group-title="LIVE FOR YOU", Fishing Pluto TV
 https://jmp2.uk/plu-619e1874e0d3a7000729a036.m3u8
@@ -1597,6 +1566,29 @@ https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ID: TVRI Sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4vJxNe25pW-MkKcWIsEWkHKo6lzNyJq2OxTetqbkntg&s=10" group-title="SPORT FOR YOU",TVRI Sport Feed 2
 http://013tv.com:8080/F33848/cbd9779b/166686
 
+#EXTINF:-1 tvg-id="FOX.mx@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6S42-Pu_lBBjYMGkBZJNTVgtk74NN61rQ-6LZqfCryQ&s=10" group-title="SPORT FOR YOU",FOX 
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+
+#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvcgKVbbn4KNniKY9UymwsMKfXUqBMZoVtoEH4dPDNHQ&s=10" group-title="SPORT FOR YOU",FOX FHD
+http://181.78.106.127:5000/play/a009/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkZvqJjzozE_n3kzrfFUt039lCg1Aed9Fg53t2kePGCg&s=10" group-title="SPORT FOR YOU",Canal+ Foot FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+
+#EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYaqeFVIvxbYeXlayZWJ4ofSHs8VIsXFOELuO_pxF0tQ&s=10" group-title="SPORT FOR YOU",DAZN 1
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
+#EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJV8hLk4dnMhxr7Jcdht0DcVUWHBeiq84IxSLIBuIxGQ&s=10" group-title="SPORT FOR YOU",DAZN 1 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGDp8Nxz6puSAoT72gSgXYXBytVLyJ51SF8WCWAePRdQ&s=10" group-title="SPORT FOR YOU",Sony Sports Ten 1
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen2.in@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGDp8Nxz6puSAoT72gSgXYXBytVLyJ51SF8WCWAePRdQ&s=10" group-title="SPORT FOR YOU",Sony Sports Ten 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen3.in" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGDp8Nxz6puSAoT72gSgXYXBytVLyJ51SF8WCWAePRdQ&s=10" group-title="SPORT FOR YOU",Sony Sports Ten 3
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
+#EXTINF:-1 tvg-id="SonySportsTen5.in@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGDp8Nxz6puSAoT72gSgXYXBytVLyJ51SF8WCWAePRdQ&s=10" group-title="SPORT FOR YOU",Sony Sports Ten 5
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY SPORTS TEN 1
 http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY SPORTS TEN 2
@@ -1608,31 +1600,13 @@ http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY TEN 5
 http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 01 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1326
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 02 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1325
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 03 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1324
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 04 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1323
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 05 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1322
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 06 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1321
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" , HUB PREMIER 07 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1320
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 08 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1319
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 09 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1318
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 10 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1317
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://www.interakt.shop/wp-content/uploads/2023/12/Starhub.png" ,HUB PREMIER 11 
-http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
-
 
 <================><================>
+
+#EXTINF:-1 tvg-id="beINSports1.qa@MENA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNat7XdfoahXgC6x9QNqeD6k9ZxwvdCh4PNxxB2jCLA&s=10" group-title="BEIN-AR",beIN Sports 1 HD
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa@MENA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNat7XdfoahXgC6x9QNqeD6k9ZxwvdCh4PNxxB2jCLA&s=10" group-title="BEIN-AR",beIN Sports 2 HD
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://prod.beinsports.com/_next/image?url=%2Fimages%2Fsmart_banner_logo.png&w=128&q=75" group-title="BEIN-AR", AR: BEIN SPORTS 1 AR
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/841.ts
