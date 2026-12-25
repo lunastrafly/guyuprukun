@@ -143,11 +143,14 @@ https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:contentlookup=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-https://hgmtv.com:19360/garudatvlivestreaming/480p.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/s/s14/index.m3u8?app_type=web&userid=lite&chname=Garuda_TV
+##https://hgmtv.com:19360/garudatvlivestreaming/480p.m3u8
+
 
 #EXTINF:-1 tvg-id="StaraTV.id@Jakarta" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQex7Y5vRJ0K-ubYXfnTzwjM90BMbe0XXCPG5DIpRsJOA&s=10" http-referrer="https://jakarta.staratv.id/" group-title="NASIONAL",Stara TV Jakarta
 #EXTVLCOPT:http-referrer=https://jakarta.staratv.id/
 https://jakarta.staratv.id/hls/0/stream.m3u8
+
 
 
 <======================== MALAYSIA 🇲🇾  ==========================>
@@ -236,7 +239,7 @@ http://pic.ktiptv.online:2095/kt3029/29337850/916397
 http://pic.ktiptv.online:2095/kt3029/29337850/916399
 #EXTINF:-1 group-title="MALAYSIA 🇲🇾 " tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/601_144.png" tvg-id="ROCKAction.id" , Rock Action 
 http://pic.ktiptv.online:2095/kt3029/29337850/916400
-#EXTINF:-1 group-title="MALAYSIA 🇲🇾 " tvg-logo="https://cdn.prod.website-files.com/67ad5259c6e804a40b4bae92/695f0d611ef33c26245ef402_XSTREAM_PRINT%20copy.png" tvg-id="RockXStream" ,Rock x Stream HD
+#EXTINF:-1 group-title="MALAYSIA 🇲🇾 " tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrVNWOiV_v7Nm3nSQu0SWP72RnQybeUlgAl7MptuuCOw&s=10" tvg-id="RockXStream" ,Rock x Stream HD
 http://pic.ktiptv.online:2095/kt3029/29337850/916401
 #EXTINF:-1 group-title="MALAYSIA 🇲🇾 " tvg-logo="https://ocdn.eu/ptv2-images/logo-migrated/hbo-hd.png" tvg-id="401" ,HBO HD(sub)
 http://pic.ktiptv.online:2095/kt3029/29337850/26076
@@ -829,7 +832,7 @@ https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 #EXTINF:-1 tvg-id="Cinemax" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWst491EkBx-wTiSiALbdRW0sI4EJer2SRCJ9Eg-bF3g&s=10",astro FAM time (Feed)
 http://31.43.191.125:8080/restream/restream/34572
 
-#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQvFhz_FfGhaXLtOA253QRYnZ31CrBZNxTguQdPPZAEA&s=10" tvg-id="RockXStream" ,Rock x Stream HD (Feed)
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrVNWOiV_v7Nm3nSQu0SWP72RnQybeUlgAl7MptuuCOw&s=10" tvg-id="RockXStream" ,Rock x Stream HD (Feed)
 http://pic.ktiptv.online:2095/kt3029/29337850/915593
 
 #EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKCH1lNcW7fYUtzGQ7cILDzNcN80qPPlzDxdPIsoMhyQ&s=10" tvg-id="iQIYI" ,  iQiyi (Feed)
