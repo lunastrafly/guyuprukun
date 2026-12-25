@@ -1562,6 +1562,19 @@ http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 #EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJV8hLk4dnMhxr7Jcdht0DcVUWHBeiq84IxSLIBuIxGQ&s=10" group-title="SPORT FOR YOU",DAZN 1 Spain
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
 
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CjLizxv0B1cWNYK55eJbIz8i0ylQFmoNAP2XZxYHt9kiKFc4Y0yfh1Y&s=10",ELEVEN SPORTS 1
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/880
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CjLizxv0B1cWNYK55eJbIz8i0ylQFmoNAP2XZxYHt9kiKFc4Y0yfh1Y&s=10",ELEVEN SPORTS 2
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/881
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CjLizxv0B1cWNYK55eJbIz8i0ylQFmoNAP2XZxYHt9kiKFc4Y0yfh1Y&s=10",ELEVEN SPORTS 3
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/882
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CjLizxv0B1cWNYK55eJbIz8i0ylQFmoNAP2XZxYHt9kiKFc4Y0yfh1Y&s=10",ELEVEN SPORTS 4
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/883
+
+
 #EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGDp8Nxz6puSAoT72gSgXYXBytVLyJ51SF8WCWAePRdQ&s=10" group-title="SPORT FOR YOU",Sony Sports Ten 1
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 #EXTINF:-1 tvg-id="SonySportsTen2.in@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGDp8Nxz6puSAoT72gSgXYXBytVLyJ51SF8WCWAePRdQ&s=10" group-title="SPORT FOR YOU",Sony Sports Ten 2
@@ -1581,6 +1594,50 @@ http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=15301&deviceMac=00:1A:79:0E:F
 http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYj1i7Q9vTLg4tt6ODauZX_h-opOVTDaTqL2qsOyKx6xYGvQ5OvTiEnnH&s=10" group-title="SPORT FOR YOU", SONY TEN 5
 http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7KWAoHXPAol_lFkJGokahILY6S9kjCLXmoP0xMeLGQA&s=10" group-title="SPORT FOR YOU", ZIGGO SPORT 1 HD [NL]
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894968&extension=ts&play_token=LEwOxQcokG
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7KWAoHXPAol_lFkJGokahILY6S9kjCLXmoP0xMeLGQA&s=10" group-title="SPORT FOR YOU", ZIGGO SPORT 2 HD [NL]
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894969&extension=ts&play_token=YQki5daGhk
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7KWAoHXPAol_lFkJGokahILY6S9kjCLXmoP0xMeLGQA&s=10" group-title="SPORT FOR YOU", ZIGGO SPORT 3 HD [NL]
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894970&extension=ts&play_token=g11q3yKSRQ
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7KWAoHXPAol_lFkJGokahILY6S9kjCLXmoP0xMeLGQA&s=10" group-title="SPORT FOR YOU", ZIGGO SPORT 4 HD [NL]
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894971&extension=ts&play_token=cMjfa1WfhC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7KWAoHXPAol_lFkJGokahILY6S9kjCLXmoP0xMeLGQA&s=10" group-title="SPORT FOR YOU", ZIGGO SPORT 5 HD [NL]
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894972&extension=ts&play_token=4KnLQFciHk
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7KWAoHXPAol_lFkJGokahILY6S9kjCLXmoP0xMeLGQA&s=10" group-title="SPORT FOR YOU", ZIGGO SPORT 6 HD [NL]
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894973&extension=ts&play_token=uZdKG6fw6s
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU",CANAL+ HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894986&extension=ts&play_token=rHGXO81YMD
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU", CANAL+ SPORT HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894987&extension=ts&play_token=ubgGufZ80V
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU", CANAL+ FOOT HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894988&extension=ts&play_token=XSIHJulwf3
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU",CANAL+ LIVE 1 HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894982&extension=ts&play_token=Ku3fqPAGuk
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU",CANAL+ LIVE 2 HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894983&extension=ts&play_token=6XuGuFffV2
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU",CANAL+ LIVE 3 HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894984&extension=ts&play_token=w6l6dNG8jo
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU",CANAL+ LIVE 4 HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894985&extension=ts&play_token=ndPMTPKMmW
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 1
+http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032487&extension=ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 2
+http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032486&extension=ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 3
+http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032485&extension=ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 4 
+http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032484&extension=ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 5
+http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032483&extension=ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 6
+http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032482&extension=ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 7
+http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032481&extension=ts
+
 
 
 <================><================>
