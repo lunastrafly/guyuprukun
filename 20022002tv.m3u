@@ -70,6 +70,12 @@ http://aflaxtv.xyz:8080/F33848/cbd9779b/162141
 #EXTINF:-1 group-title="NASIONAL" tvg-logo="https://static.wikitide.net/avidwiki/thumb/5/5d/Indosiar_%282017_-_Lombok_-_B%29.png/393px-Indosiar_%282017_-_Lombok_-_B%29.png" ,INDOSIAR SD
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/2791689
 
+#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfZ315fDhtUmjOsBxNioDi0WGCL1Z2Rd547wbCmDYEw&s=10",ANTV
+#EXTVLCOPT:http-referrer=https://www.visionplus.id
+#EXTVLCOPT:http-origin=https://www.visionplus.id
+#EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
+https://dsgtq5sngxkde.cloudfront.net/antv/512.m3u8
+
 #EXTINF:-1 group-title="NASIONAL" tvg-logo="https://cdn1-production-images-kly.akamaized.net/rxtD-DPMdGpqPii7T9A49dm2fG8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3919418/original/077664400_1643598392-tv-one.jpg",TVONE
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
@@ -1627,6 +1633,22 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894983&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894984&extension=ts&play_token=w6l6dNG8jo
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6MVkqa6jKmNzy9MzhRHCT9A9fyxRdorZaSnGFFpTnw&s=10" group-title="SPORT FOR YOU",CANAL+ LIVE 4 HD
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894985&extension=ts&play_token=ndPMTPKMmW
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVAUiUYTFCBjj_N4pGvKsCG6DT_Lc5EcXqMOyRzHOqbw&s",EUROSPORT 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVAUiUYTFCBjj_N4pGvKsCG6DT_Lc5EcXqMOyRzHOqbw&s",EUROSPORT 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 1
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032487&extension=ts
