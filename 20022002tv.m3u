@@ -1657,20 +1657,6 @@ https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 1
-http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032487&extension=ts
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 2
-http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032486&extension=ts
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 3
-http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032485&extension=ts
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 4 
-http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032484&extension=ts
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 5
-http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032483&extension=ts
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 6
-http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032482&extension=ts
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hcYoRfR9dwpdgTaVYX-6-QiNdHGAIHMvuhJ76w0Bww&s=10" group-title="SPORT FOR YOU", NOW PREMIER 7
-http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032481&extension=ts
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTGFDv1Qaw9dRYngcPwj4U9ykgl2bVz68EEGmmZg8rqA&s=10" group-title="SPORT FOR YOU", HUB PREMIER 1
 http://me.mdmfista.com/play/live.php?mac=00:1A:79:B7:2C:3B&stream=1314077&extension=ts
