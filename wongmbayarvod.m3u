@@ -1,11 +1,46 @@
 #EXTM3U
 
+<================><================>
 
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://thumbor.prod.vidiocdn.com/PJEEjEYe9JONNDyBvN-tPPOnNcY=/1920x1080/filters:quality(70)/vidio-media-production/uploads/image/source/101900/2d8151898ad5c2b0d3c7f516.jpg",Jedag Jedug Cintanya Get On Di Angkot
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRypTwtTA76kjL2ENFHv8n6mDFYx-zHBse1_2MZRgladA&s=10",Jedag Jedug Cintanya Get On Di Angkot
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://token-v2-media-001-vidio-com.akamaized.net/uploads/9811927/etsvod-ETS2d0e07184351849f1-stream.mpd?hdnts=exp=1798401876~acl=/uploads/9811927/*~id=164140032~hmac=08b468e0494740b626601764afc08f44feffa51886e43aea40c6d6ae5e8017b0
+https://token-v2-media-001-vidio-com.akamaized.net/uploads/9811927/etsvod-ETS2d0e07184351849f1-stream.mpd?hdnts=exp=1798404176~acl=/uploads/9811927/*~id=164140032~hmac=e3f365eca1ae81864824e012f97f3a7ccd4a399cf36a74d36f3fbbe7fa6019ee
+
+
+<================================================>
+
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E1 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.ofNYkU_l2xQyIkj-Fy0gjePLpm7Lz4ACNDpt57ejuaJY6TOMQfFx_qE-fyUubteJoJdLNhWr22t5rXvpteNfFzLCD6kkGm7zS3FuoU5XqXC8iig8SMBIgDS91WGOcV0fpARGGWYf_xrI7eHVwBfoyr1IxVIEROyHQuS5wsnryQs9-bn3ep3FE_dTbxKNaxp1ioU1tH1H57GVVtLG_FbAVK0-e176TscC1QxlpYf1r9dnK004hSBavigNwwQzPuQ9bTf8&f=1fd301c290d24cceb8a300e168da03c8&direct=1
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E2 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=009fe5c99d51488a8f7e7661de69e1f3&direct=1
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E3 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=66749e54bde4461ba21d918a9a35b803&direct=1
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E4 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=2c7a3b43430e46ea9a386c3b4e865f25&direct=1
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E5 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=a20146504c4e41e1ba87af6bb6142b83&direct=1
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E6 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=7bda6ee43e2d4560be7709c61eae5d76&direct=1
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E7 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=6b260e75f16348f5bbfd0e9d98e16fcd&direct=1
+
+#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E8 ZONA MERAH
+https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=64ae1d20cc7a46f495f7376f82fcf9a2&direct=1
+
+<================================================>
+
+
+
+<================><================>
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbR_tZ_i3tWllLaTbGbGkVVdxd78Ia4Y-g4-8SYaTtqA&s=10" group-title="LIMITED MOVIE", Ramayana: Rise of a Legend
 https://stream.playcdn.de/playlist/a7822df326f06b6dfb9a44a45e6b4d8a/1/0.m3u8?x=1
