@@ -67,15 +67,9 @@ https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
 #EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/iESh25mkdwIlSZLX4WUt256JH3U=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg" group-title="NASIONAL", SCTV SD
 http://aflaxtv.xyz:8080/F33848/cbd9779b/162141
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUWJc9Wq-MSsKNWlO8TcgY-YoklRfpxxRZW0Zcsjdukg&s",SCTV
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidsemar.pages.dev/terraluna3/204.mpd
-##https://vidio123.mikrofast.web.id/vidio/204/index.mpd
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://static.wikitide.net/avidwiki/thumb/5/5d/Indosiar_%282017_-_Lombok_-_B%29.png/393px-Indosiar_%282017_-_Lombok_-_B%29.png" ,INDOSIAR SD
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/2791689
+#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://static.wikitide.net/avidwiki/thumb/5/5d/Indosiar_%282017_-_Lombok_-_B%29.png/393px-Indosiar_%282017_-_Lombok_-_B%29.png",INDOSIAR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
 
 #EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfZ315fDhtUmjOsBxNioDi0WGCL1Z2Rd547wbCmDYEw&s=10",ANTV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id
@@ -343,23 +337,23 @@ http://pic.ktiptv.online:2095/kt3029/29337850/933048
 
 <================><================>
 
-#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://thumbor.prod.vidiocdn.com/utHf_OtkSfN2Y7rYBdIYUH6wGBM=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6852/al-quran-al-kareem-tv-62095c.jpg", MAKKAH - Saudi Quran TV (قناة القرآن الكريم)
-https://astatv.karaa.web.id/api/s/i10112.m3u8
+#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://i.ytimg.com/vi/e1nKstPsLGQ/hq720.jpg?sqp=-oaymwExCK4FEIIDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYFCBUKH8wDw==&rs=AOn4CLAcNNE9i-PEp76ochTr2G2BGRJWAg",MOJI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
+###https://siger-1.streams.my.id/moji/ngising.m3u8
 
-#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 1
-http://aflaxtv.xyz:8080/live/F33848/cbd9779b/162138.ts
+#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10",TEST 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=9type=license
+https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 2
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34327.ts
 
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10", TEST 3
 http://31.43.191.125:8080/live/vip9781785523997/cf645f65dca1/34327.ts
-
-#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/ott_image/9af17a67-02da-48db-a0fd-563a5e0098ec.png" ,Indosiar TEST
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/2791689
-
-#EXTINF:-1 tvg-id="" tvg-name="ID: Moji" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/e7f70e39cc40ff59938530edbd768d4f.png" group-title="TEST CHANNEL", Moji TEST
-http://013tv.com:8080/F33848/cbd9779b/298550
 
 <================><================>
 
