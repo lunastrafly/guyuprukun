@@ -1,13 +1,22 @@
 #EXTM3U
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA8Ou6ukluwMCr2mQjLdYz8svNhd_60-8seeUJZnNdvw&s=10" group-title="INFO",LIVE MAKKAH
+
+<================><================>
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA8Ou6ukluwMCr2mQjLdYz8svNhd_60-8seeUJZnNdvw&s=10" group-title="MUKRITV",LIVE MAKKAH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64)
 https://flv.intechmedia.net/live/ch14.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxYkUAD1KWtOyCWHeptD1uzK0MsD71gCCSJ5cysJQzCw&s=10" group-title="INFO",LIVE MADINAH
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxYkUAD1KWtOyCWHeptD1uzK0MsD71gCCSJ5cysJQzCw&s=10" group-title="MUKRITV",LIVE MADINAH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64)
 https://flv.intechmedia.net/live/ch13.m3u8
+
+
+
 
 
 <================><================>
@@ -342,6 +351,18 @@ http://pic.ktiptv.online:2095/kt3029/29337850/933048
 https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
 ###https://siger-1.streams.my.id/moji/ngising.m3u8
 
+#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5KqFTlf2ABDrf3T2MmdpEu-pLkW-ax_eAJIF5rTTAVQ&s=10", SCTV
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://etslive-v3-vidio-com-tokenized.akamaized.net/stream/204/res=1080p/file/stream.mpd?hdnts=exp=1798388367~acl=/stream/204/res=1080p/file/stream.mpd!/stream/204/file/*/aac/*!/stream/204/file/*/*-1080p/*!/stream/204/file/*/*-720p/*!/stream/204/file/*/*-480p/*!/stream/204/file/*/*-360p/*~id=164140032~hmac=1dd49e7a314000480216780abb05cb9155b6f7d93f4503599bcb74431fcf0206
+
+#EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7CLhg6vBiIBAqmyU7it3RofZyjbjitWnOQdhWPyTfamaoXuFz3GDvS8&s=10", INDOSIAR 
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://etslive-v3-vidio-com-tokenized.akamaized.net/stream/205/res=1080p/file/stream.mpd?hdnts=exp=1798388660~acl=/stream/205/res=1080p/file/stream.mpd!/stream/205/file/*/aac/*!/stream/205/file/*/*-1080p/*!/stream/205/file/*/*-720p/*!/stream/205/file/*/*-480p/*!/stream/205/file/*/*-360p/*~id=164140032~hmac=f3b25f372e7504ce51b1cba3eddee47ff19d2cc76339d1631a74be388e66d4bb
+
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRd4opOfYgGaynTUFp4YlsQAitzPYkFnISDGACI8uJBL61_bDHvkBkUmg&s=10",TEST 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
@@ -444,12 +465,6 @@ https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist/amg00
 #EXTINF:-1 tvg-id="LOVE_NATURE" tvg-name="Love Nature" tvg-logo="https://canvas-lb.tubitv.com/opts/0t23LxpNNeSA2A==/1f43310e-180f-47a8-ab28-e3a43d58fa9c/CPwDEJ0COgUxLjEuOQ==" group-title="ENT AND EDU",LOVE NATURE
 https://a156aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/utcsjvt6qk/out/v1/8ee87ae683ec4b458720621cb2244937/cenc.mpd?encoding=segmentBase
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9d9ff22763b83b4ff72001f9ce632c5:b55821341a79541aba79b759cc823be1
-#EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffbf50c99-ff55-46e0-b97a-c8cd1edf1eeb%2FPBSNature_artwork_horizontal_w_text_RDX.jpg" group-title="ENT AND EDU",PBS NATURE
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qi23sqygqv/out/v1/cb1c6fe397164335b456dd8a33cb821b/cenc.mpd?encoding=segmentBase
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="ENT AND EDU",DISCOVERY TURBO
 http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:A1
