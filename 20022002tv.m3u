@@ -376,7 +376,7 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTINF:-1 tvg-logo="https://mediaready.vr.ctrp.astro.com.my/astro/image/fetch/f_auto,fl_lossy,q_100,h_auto,w_300/https://datastore.vr.ctrp.sooka.my/content/images/a38dacKCM_NEW_IVP_LAND_1280x720.jpg"group-title="ENT AND EDU",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 
-<================><================>
+<==================>
 
 #EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQqCqAgNvcXSa_JrIcGinhxdTC69Pn13WYV8JSVAIDbA&s", OH MY CERIA
 #KODIPROP:inputstream=inputstream.adaptive
@@ -436,6 +436,84 @@ https://amg01314-cgtn-amg01314c7-rakuten-gb-10206.playouts.now.amagi.tv/ts-eu-w1
 
 #EXTINF:-1 tvg-id="vevo-pop-uk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSq8cEU0Gfxq5WvHrHCb3bBI2M-hn3qA8kWg1APvXqSCjRldnhZZ4L11L&s=10" group-title="ENT AND EDU",Vevo Pop
 https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopuk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=922&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=vevo-pop-uk_uk&ads_rtv_content_id=5978&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=5e490832-5ca9-4ed9-ba2a-52500caa0c67&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cec4c3c055a7f7e496cbe3abe06ae7c3:6b96bdc30b53ae19d40b4e17c66e5afd
+#EXTINF:-1 tvg-id="LOVE_NATURE" tvg-name="Love Nature" tvg-logo="https://canvas-lb.tubitv.com/opts/0t23LxpNNeSA2A==/1f43310e-180f-47a8-ab28-e3a43d58fa9c/CPwDEJ0COgUxLjEuOQ==" group-title="ENT AND EDU",LOVE NATURE
+https://a156aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/utcsjvt6qk/out/v1/8ee87ae683ec4b458720621cb2244937/cenc.mpd?encoding=segmentBase
+
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c9d9ff22763b83b4ff72001f9ce632c5:b55821341a79541aba79b759cc823be1
+#EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffbf50c99-ff55-46e0-b97a-c8cd1edf1eeb%2FPBSNature_artwork_horizontal_w_text_RDX.jpg" group-title="ENT AND EDU",PBS NATURE
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qi23sqygqv/out/v1/cb1c6fe397164335b456dd8a33cb821b/cenc.mpd?encoding=segmentBase
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="ENT AND EDU",DISCOVERY TURBO
+http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:A1
+
+<================><================>
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/3NTtDrZ1/ezgif-19eba1f4bd3d1f42.png",ANIMAX FREE
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/J4jXtcyv/ezgif-13bc425f8bb1e4e2.png",JIDAIGEKI TV
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/L8D5cx7F/ezgif-1f4cf32f6c33ce69.png",IGO SHOGI LITE
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/D037JGHv/ezgif-1248da812f0cd6a1.png",LEMINO TV
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/wTbbwzxB/ezgif-11babc0077f92c91.png",ENTAME ASIA FREE
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/W4srrFR8/ezgif-13a60b80298c0555.png",BUSINESS PREMIUM CHANNEL
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/gc3ZMHYK/ezgif-13b5ea35038adb73.png",ORICON NEWS
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/vZRyB5Ry/ezgif-169ad8e8e661c5a9.png",MARUGOTO KYUSHU CH
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/6625pW72/ezgif-1a1b65b9765ad619.png",MARUGOTO HOKKAIDO CH
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/kgM0Ds17/ezgif-1f24effd07083675.png",PIA RAKUGO ZANMAI
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/wB0pxPcH/ezgif-112daa1bfbaf5e49.png",F+
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/hvbFw5jg/ezgif-103574073560c1fd.png",TOKAI ROKIPO CH
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/5t3C4xR7/ezgif-1598bb4387d83820.png",PETTO TV
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/TY3L0Mhg/ezgif-12fd6ddd8c230c44.png",CAMP OUTDOOR POWERED BY HAPPYCAN
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/x8S8Mhh0/ezgif-117c694bf1527719.png",KYO NO GOHAN NANI?
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/jqXtMDJJ/ezgif-16eb24c084e8bfeb.png",MIRU TABI
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/gjqVZvSY/ezgif-1180ae2c9464dd78.png",GOLF LIFE
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/Pr7G7Yfr/ezgif-152b21f3c285acf0.png",HANRYU CHANNEL
+https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+
+#EXTINF:-1 group-title="ENT AND EDU" tvg-logo="https://i.postimg.cc/GmqJM9ND/ezgif-42bd599a9180b319.png",FREE TV NEWS POWERED BY 17LIVE
+https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
+
+=================================================================================================================================
 
 <================><================>
 
@@ -631,24 +709,6 @@ https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.m
 #KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; SM-A730F Build/PPR1.180610.011) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Mobile Safari/537.36
 https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cec4c3c055a7f7e496cbe3abe06ae7c3:6b96bdc30b53ae19d40b4e17c66e5afd
-#EXTINF:-1 tvg-id="LOVE_NATURE" tvg-name="Love Nature" tvg-logo="https://canvas-lb.tubitv.com/opts/0t23LxpNNeSA2A==/1f43310e-180f-47a8-ab28-e3a43d58fa9c/CPwDEJ0COgUxLjEuOQ==" group-title="ENT AND EDU",LOVE NATURE
-https://a156aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/utcsjvt6qk/out/v1/8ee87ae683ec4b458720621cb2244937/cenc.mpd?encoding=segmentBase
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9d9ff22763b83b4ff72001f9ce632c5:b55821341a79541aba79b759cc823be1
-#EXTINF:-1 tvg-id="PBS_NATURE" tvg-name="PBS Nature" tvg-logo="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffbf50c99-ff55-46e0-b97a-c8cd1edf1eeb%2FPBSNature_artwork_horizontal_w_text_RDX.jpg" group-title="ENT AND EDU",PBS NATURE
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qi23sqygqv/out/v1/cb1c6fe397164335b456dd8a33cb821b/cenc.mpd?encoding=segmentBase
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="ENT AND EDU",DISCOVERY TURBO
-http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:A1
-
 
 
 
