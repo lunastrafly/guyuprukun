@@ -584,6 +584,21 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/in
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnnS5Nl95tjkHp2Yy10i2XHw
 
+#EXTINF:-1 tvg-id="119" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX3ooScytZZP1tJGSeGX130Y7xufwxj0PXz0fe0N7kIg&s=10" group-title="LIVE FOR YOU",SPOTV
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://visionplus.id/
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=119&type=license
+https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd
+
+#EXTINF:-1 tvg-id="120" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX3ooScytZZP1tJGSeGX130Y7xufwxj0PXz0fe0N7kIg&s=10" group-title="LIVE FOR YOU",SPOTV 2
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://visionplus.id/
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=120&type=license
+https://d2tjypxxy769fn.cloudfront.net/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd
+
+
 
 <================><================>
 
@@ -850,17 +865,6 @@ http://pic.ktiptv.online:2095/kt3029/29337850/915593
 
 #EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKCH1lNcW7fYUtzGQ7cILDzNcN80qPPlzDxdPIsoMhyQ&s=10" tvg-id="iQIYI" ,  iQiyi (Feed)
 http://pic.ktiptv.online:2095/kt3029/29337850/25961
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/ZsyUHEU-Vm4/maxresdefault.jpg" group-title="MOVIE FOR YOU", IMC
-http://aflaxtv.xyz:8080/F33848/cbd9779b/264769
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGFJ9A9dkeN3b70Q_EXQAxNJzZsZiSwUBZ_F6zIa7dGQ&s=10" group-title="MOVIE FOR YOU", FLIK
-http://aflaxtv.xyz:8080/F33848/cbd9779b/165095
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR1JOUs0SdJNPcRATMha31wrc4LQfIHGrup2PKj0hw&s=10" group-title="MOVIE FOR YOU", Bioskop Indonesia
-http://aflaxtv.xyz:8080/F33848/cbd9779b/264801
-
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
 #KODIPROP:inputstream.adaptive.license_key=A948CCE6CB93C4B9D648C9ADA274D246:783e9e314d375f27cade69595fb94bca 
@@ -1231,6 +1235,12 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/wybgz0orr8/out/v1/2
 #KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJlomYvAo4K-JrQrile37K1yZavP0_gUK0DakQ2E66Ew&s=10" group-title="LIVE FOR YOU", ND SPORT PREMIUM
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd 
+#KODIPROP:inputstream.adaptive.license_type=clearkey 
+#KODIPROP:inputstream.adaptive.license_key=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeq2fZ_9qKVkT7PLg1U1Wlew39B4aeA6hLQV31AsDplz1WLjG6nYGfHwc&s=10" group-title="LIVE FOR YOU",FOX +
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
 
 #EXTINF:-1 tvg-uid="b06d5186c9a546c7a36eaf8c143548e7" data-source="VietnamCH" tvg-logo="https://m.media-amazon.com/images/I/611NwkDJjOL.png",MUTV
 #EXTGRP:LIVE FOR YOU
