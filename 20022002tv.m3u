@@ -1668,13 +1668,6 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvcgKVbbn4KNniKY9UymwsMKfXUqBMZoVtoEH4dPDNHQ&s=10" group-title="SPORT FOR YOU",FOX FHD
 http://181.78.106.127:5000/play/a009/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkZvqJjzozE_n3kzrfFUt039lCg1Aed9Fg53t2kePGCg&s=10" group-title="SPORT FOR YOU",Canal+ Foot FHD
-http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
-
-#EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYaqeFVIvxbYeXlayZWJ4ofSHs8VIsXFOELuO_pxF0tQ&s=10" group-title="SPORT FOR YOU",DAZN 1
-http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
-#EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJV8hLk4dnMhxr7Jcdht0DcVUWHBeiq84IxSLIBuIxGQ&s=10" group-title="SPORT FOR YOU",DAZN 1 Spain
-http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVIZGBfqx8EmLfzScqS0TcrIVzX18A3ECfOwd0s3C_tA&s=10" group-title="SPORT FOR YOU", DAZN 1 Ger
 http://xtreme-tv.is:18800/r8xbAmxX/fzdHRMx/191943
@@ -1824,10 +1817,6 @@ https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=wG
 
 <================><================>
 
-#EXTINF:-1 tvg-id="beINSports1.qa@MENA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNat7XdfoahXgC6x9QNqeD6k9ZxwvdCh4PNxxB2jCLA&s=10" group-title="BEIN-AR",beIN Sports 1 HD
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports2.qa@MENA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNat7XdfoahXgC6x9QNqeD6k9ZxwvdCh4PNxxB2jCLA&s=10" group-title="BEIN-AR",beIN Sports 2 HD
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://prod.beinsports.com/_next/image?url=%2Fimages%2Fsmart_banner_logo.png&w=128&q=75" group-title="BEIN-AR", AR: BEIN SPORTS 1 AR
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/841.ts
