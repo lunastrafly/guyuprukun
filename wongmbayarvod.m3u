@@ -6,36 +6,13 @@
 <================================================>
 
 
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E1 ZONA MERAH
-https://ucapi.lamuri.biz.id/api/stream?t=v1.ofNYkU_l2xQyIkj-Fy0gjePLpm7Lz4ACNDpt57ejuaJY6TOMQfFx_qE-fyUubteJoJdLNhWr22t5rXvpteNfFzLCD6kkGm7zS3FuoU5XqXC8iig8SMBIgDS91WGOcV0fpARGGWYf_xrI7eHVwBfoyr1IxVIEROyHQuS5wsnryQs9-bn3ep3FE_dTbxKNaxp1ioU1tH1H57GVVtLG_FbAVK0-e176TscC1QxlpYf1r9dnK004hSBavigNwwQzPuQ9bTf8&f=1fd301c290d24cceb8a300e168da03c8&direct=1
-
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E2 ZONA MERAH
-https://cinema-resolver-w1.xr3ed-edge.workers.dev/playlist.m3u8?vod=1438377244&ep=2&audio=1&key=888acab92ab300cf20aca982117ca72a6ff27c51bb740518&lease=v1.eyJ2IjoxLCJwa2ciOiJjb20ubGFncmFkb3N0LmNsb3Vkc3RyZWFtMy5wcmVyZWxlYXNlLmNsb25lZCIsInNpZyI6IjYxYWEwNmE1ZDQ0ZjM5MjM2NmNlYWQ3ZmU0NzdhMjdjYzc1Zjk4ZDkyN2RhZTdkNjQ3ZGJmZTczYTZhYmQ2ZjEiLCJiaW5kIjoiYWZiYjM3ZTQ2NDJmZWRiNCIsIm1vZGUiOiJvZmZpY2lhbCIsImVwIjo3LCJpYXQiOjE3OTgzOTQzNzYsImV4cCI6MTc5ODY1MzU3Nn0.ocvzGuySkxaolccuuIYlarCgALWyNisQ2QSoBB7hIrr5eNOUc-CMssleM2dOcDMYCoeFHSXwk6fJd3uWBqcinA
-
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E3 ZONA MERAH
-https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=66749e54bde4461ba21d918a9a35b803&direct=1
-
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E4 ZONA MERAH
-https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=2c7a3b43430e46ea9a386c3b4e865f25&direct=1
-
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E5 ZONA MERAH
-https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=a20146504c4e41e1ba87af6bb6142b83&direct=1
-
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E6 ZONA MERAH
-https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=7bda6ee43e2d4560be7709c61eae5d76&direct=1
-
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E7 ZONA MERAH
-https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=6b260e75f16348f5bbfd0e9d98e16fcd&direct=1
-
-#EXTINF:-1 group-title="MUKRI TEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnEt6003l-K_U4x8TeCe6_JW6u9HDr6SUuFvHwxHfuA&s=10", S1E8 ZONA MERAH
-https://ucapi.lamuri.biz.id/api/stream?t=v1.gFE6jnTfWfVklNSv88gsJrrfWlDRoixXLCZiGnbpSoEolcquHFH0AQEB8BeKvsX5jg1PvYAM9inC3U1ZtGNA4tWPVpISrBMbv5Jn1sxVDP1u5BhqoN2X7BXTafqMDmw8QcS75Kqg_0MbT_ltXpPM4zL3yUxZJRVXCD74xkm4LOFe9TOAiVEmogiQpgssqso4c3ezOS3hGafG2PwxRdwM_LFrwumkUD-tjAtg1uAZvlmgaGYiHFQ3N1jBPAZS2Mms1MNX&f=64ae1d20cc7a46f495f7376f82fcf9a2&direct=1
-
 <================================================>
 
 
 
 <================><================>
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5HDyKW2ITkNrrUGwHv-L5wGgDM_MndHFNiAX7YkBfTQ&s=10" group-title="LIMITED MOVIE", Aakasamlo Oka Tara
+https://edge.m79m3neb.com/v/1p1ZHEOZ-Wf75021cEkJ0u7A8HjtPwGodcm06ewQGMokXzYF64SOxGcJ29lIKRGqe_dF1qWVbPl9Y9JKKPo49XIPbTT6EVRHyxBdvpiuLFlcAT21QZTATchi-sVl4frzD7BJZqnXzgYZrgaXh4g-xkaQx5b2ULQaKMacfuTeBwsf/x/index-v1-a1.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbR_tZ_i3tWllLaTbGbGkVVdxd78Ia4Y-g4-8SYaTtqA&s=10" group-title="LIMITED MOVIE", Ramayana: Rise of a Legend
 https://stream.playcdn.de/playlist/a7822df326f06b6dfb9a44a45e6b4d8a/1/0.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdMyjet825NClkQFC5b6GSp3og5.jpg" group-title="LIMITED MOVIE", My Crazy Feminist Girlfriend
@@ -58,8 +35,6 @@ https://stream.dubbindo.site/upload/videos/2022/06/Mulan2020Dubbing_01_27mahrhzk
 https://stream.dubbindo.site/upload/videos/2025/11/BjX3gpBNwtgyh77D4LXb_30_1515316f78dce0243911937557e18ff2_video_720p_converted.mp4
 #EXTINF:-1 tvg-logo="https://thedisplay.net/wp-content/uploads/2019/11/rih2.jpg" group-title="LIMITED MOVIE", Ratu Ilmu Hitam
 https://stream.dubbindo.site/upload/videos/2026/11/JBOjLNrSdMbCu5uhT5yk_07_6a10e9eb5eb53dc669001806458a3a19_video_720p_converted.mp4
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN7JW9xsB7JOYrT0ysQQbK-SqYQEeNGDKh3UpwilCRXA&s=10" group-title="LIMITED MOVIE", Descendants: Wicked Wonderland 
-https://stream.playcdn.de/playlist/aea34e300eda8c0542eb06f88d419473/2/480.m3u8?x=1
 =========================================
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZRmWfiN_Q4XUmdaxA-NxrJuoqtmru_b-V_B2QFoW8xg&s=10" group-title="TANTARA", E01 TANTARA
 https://stream.playcdn.de/playlist/a4456ddc9a197127fd9cd022eb421464/1/0.m3u8?x=1
@@ -153,7 +128,8 @@ https://stream.playcdn.de/playlist/a244dda58f66bbe86d4f85c3d9e09125/4/480.m3u8?x
 https://stream.playcdn.de/playlist/9ea4706be9820afbd24ce306806befb6/5/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSyq16cbU8CbLqyduj3WeLUf3a_OuXGe6dh1dUfU2h009FqRq0Wi4_xds&s=10" group-title="FAMILY", Alexander and the Terrible - Horrible - No Good - Very Bad Road Trip 
 https://stream.playcdn.de/playlist/853fb146c0ef684534e21ec4d6cd3860/5/480.m3u8?x=1
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN7JW9xsB7JOYrT0ysQQbK-SqYQEeNGDKh3UpwilCRXA&s=10" group-title="FAMILY", Descendants: Wicked Wonderland 
+https://stream.playcdn.de/playlist/aea34e300eda8c0542eb06f88d419473/2/480.m3u8?x=1
 
 
 
