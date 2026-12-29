@@ -21,51 +21,56 @@ https://flv.intechmedia.net/live/ch13.m3u8
 
 <================><================>
 
-<================>NASIONAL<================>
+<================>NASIONAL🇮🇩<================>
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxrmb-tY4tljVVwukFSBb8xizmN9bTQptESMSz8TJBHQx-k6DFk5kM3CMo&s=10" tvg-id="MentariTV.id@SD",Mentari TV
+#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
+#EXTVLCOPT:http-referrer=http://www.vidio.com/
+https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=8237
 
 
-#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://i.ytimg.com/vi/R7uVgjrXMeg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBngPa7jrJmWGxDcQtn2OTf8WsfQg" group-title="NASIONAL",TVRI
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://i.ytimg.com/vi/R7uVgjrXMeg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBngPa7jrJmWGxDcQtn2OTf8WsfQg" group-title="NASIONAL🇮🇩",TVRI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8
 
-#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-kEy-nNtsjSHiZKAy_8JAwjwBDjGvxXHfUPZnQiwC2g&s=10" group-title="NASIONAL",TVRI
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-kEy-nNtsjSHiZKAy_8JAwjwBDjGvxXHfUPZnQiwC2g&s=10" group-title="NASIONAL🇮🇩",TVRI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/tvri/index.m3u8
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKvrb_phz-qInbsQWuUif9x7yJHwjOIyHWeSgehTahYA6hkSuip2Q4nEg&s=10",MOJI
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKvrb_phz-qInbsQWuUif9x7yJHwjOIyHWeSgehTahYA6hkSuip2Q4nEg&s=10",MOJI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
 ###https://siger-1.streams.my.id/moji/ngising.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/iESh25mkdwIlSZLX4WUt256JH3U=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg" group-title="NASIONAL", SCTV SD
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/iESh25mkdwIlSZLX4WUt256JH3U=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg" group-title="NASIONAL🇮🇩", SCTV SD
 http://aflaxtv.xyz:8080/F33848/cbd9779b/162141
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://static.wikitide.net/avidwiki/thumb/5/5d/Indosiar_%282017_-_Lombok_-_B%29.png/393px-Indosiar_%282017_-_Lombok_-_B%29.png",INDOSIAR
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://static.wikitide.net/avidwiki/thumb/5/5d/Indosiar_%282017_-_Lombok_-_B%29.png/393px-Indosiar_%282017_-_Lombok_-_B%29.png",INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfZ315fDhtUmjOsBxNioDi0WGCL1Z2Rd547wbCmDYEw&s=10",ANTV
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfZ315fDhtUmjOsBxNioDi0WGCL1Z2Rd547wbCmDYEw&s=10",ANTV
 #EXTVLCOPT:http-referrer=https://www.visionplus.id
 #EXTVLCOPT:http-origin=https://www.visionplus.id
 #EXTVLCOPT:http-user-agent=Vision+/11.3.7 ExoPlayerLib
 https://dsgtq5sngxkde.cloudfront.net/antv/512.m3u8
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://cdn1-production-images-kly.akamaized.net/rxtD-DPMdGpqPii7T9A49dm2fG8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3919418/original/077664400_1643598392-tv-one.jpg",TVONE
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://cdn1-production-images-kly.akamaized.net/rxtD-DPMdGpqPii7T9A49dm2fG8=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3919418/original/077664400_1643598392-tv-one.jpg",TVONE
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpV7wg93QmBFx_SIbcWMusyCSEi2N0yTR-M1oKr-u7bw&s=10",MDTV
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpV7wg93QmBFx_SIbcWMusyCSEi2N0yTR-M1oKr-u7bw&s=10",MDTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 http://khano.nng.cloudns.us/live/m3u8/id/6cdb3402d11f58d.m3u8
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Ptwvv2BrvtlTcPCbqy34WyPtZofewAGe_tSxudoAOA&s=10",RTV
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Ptwvv2BrvtlTcPCbqy34WyPtZofewAGe_tSxudoAOA&s=10",RTV
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8?app_type=web&userid=lite&chname=RTV
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ5vPZ4LWnmcRUwaas7aEB3bOjeP_z_LngpMBBxuyxrA&s=10",RCTI
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ5vPZ4LWnmcRUwaas7aEB3bOjeP_z_LngpMBBxuyxrA&s=10",RCTI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -74,13 +79,13 @@ http://qtv.my.id/vision/index.m3u8?id=1
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_zUa-GSzt8DIJWycmungXpKgoEWRaxLbB_faKNhqvojDTX6XytsR3-nBH&s=10",MNCTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTGRP:NASIONAL
+#EXTGRP:NASIONAL🇮🇩
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
 http://qtv.my.id/vision/index.m3u8?id=2
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiPHeFCMzQ2r-vqIIc5pZ9ByfuudTCWJ9eHzH5FQL5Jg&s=10",GTV
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiPHeFCMzQ2r-vqIIc5pZ9ByfuudTCWJ9eHzH5FQL5Jg&s=10",GTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -88,38 +93,53 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
 http://qtv.my.id/vision/index.m3u8?id=3
 
 #EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY-r7S0laiqtShWOQQrY67mjKgmEE4GkN-WiCwEa5qfw&s=10",iNews
-#EXTGRP:NASIONAL
+#EXTGRP:NASIONAL🇮🇩
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 
-#EXTINF:-1 tvg-id="SindoNewsTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdRlDBYy6g44Tqe8SwpEZgX8boEWSDTHeaWbfKF39MUQ-_bLe4TpckLNs&s=10" group-title="NASIONAL",SindoNews
+#EXTINF:-1 tvg-id="SindoNewsTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdRlDBYy6g44Tqe8SwpEZgX8boEWSDTHeaWbfKF39MUQ-_bLe4TpckLNs&s=10" group-title="NASIONAL🇮🇩",SindoNews
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvEHVjUyOhw_QuvCm4z7wlu1roDRT_DUg70BTZJVN9JZg3b4YwffZEEtzf&s=10",KOMPAS TV
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvEHVjUyOhw_QuvCm4z7wlu1roDRT_DUg70BTZJVN9JZg3b4YwffZEEtzf&s=10",KOMPAS TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/kompas/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: Kompas TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYrdUxDonkkcp1NwJGVjkyTrvXcB5eMQntSeBr8pJzRA&s=10" group-title="NASIONAL",Kompas TV (Feed)
+#EXTINF:-1 tvg-id="" tvg-name="ID: Kompas TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYrdUxDonkkcp1NwJGVjkyTrvXcB5eMQntSeBr8pJzRA&s=10" group-title="NASIONAL🇮🇩",Kompas TV (Feed)
 http://013tv.com:8080/F33848/cbd9779b/165060
 
-#EXTINF:-1 tvg-id="" tvg-name="ID: Metro TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN9ikaAyHSajJ5p5VCM_yPZ63SlBQJAxMKnf8BYXSS_g&s=10" group-title="NASIONAL",Metro TV (FEED)
+#EXTINF:-1 tvg-id="" tvg-name="ID: Metro TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN9ikaAyHSajJ5p5VCM_yPZ63SlBQJAxMKnf8BYXSS_g&s=10" group-title="NASIONAL🇮🇩",Metro TV (FEED)
 http://013tv.com:8080/F33848/cbd9779b/165059
 
-#EXTINF:-1 xui-id="12" tvg-id="" tvg-name="METRO TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWDCgVXbzgx5J5L6IW8_ZTFcR6vi3LW7_s1NO288_BRA&s=10" group-title="NASIONAL",METRO TV
+#EXTINF:-1 xui-id="12" tvg-id="" tvg-name="METRO TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWDCgVXbzgx5J5L6IW8_ZTFcR6vi3LW7_s1NO288_BRA&s=10" group-title="NASIONAL🇮🇩",METRO TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
 
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_9yojwrwz/landscape_carousel_hdpi.webp", JOWO Channel
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_9yojwrwz/landscape_carousel_hdpi.webp", JOWO Channel
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8
 
-#EXTINF:-1 tvg-id="GGarudaTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/qtIYvE-mjwMPwd-VUxilo2gFiAI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18162/b4bea2.png" group-title="NASIONAL",Garuda TV (Feed)
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRig8gBNcIBQVoPchQ3WVdfE9ZEEpUnJz8rC8r5EG9HAg&s=10" tvg-id="Dens Food Channel",Dens Food Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#EXTVLCOPT:http-referrer=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206|user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAXH3AIczddilAmudmcagXl_CMAdAJZZThhHlIquBU9L7HZUtk1buSeHk&s=10" tvg-id="Dens ShowBiz",Dens ShowBiz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#EXTVLCOPT:http-referrer=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206|user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+https://op-flashcon-digdayahd-1.dens.tv/h/h244/02.m3u8
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbyZcjq6P0DjKl1_ftDdYcnanBRTRyLtDAjdDBQJAu6w&s=10",Dens Life & Style
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#EXTVLCOPT:http-referrer=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206|user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+https://op-flashcon-digdayahd-1.dens.tv/h/h222/02.m3u8
+
+#EXTINF:-1 tvg-id="GGarudaTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/qtIYvE-mjwMPwd-VUxilo2gFiAI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18162/b4bea2.png" group-title="NASIONAL🇮🇩",Garuda TV (Feed)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:contentlookup=false
@@ -127,8 +147,38 @@ https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/s/s14/index.m3u8?app_type=web&userid=lite&chname=Garuda_TV
 ##https://hgmtv.com:19360/garudatvlivestreaming/480p.m3u8
 
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFGPUqYZKxIFutI9z9v2zCRDj_JvXnSQXpMfO42Em-gg&s" tvg-id="NusantaraTV.id@SD",ntv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8
 
-#EXTINF:-1 tvg-id="StaraTV.id@Jakarta" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQex7Y5vRJ0K-ubYXfnTzwjM90BMbe0XXCPG5DIpRsJOA&s=10" http-referrer="https://jakarta.staratv.id/" group-title="NASIONAL",Stara TV Jakarta
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxmGzBCR2dkiuXOKyLvKin2n16ee-mDeBRSe5oZSBefA&s=10" tvg-id="MetroTV.id@SD",Metro TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsXdNoEj3h0UNHKKm8VTAirZguRIIUxEgq5LDv_q4dA&s=10",BN Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNn6bjwStXGs0ces-7uFBk12qIBvbODo5MoW3WE7xfrQ&s=10" tvg-id="MagnaChannel.id@SD",Magna TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h24/index.m3u8
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ToqlqaJ_UtjHpAoQMuv_ibERvD2rH8tTQXJAH72PAA&s=10" tvg-id="KompasTV.id@SD",Kompas TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+#EXTVLCOPT:http-referrer=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSTsAjT0R4wq1hkdkY_hSMD8RKh89c4vW7kLTTaC1kuQ&s=10",Indonesiana TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0
+#EXTVLCOPT:http-referrer=https://indonesiana.tv
+https://tvstreamcast.com/indonesiana.m3u8
+
+#EXTINF:-1 group-title="NASIONAL🇮🇩" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxG3-HJZ53Q7-Gkv8zbCgUKfTCqguT4PXA9K4rY-yL9Q&s=10" tvg-id="BTV.id@SD",BTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h313/S2/mnf.m3u8?app_type=web&userid=lite&chname=BTV
+
+
+#EXTINF:-1 tvg-id="StaraTV.id@Jakarta" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQex7Y5vRJ0K-ubYXfnTzwjM90BMbe0XXCPG5DIpRsJOA&s=10" http-referrer="https://jakarta.staratv.id/" group-title="NASIONAL🇮🇩",Stara TV Jakarta
 #EXTVLCOPT:http-referrer=https://jakarta.staratv.id/
 https://jakarta.staratv.id/hls/0/stream.m3u8
 
