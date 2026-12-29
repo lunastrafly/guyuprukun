@@ -23,41 +23,6 @@ https://flv.intechmedia.net/live/ch13.m3u8
 
 <================>NASIONAL<================>
 
-#EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShtGABhE68NipquxXfH9zzyKbIB-b6x2tO-sXcTOwNHQ&s=10" group-title="NASIONAL",TRANS TV Feed
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Trans7.id" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3kn6ELJO58Iq1RyRB_H6JU29H9qHfCPj0FWLUSw2UA&s=10" group-title="NASIONAL",TRANS 7 Feed
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuHC_YXx-RZyoyyOc9R6FVmYTmWVf2qmwxHwzDJ-Z9mQ&s=10" group-title="NASIONAL",CNN Indonesia (ChannelFeed)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://video.detik.com/
-https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
-
-#EXTINF:-1 tvg-id="CNBCIndonesia.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWGvdh5V5KK357dYKiE8nLfMPMs7DMDnw2RMJLBJNi7g&s=10" group-title="NASIONAL",CNBC Indonesia (ChannelFeed)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://video.detik.com/
-https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
-
-#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://assets-a1.kompasiana.com/items/album/2021/09/19/logo-cnn-indonesia-614646ee53f9cd44581049b2.jpg" group-title="NASIONAL", CNN INDONESIA 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://video.detik.com/
-https://live.cnbcindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://awsimages.detik.net.id/visual/2026/02/10/chairman-founder-ct-corp-chairul-tanjung-bersama-ceo-cnbc-indonesia-wahyu-daniel-saat-meresmikan-pergantian-logo-cnbc-indonesi-1770693595918_169.jpeg?w=650&q=80" group-title="NASIONAL", CNBC INDONESIA 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://video.detik.com/
-https://live.cnnindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8
 
 #EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://i.ytimg.com/vi/R7uVgjrXMeg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBngPa7jrJmWGxDcQtn2OTf8WsfQg" group-title="NASIONAL",TVRI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -949,7 +914,7 @@ https://dsgtq5sngxkde.cloudfront.net/visionprime/index.m3u8
 https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinemax" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWst491EkBx-wTiSiALbdRW0sI4EJer2SRCJ9Eg-bF3g&s=10",astro FAM time (Feed)
-http://31.43.191.125:8080/restream/restream/34572
+http://pic.ktiptv.online:2095/kt3029/29337850/916398
 
 #EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrVNWOiV_v7Nm3nSQu0SWP72RnQybeUlgAl7MptuuCOw&s=10" tvg-id="RockXStream" ,Rock x Stream HD (Feed)
 http://pic.ktiptv.online:2095/kt3029/29337850/915593
@@ -1664,9 +1629,6 @@ http://186.33.57.100:8000/play/a1t9/index.m3u8
 
 #EXTINF:-1 tvg-id="MUTV.uk@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2iXAxl0b0B2pdSNEOuioI3AUzM5Oj8NuhO2-aU4vJ1A&s=10" group-title="SPORT FOR YOU",MUTV
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvcgKVbbn4KNniKY9UymwsMKfXUqBMZoVtoEH4dPDNHQ&s=10" group-title="SPORT FOR YOU",FOX FHD
-http://181.78.106.127:5000/play/a009/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVIZGBfqx8EmLfzScqS0TcrIVzX18A3ECfOwd0s3C_tA&s=10" group-title="SPORT FOR YOU", DAZN 1 Ger
