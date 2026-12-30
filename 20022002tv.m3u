@@ -25,8 +25,6 @@ https://flv.intechmedia.net/live/ch13.m3u8
 
 
 
-
-
 #EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://i.ytimg.com/vi/R7uVgjrXMeg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBngPa7jrJmWGxDcQtn2OTf8WsfQg" group-title="NASIONAL🇮🇩",TVRI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8
@@ -1000,6 +998,21 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951573/hls/playlist.m3u8?includeAss
 #EXTINF:-1 tvg-id="rakuten-viki-new" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyMwcJxDAVQw-z6buA5hp5peyYtIvtlRwAfBxhZPNMvQ&s=10" group-title="MOVIE FOR YOU",Rakuten VIKI
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=drama%2Cromance&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.market=uk&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=7&ads.rtv_channel_name=rakuten-viki-new_uk&ads.rtv_content_id=3832&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=3a05259a-c21f-4515-afaa-d324a1c5d4be&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=1027
 
+#EXTINF:-1 tvg-chno="163" tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsNEjsM5B_mZuSn6u9eFrEAiwEMEc8Q091OZRPhgqjUg&s=10" group-title="MOVIE FOR YOU",USA Network
+https://tvsen7.aynaott.com/USA/index.m3u8
+
+#EXTINF:-1 tvg-chno="9" tvg-id="AMC.HD.us2" tvg-name="AMC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIbp5-sNxsoFKuigCjOK3MfEEiJwJz8pJe0mvmSZ_ETw&s=10" group-title="MOVIE FOR YOU",AMC
+https://tvsen6.aynaott.com/sdgavberybaSHng/index.m3u8
+
+#EXTINF:-1 tvg-chno="73" tvg-id="FX.HD.us2" tvg-name="FX" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKJye_LHQCNk1D3ymc_1niwztPJ3V2Vjwsep9Lv--4ZQ&s=10" group-title="MOVIE FOR YOU",FX
+http://23.237.104.27:8080/USA_FX/index.m3u8
+
+#EXTINF:-1 tvg-chno="74" tvg-id="FX.Movie.Channel.HD.us2" tvg-name="FX Movie Channel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx30r3sYPyPo0WZEjonjH7NXSjXNJmA_ZzMqQozd6h&s=10" group-title="MOVIE FOR YOU",FX Movie Channel
+https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/270.ts
+
+#EXTINF:-1 tvg-chno="75" tvg-id="FXX.HD.us2" tvg-name="FXX" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpMeqNr0W37KV74LThWldXrdFuin-PzLD5M8-Zjug9FQqb_FCfmkEZ5ng&s=10" group-title="MOVIE FOR YOU",FXX
+http://23.237.104.27:8080/USA_FXX/index.m3u8
+
 
 <================><================>
 
@@ -1027,45 +1040,6 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpGOBCsRf05KwaGURH4ypWY
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTta2Gyxer_15Cd_IN8aRx8-23Il2jgscL_a6hkkWaQoA&s=10" group-title="MOVIE FOR YOU", Cinemax
 http://aflaxtv.xyz:8080/F33848/cbd9779b/197964
 
-#EXTINF:-1 tvg-id="HBOHD.sg" group-title="MOVIE FOR YOU" tvg-logo="https://yt3.googleusercontent.com/xrXPx6zj9lXDumnGmxo1BMS3NhyOjHaO3io8FXK1yqbojj3eMJpbJ-b92ODieH2hsY8KYuXs_w=s900-c-k-c0x00ffffff-no-rj",417 HBO
-#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:07:43
-###https://caonima.898757.xyz/l/GatWiVUwjl1sI7ptoUFe90o5yrVRcIvLXj9UaYDGQqOgsCCHZWEijctSYK6j1Tkl/video/index.m3u8
-
-
-#EXTINF:-1 tvg-id="HBOFamilyHD.sg" group-title="MOVIE FOR YOU" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Family.png",419 HBO Family
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=07b138f30ad3441ca5a2f476e550af25:826ee4deef4b45cfafd5f79a591b15c6
-#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://013tv.com:8080/F33848/cbd9779b/306485
-
-#EXTINF:-1 tvg-id="HBOHitsHD.sg" group-title="MOVIE FOR YOU" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_Hits.png",420 HBO Hits
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
-
-#EXTINF:-1 tvg-id="HBOSignatureHD.sg" group-title="MOVIE FOR YOU" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch114_425_305",421 HBO Signature
-#EXTVLCOPT:http-user-agent= Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-###http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8
-http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
 
 #EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://i.postimg.cc/zvGZSh7s/ezgif-2dcbfe21e36f2e9c.png",NATIONAL GEOGRAPHIC
 http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
@@ -1084,6 +1058,12 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmXY-c4mcxBAYKXP03HxnmQwTMEC-cix6V77KIXTcisg&s=10" group-title="SPORT FOR YOU",ESPN 2 HD
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+
+#EXTINF:-1 tvg-chno="68" tvg-id="FS1.HD.us2" tvg-name="Fox Sports 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcXPF_GwkW4KpZGvpSa0jP8yZU-SBJi483MEZEnjHYkQ&s=10" group-title="SPORT FOR YOU",Fox Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-chno="69" tvg-id="FS2.HD.us2" tvg-name="Fox Sports 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOPFV_CBEdcqth4EDkb3UKop1YdrkxrsGqgEryLw50qg&s=10" group-title="SPORT FOR YOU",Fox Sports 2
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-QqdE4ERqdNVZOoGKvM7ehdg3RHYYThgkkyFK-PLng&s=10",Astro Premier League
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146816
