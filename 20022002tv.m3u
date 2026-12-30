@@ -1638,6 +1638,15 @@ http://186.33.57.100:8000/play/a1t9/index.m3u8
 #EXTINF:-1 tvg-id="MUTV.uk@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2iXAxl0b0B2pdSNEOuioI3AUzM5Oj8NuhO2-aU4vJ1A&s=10" group-title="SPORT FOR YOU",MUTV
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0MGcp5FyJhTEmFf-E1Nw2LWzYXFabD0JZt58GHj417qNDeaDWRrh7zT7U&s=10" group-title="SPORT FOR YOU", S SPORT 1
+#EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
+#EXTVLCOPT:http-origin=https://mahsunsports.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0MGcp5FyJhTEmFf-E1Nw2LWzYXFabD0JZt58GHj417qNDeaDWRrh7zT7U&s=10" group-title="SPORT FOR YOU", S SPORT 2
+#EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
+#EXTVLCOPT:http-origin=https://mahsunsports.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVIZGBfqx8EmLfzScqS0TcrIVzX18A3ECfOwd0s3C_tA&s=10" group-title="SPORT FOR YOU", DAZN 1 Ger
 http://xtreme-tv.is:18800/r8xbAmxX/fzdHRMx/191943
