@@ -1001,8 +1001,11 @@ https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-chno="163" tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsNEjsM5B_mZuSn6u9eFrEAiwEMEc8Q091OZRPhgqjUg&s=10" group-title="MOVIE FOR YOU",USA Network
 https://tvsen7.aynaott.com/USA/index.m3u8
 
-#EXTINF:-1 tvg-chno="9" tvg-id="AMC.HD.us2" tvg-name="AMC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIbp5-sNxsoFKuigCjOK3MfEEiJwJz8pJe0mvmSZ_ETw&s=10" group-title="MOVIE FOR YOU",AMC
-https://tvsen6.aynaott.com/sdgavberybaSHng/index.m3u8
+#EXTINF:-1 tvg-chno="30" tvg-id="CHARGE!.us2" tvg-name="Charge!" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOl9wtGFYurUpixWKbPfsBo49SBH5oloXLjc1ON4DgoypDO7bR21D9iQ&s=10" group-title="MOVIE FOR YOU",Charge!
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+
+#EXTINF:-1 tvg-chno="53" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Cv-mHh1kZPGRyWMI8lsV-ypgNvWcWi4ZcvLJbmYU9w&s=10" group-title="MOVIE FOR YOU",Disney Junior
+https://tvsen5.aynaott.com/disney/index.m3u8
 
 #EXTINF:-1 tvg-chno="73" tvg-id="FX.HD.us2" tvg-name="FX" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKJye_LHQCNk1D3ymc_1niwztPJ3V2Vjwsep9Lv--4ZQ&s=10" group-title="MOVIE FOR YOU",FX
 http://23.237.104.27:8080/USA_FX/index.m3u8
