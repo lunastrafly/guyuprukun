@@ -11,8 +11,8 @@
 
 
 <================><================>
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5HDyKW2ITkNrrUGwHv-L5wGgDM_MndHFNiAX7YkBfTQ&s=10" group-title="LIMITED MOVIE", Aakasamlo Oka Tara
-https://edge.m79m3neb.com/v/1p1ZHEOZ-Wf75021cEkJ0u7A8HjtPwGodcm06ewQGMokXzYF64SOxGcJ29lIKRGqe_dF1qWVbPl9Y9JKKPo49XIPbTT6EVRHyxBdvpiuLFlcAT21QZTATchi-sVl4frzD7BJZqnXzgYZrgaXh4g-xkaQx5b2ULQaKMacfuTeBwsf/x/index-v1-a1.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCI9S90zLJ4g5lEuz0qSSR82esAcd3Hd0Gl2EI688qWw&s=10" group-title="LIMITED MOVIE", John Doe
+https://stream.playcdn.de/playlist/8eeee8ec803072d9e1055f4eadbb4e38/1/0.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbR_tZ_i3tWllLaTbGbGkVVdxd78Ia4Y-g4-8SYaTtqA&s=10" group-title="LIMITED MOVIE", Ramayana: Rise of a Legend
 https://stream.playcdn.de/playlist/a7822df326f06b6dfb9a44a45e6b4d8a/1/0.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdMyjet825NClkQFC5b6GSp3og5.jpg" group-title="LIMITED MOVIE", My Crazy Feminist Girlfriend
@@ -36,6 +36,14 @@ https://stream.dubbindo.site/upload/videos/2025/11/BjX3gpBNwtgyh77D4LXb_30_15153
 #EXTINF:-1 tvg-logo="https://thedisplay.net/wp-content/uploads/2019/11/rih2.jpg" group-title="LIMITED MOVIE", Ratu Ilmu Hitam
 https://stream.dubbindo.site/upload/videos/2026/11/JBOjLNrSdMbCu5uhT5yk_07_6a10e9eb5eb53dc669001806458a3a19_video_720p_converted.mp4
 ===================CLASSIC SELECT======================
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNlszdtUyl0qMrmfxGQhXCtXiKfXIpM6VcjnonPODAkg&s=10" group-title="CLASSIC SELECT", Si Buta Lawan Jaka Sembung
+https://stream.dubbindo.site/upload/videos/2025/07/rvbW7XqNIwL1bUxzVbXe_25_b0af8e5dfa438e646a9638507d0972c8_video_720p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSExgl1NK73KSZ8F5z2JHRx4HfLsSPgBb9d8g0aOKfcYyvi4obHW2YYpzS&s=10" group-title="CLASSIC SELECT", Macho 1
+https://stream.dubbindo.site/upload/videos/2025/11/2uxpthIlVz8ikQ2HDT2T_13_8a3f012b40dee17d76f8329a32f5dca5_video_720p_converted.mp4
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUJ9V5sraofXlwG_skeedZ7HairEfOihvwvDDg8eUlIQ&s=10" group-title="CLASSIC SELECT", Bumi Bulat Bundar
 https://stream.dubbindo.site/upload/videos/2026/12/6KH62tAtfwHMdR8AnEsV_25_b66302b201e181212c4cdad178cc4f55_video_720p_converted.mp4
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzok13yxUcuE3seahyF4shPLctxpuphC4M9ZSiRIXHnQ&s=10" group-title="CLASSIC SELECT", Kupu Kupu Putih
@@ -54,11 +62,18 @@ https://stream.dubbindo.site/upload/videos/2025/11/HJuPme2Ze6Yk8vs57pMK_26_3e1e5
 https://stream.dubbindo.site/upload/videos/2026/05/rMQ7e9SeVciZb3xYk3jh_07_f6166d022d69eeff6a8604ec8aab67c2_video_240p_converted.mp4
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-DBkHrwHr01xI45CAXB2zurAEbRi7FP3UkupGcGfpiw&s" group-title="CLASSIC SELECT", Dr. Karmila 1981
 https://stream.dubbindo.site/upload/videos/2025/11/1P2SxqNviP2VKKOQDG3a_26_1921185369acb4ba479261e82777bf2a_video_720p_converted.mp4
-
-
-
-
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFa1ruOoJpky5v2tHPm0j5OReN9vnqTrH7foAzAeWbKg&s=10" group-title="CLASSIC SELECT", Ratu Buaya Putih 1988 Uncut
+https://stream.dubbindo.site/upload/videos/2025/11/9jZoLz33iVKXlsbCwage_14_aee5009270808b0c2efab1b83739088f_video_720p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcDp7Mw67c3Ywj9z5wxD-SzYpx2TgRZuN0r3A8XH2vig&s=10" group-title="CLASSIC SELECT", Jaka Sembung dan Dewi Samudra 1990
+https://stream.dubbindo.site/upload/videos/2025/10/mjkhe89Rqs3vMvu3FwZw_08_573ea07c7c6f454a46a21fa4a6ab4582_video_720p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSByYy_Oo1zmvV5W6ZSGcfW8XeMFoeHRfWAmHa74nQJQA&s=10" group-title="CLASSIC SELECT", SAUR SEPUH 3  Kembang Gunung Lawu
+https://stream.dubbindo.site/upload/videos/2025/12/DjdfNSKkZJsTmcx2KTIX_02_115685a0b04944e511620e1d0bdc1c14_video_360p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGdOVFKLrot-qzb-RlgqP3zxqhxaZ1bVUtLsY-yWIuzg&s=10" group-title="CLASSIC SELECT", SAUR SEPUH 2 Pesangrahan Keramat
+https://stream.dubbindo.site/upload/videos/2025/11/dmBZ6KqFNRhNxJc2pAR1_30_c7c568d75e18c42028108d55b689cdbd_video_720p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJudc2-xkjm6vws2dQKdEW0DvNyvTweDRvEqkjCA10uA&s=10" group-title="CLASSIC SELECT", SAUR SEPUH I - Satria Madangkara
+https://stream.dubbindo.site/upload/videos/2025/11/1ggByZD2tVlkt48hppdU_28_df2dc9a5969846702887f006aa329964_video_720p_converted.mp4
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTymSqiBeuzXsIbJ0Zn3Nw88HaMdsHxqzpHm8ggHPIM8w&s" group-title="CLASSIC SELECT", Lukisan Berlumur Darah
+https://stream.dubbindo.site/upload/videos/2025/11/6KySSNd7iUa9cBdc9PxE_16_5490a21223c2942ed79bd22157d8268b_video_720p_converted.mp4
 
 =========================================
 
