@@ -25,6 +25,12 @@ https://flv.intechmedia.net/live/ch13.m3u8
 
 
 
+#EXTINF:-1 tvg-id="17" tvg-name="TRANS 7 ITV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb9eL4PKP4EGOYj1uqYkBQNclXEJ740LTKq9KS442j6g&s=10" group-title="NASIONAL🇮🇩",TRANS 7
+https://thunderbolt.web.id/live/gratis/123/17.m3u8
+
+#EXTINF:-1 tvg-id="18" tvg-name="TRANS TV ITV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNLi1AU0Ie67df0AB0kc6iSoy1n9ciyJvxXbstMntMQ&s=10" group-title="NASIONAL🇮🇩",TRANS TV
+https://thunderbolt.web.id/live/gratis/123/18.m3u8
+
 #EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://i.ytimg.com/vi/R7uVgjrXMeg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBngPa7jrJmWGxDcQtn2OTf8WsfQg" group-title="NASIONAL🇮🇩",TVRI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8
@@ -762,10 +768,20 @@ https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=40f019b86241d23ef075633fd7f1e927:058dec845bd340178a388edd104a015e
 https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkH_C5xN_EaWmZu9GyNLkadYfjMxuf9BtAGvBk1YfeHw&s=10" group-title="MOVIE FOR YOU",Studio Universal HD (Multi)
+http://15.204.246.24:8080/StudioUniversalHD/manifest.mpd
+
 #EXTINF:-1 tvg-logo="https://webcms.asset.catchplay.com/l/assets/img/article/article-4106-fugzmmft/article-4106-xjta0lcy.jpg" group-logo="" group-title="MOVIE FOR YOU", BBC First
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7dc3abc5027b234af5af237d9ba1fb16:2542140d96078c87eca2a2b2fd7529aa
 https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/out/v1/c622abb40a8143d08135f5d8a5fccdc9/cenc.mpd?encoding=segmentBase
+
+#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBDh-05M7wwwKcATG5C1fEiMd7ck-vpmCDAPEtE3tCYA&s=10",AMAZON MOVIES
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e429eb91a1791d55df2a554dc58dda7:2f688f94ef580a61eada6932598137e4
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/oynu8tcxfa/out/v1/ab567b96658c4d84ae1fc6c67110987c/cenc.mpd
 
 
 #EXTVLCOPT:http-referrer=https://visionplus.id/
@@ -814,6 +830,9 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951573/hls/playlist.m3u8?includeAss
 #EXTINF:-1 tvg-id="rakuten-viki-new" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyMwcJxDAVQw-z6buA5hp5peyYtIvtlRwAfBxhZPNMvQ&s=10" group-title="MOVIE FOR YOU",Rakuten VIKI
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=drama%2Cromance&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.market=uk&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=7&ads.rtv_channel_name=rakuten-viki-new_uk&ads.rtv_content_id=3832&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=3a05259a-c21f-4515-afaa-d324a1c5d4be&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=1027
 
+#EXTINF:-1 tvg-id="" group-title="MOVIE FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPhlyeKjV0Fq_PkO4lCMLBZVXqLo9n7TDfC-LvJ4d3OQ&s=10",Universal Movies
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814575/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814575&ads.xumo_streamId=88814575&declaredCC1Language=en&ads.caid=RottenTomatoes&ads.csid=tcl2_us_rottentomatoesrttv_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Talk%2520Show&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=2659&ads.xumo_contentName=RottenTomatoes&ads.xumo_providerId=2659&ads.xumo_providerName=RottenTomatoes&ads.xumo_channelName=RottenTomatoes&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
+
 #EXTINF:-1 tvg-chno="163" tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsNEjsM5B_mZuSn6u9eFrEAiwEMEc8Q091OZRPhgqjUg&s=10" group-title="MOVIE FOR YOU",USA Network
 https://tvsen7.aynaott.com/USA/index.m3u8
 
@@ -838,7 +857,13 @@ http://23.237.104.27:8080/USA_FXX/index.m3u8
 
 
 <================><================>
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-XX68_hNZsLwvtyeUaTLQucPS4Dq-Tn8IYu6Gy2zVCA&s=10" group-title="MOVIE FOR YOU" group-logo="", STAR MOVIES
+http://tv.cloudcdn.me/live.ts?channelId=198&uid=12643&deviceMac=00:1A:79:03:13:DE
 
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxMTgvOIcE_6tespkjLGT24t4t7iYHWjeHPfOAEfB2Bw&s=10" group-title="MOVIE FOR YOU" group-logo="", STAR MOVIES SELECT
+http://tv.cloudcdn.me/live.ts?channelId=199&uid=12643&deviceMac=00:1A:79:03:13:DE
 
 
 #EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="https://static.fabrik.io/1e0s/792edc4f213201c7.jpg?lossless=1&w=3840&h=5120&fit=max&s=2921bd1a808f4d78e2eebee69bf69450" group-title="MOVIE FOR YOU", AFN - Asian Food Network
@@ -869,8 +894,17 @@ http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/tracks-v1a1/mono.m3u8
 http://88.212.15.29/live/test_ngw/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AXNAsia.sg@Singapore" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIMBqProzrf5QjNdixFdMCKGlyV2_fLXNAGjwL6UKs99jlr5cbjyxHkMza&s=10" group-title="MOVIE FOR YOU",AXN Asia
+https://live.msnetworks.net/axn/master.m3u8
+
+#EXTINF:-1 tvg-id="MovieSphere.us@US" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8aXerlSbNox0AFOEV3XFniCv_O7sk0ER6zeoJzWeo_A&s" group-title="MOVIE FOR YOU",MovieSphere from Lionsgate
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+
 
 <================><================>
+
+#EXTINF:-1 tvg-id="10" tvg-name="VOLITV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaeXIUt8QJpmTPNN15XVf0zBYnOrT11INFOtOWMxjP5w&s=10" group-title="SPORT FOR YOU",VOLITV
+https://thunderbolt.web.id/live/gratis/123/10.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVH7pRCqarl49RqdF8gGXx2i0M6qUblYYtL5FrulVN7w&s=10" group-title="SPORT FOR YOU",ESPN HD (US)
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
@@ -1577,6 +1611,27 @@ https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
 
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa1PawoaIIHIfLWVdDDX1ZLtVxBtG-Lprl_0Ukybq9xos-qJDnq10e1hHS&s=10",PTV SPORTS
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="48" tvg-name="STARZPLAY 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT65yMx8yjLjboofwkg91u0CCHYea4M6OEUO8aJLRKfOA&s=10" group-title="SPORT FOR YOU",STARZPLAY 1
+https://thunderbolt.web.id/live/gratis/123/48.m3u8
+
+#EXTINF:-1 tvg-id="49" tvg-name="STARZPLAY 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT65yMx8yjLjboofwkg91u0CCHYea4M6OEUO8aJLRKfOA&s=10" group-title="SPORT FOR YOU",STARZPLAY 2
+https://thunderbolt.web.id/live/gratis/123/49.m3u8
+
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE1IEuFbvPCnPzlm2aBVKZPd_9FpZaI6JfiTBlpgRinkmmQafMcPGgjxOF&s=10",ACTION SPORTS 1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2bb7f4489e5f421eb0de90035cffb2bc:96b09b69c638dac184f42910e0095933
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://ottlive.dishhome.com.np/protected/vVnVkZ4Bnu3lGwDQJxH-/dash/manifest.mpd
+#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE1IEuFbvPCnPzlm2aBVKZPd_9FpZaI6JfiTBlpgRinkmmQafMcPGgjxOF&s=10",ACTION SPORTS 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e6136af0960e4fb8b535dd6b1dd307c8:7e73113b6fbcc167612a0b2e58715bd8
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://ottlive.dishhome.com.np/protected/BlnekZ4Bnu3lGwDQwBL2/dash/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTGFDv1Qaw9dRYngcPwj4U9ykgl2bVz68EEGmmZg8rqA&s=10" group-title="SPORT FOR YOU", HUB PREMIER 1
 http://me.mdmfista.com/play/live.php?mac=00:1A:79:B7:2C:3B&stream=1314077&extension=ts
