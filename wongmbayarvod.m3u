@@ -11,6 +11,8 @@
 
 
 <================><================>
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1nxIXriWQ2gS_nvrEuEH71Vu6SiSjQYXeyFfKQ4kDPQ&s=10" group-title="LIMITED MOVIE", Hokum
+https://stream.playcdn.de/playlist/467c670a5added1784162dbe220fd8db/2/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCI9S90zLJ4g5lEuz0qSSR82esAcd3Hd0Gl2EI688qWw&s=10" group-title="LIMITED MOVIE", John Doe
 https://stream.playcdn.de/playlist/8eeee8ec803072d9e1055f4eadbb4e38/1/0.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbR_tZ_i3tWllLaTbGbGkVVdxd78Ia4Y-g4-8SYaTtqA&s=10" group-title="LIMITED MOVIE", Ramayana: Rise of a Legend
@@ -2185,8 +2187,8 @@ https://stream.playcdn.de/playlist/f3fdf61ef9fc464a584e5b0548e87756/1/0.m3u8?x=1
 https://stream.playcdn.de/playlist/db3de9751a69e6e11bea75cf29e24565/5/480.m3u8?x=1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbLUTQq6P5w-UDncTlKVhcz8VdDrA2bW4sW04k3ZSxeXHf-s-6Ntvh8oJW&s=10" group-title="SPECIAL MOVIES 3", Tristes Tropiques
 https://stream.playcdn.de/playlist/7dd535adce728a216925d777398f7842/1/0.m3u8?x=1
-
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM1YEnguTtaveIDiDNYEsR22ZyqF-BK_2Ct-tf28cNtw&s=10" group-title="CHINESE SPECIAL", The Killing Angels
+https://stream.playcdn.de/playlist/5528dffacf8dce0d8717959cb414a2b9/5/480.m3u8?x=1
 
 
 
