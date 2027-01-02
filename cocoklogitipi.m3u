@@ -942,6 +942,27 @@ http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146816
 #EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-QqdE4ERqdNVZOoGKvM7ehdg3RHYYThgkkyFK-PLng&s=10",Astro Premier League 2
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146815
 
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO ARENA HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410915.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO ARENA 2 HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410916.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO SPORTS PLUS HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410919.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO FOOTBALL HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1410917.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO PREMIER LEAGUE 1 HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470698.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO PREMIER LEAGUE 2 HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470699.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO PREMIER LEAGUE 3 HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470700.ts
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzGWd7T-kSZIhze46sRsUcx_juKpC_OscuYpdmAVJ3Q&s=10" group-title="SPORT FOR YOU", ASTRO PREMIER LEAGUE 4 HD
+http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470701.ts
+
+
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTBMGvc2f-fsaBh8qMkB3_11-ElgM3SfVqqJT_VySIUg&s=10" group-title="SPORT FOR YOU", SBS SPORTS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://mnet.x10.mx/koreaiptv/gorealra.php/.m3u8?channelPath=sbsespnpc&streamName=sbsespn2
@@ -953,11 +974,6 @@ http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A2
 http://tv.cloudcdn.me:80/live.ts?channelId=299&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwB7Bqnl0ZueOI88LXF9Ov9tGa7jhNFai1LRWw9G7EhQ&s" group-title="SPORT FOR YOU", StarSports Select 2 HD
 http://tv.cloudcdn.me:80/live.ts?channelId=300&uid=15301&deviceMac=00:1A:79:0E:F8:A1
-
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16072" ,Star Sports Select 1
-http://pic.ktiptv.online:2095/kt3029/29337850/905937
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhme2rMBnPHiWjSEdsfRll024oK_Cw7v1NBGO5VGszlD8-nLzA4ahNEAu&s=10" tvg-id="16074" , Star Sports Select 2
-http://pic.ktiptv.online:2095/kt3029/29337850/905938
 
 #KODIPROP:inputstream=inputstream.adaptive 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd 
