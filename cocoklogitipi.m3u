@@ -31,6 +31,9 @@ https://thunderbolt.web.id/live/gratis/123/17.m3u8
 #EXTINF:-1 tvg-id="18" tvg-name="TRANS TV ITV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNLi1AU0Ie67df0AB0kc6iSoy1n9ciyJvxXbstMntMQ&s=10" group-title="NASIONAL🇮🇩",TRANS TV
 https://thunderbolt.web.id/live/gratis/123/18.m3u8
 
+#EXTINF:-1 tvg-id="61" tvg-name="CNN INDONESIA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuHC_YXx-RZyoyyOc9R6FVmYTmWVf2qmwxHwzDJ-Z9mQ&s=10" group-title="NASIONAL🇮🇩",CNN INDONESIA
+https://thunderbolt.web.id/live/gratis/123/61.m3u8
+
 #EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://i.ytimg.com/vi/R7uVgjrXMeg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBngPa7jrJmWGxDcQtn2OTf8WsfQg" group-title="NASIONAL🇮🇩",TVRI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8
@@ -193,6 +196,12 @@ https://jakarta.staratv.id/hls/0/stream.m3u8
 
 <================><================>
 
+#EXTINF:-1 tvg-id="79" group-title="TEST CHANNEL" tvg-name="Stan Sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQldr93n_wIlGBWCQ2QrOVWd2xv68FQSdgYF5P55MdwtA&s=10" ,Stan Sport
+https://thunderbolt.web.id/live/gratis/123/79.m3u8
+
+#EXTINF:-1 tvg-id="73" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_laXMkGAFJAYylQrrMOC-93LYXy8ifSgNDAIz9HQEvw&s=10" group-title="TEST CHANNEL",Setanta
+https://thunderbolt.web.id/live/gratis/123/73.m3u8
+
 #EXTINF:-1 group-title="TEST CHANNEL" tvg-logo="https://i.ytimg.com/vi/e1nKstPsLGQ/hq720.jpg?sqp=-oaymwExCK4FEIIDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYFCBUKH8wDw==&rs=AOn4CLAcNNE9i-PEp76ochTr2G2BGRJWAg",MOJI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
@@ -303,6 +312,9 @@ https://a156aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/utc
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2XTvCoT71FS1CtQEB8eg-Q7nnE2AFZLC4mIop7SM&s=10" group-title="ENT AND EDU",DISCOVERY TURBO
 http://tv.cloudcdn.me/live.ts?channelId=76043&uid=5410&deviceMac=00:1A:79:0E:F8:A1
+
+#EXTINF:-1 tvg-id="20" tvg-name="NATGEO WILD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0FAzQJfo9PbY4YxS6th2YkNob9k2ZuXt-_tUj58g1Xw&s=10" group-title="ENT AND EDU",NATGEO WILD 2
+https://thunderbolt.web.id/live/gratis/123/20.m3u8
 
 <================><================>
 
