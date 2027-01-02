@@ -913,28 +913,23 @@ http://192.187.124.34:81/live/hsyzyy.m3u8
 #EXTINF:-1 group-title="MOVIE FOR YOU", tvg-logo="http://nettv.live/uploads/allimg/20/1-2003251I4420-L.jpg",IHOT LOVE CINEMA
 http://192.187.124.34:81/live/ihotayx.m3u8
 
-#EXTINF:-1 group-title="MOVIE FOR YOU" tvg-id="USANetwork.us12" tvg-name="USA Network (ALT)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKOALCnMwbTmewrweN_TEza9YCiQ0-izDim37MiwUawQ&s=10" group-title="BACKUP",USA Network
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/325796.ts
 
-#EXTINF:-1 tvg-id="Starz.us12" tvg-name="Starz (ALT)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqT4bp3CbB86wkGX6Hsh0ePHsdwDBnftWOrdVYK436TA&s=10" group-title="MOVIE FOR YOU",Starz
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1476133.ts
-#EXTINF:-1 tvg-id="ComedyTV.us12" tvg-name="Starz Comedy (ALT)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqT4bp3CbB86wkGX6Hsh0ePHsdwDBnftWOrdVYK436TA&s=10" group-title="MOVIE FOR YOU",Starz Comedy
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161825.ts
-#EXTINF:-1 tvg-id="StarzEdge.us12" tvg-name="Starz Edge (ALT)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqT4bp3CbB86wkGX6Hsh0ePHsdwDBnftWOrdVYK436TA&s=10" group-title="MOVIE FOR YOU",Starz Edge
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161823.ts
-#EXTINF:-1 tvg-id="SundanceTV.us12" tvg-name="Sundance TV (ALT)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIA37ZV_7w0R59yrYpdFwZL-ORVXOMObczoa9FxV5VGQ&s=10" group-title="MOVIE FOR YOU",Sundance TV
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161810.ts
 
 <================><================>
 
 #EXTINF:-1 tvg-id="10" tvg-name="VOLITV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaeXIUt8QJpmTPNN15XVf0zBYnOrT11INFOtOWMxjP5w&s=10" group-title="SPORT FOR YOU",VOLITV
 https://thunderbolt.web.id/live/gratis/123/10.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVH7pRCqarl49RqdF8gGXx2i0M6qUblYYtL5FrulVN7w&s=10" group-title="SPORT FOR YOU",ESPN HD (US)
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmXY-c4mcxBAYKXP03HxnmQwTMEC-cix6V77KIXTcisg&s=10" group-title="SPORT FOR YOU",ESPN 2 HD
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDirnZsAAwi5tKWg9LSdgXga9Zu0CJfqgs1Fpr-njPhQ&s=10" group-title="SPORT FOR YOU",TRING SPORT 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=895006&extension=ts&play_token=1Vl8wJONgP
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDirnZsAAwi5tKWg9LSdgXga9Zu0CJfqgs1Fpr-njPhQ&s=10" group-title="SPORT FOR YOU",TRING SPORT 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=895007&extension=ts&play_token=spZrfhxf6l
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDirnZsAAwi5tKWg9LSdgXga9Zu0CJfqgs1Fpr-njPhQ&s=10" group-title="SPORT FOR YOU",TRING SPORT 3
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=895008&extension=ts&play_token=LolOjQq0hI
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDirnZsAAwi5tKWg9LSdgXga9Zu0CJfqgs1Fpr-njPhQ&s=10" group-title="SPORT FOR YOU",TRING SPORT 4
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=895009&extension=ts&play_token=IQgR5lK1Rl
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDirnZsAAwi5tKWg9LSdgXga9Zu0CJfqgs1Fpr-njPhQ&s=10" group-title="SPORT FOR YOU",TRING SPORT 5
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=895010&extension=ts&play_token=tuc5pNEWll
 
 #EXTINF:-1 tvg-chno="68" tvg-id="FS1.HD.us2" tvg-name="Fox Sports 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcXPF_GwkW4KpZGvpSa0jP8yZU-SBJi483MEZEnjHYkQ&s=10" group-title="SPORT FOR YOU",Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
@@ -953,10 +948,6 @@ http://mnet.x10.mx/koreaiptv/gorealra.php/.m3u8?channelPath=sbsespnpc&streamName
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOn25z65CqdAaJtQzkMgY3FrxwuBoFXFrkzRrz38htv5P_kdNX17eMLcw&s=10" group-title="SPORT FOR YOU" ,JTBC GOLF&SPORTS
 http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
-
-#EXTINF:-1 group-title="SPORT FOR YOU" tvg-logo="https://img.utdstc.com/icon/e79/151/e791510f7c12447099168c3345deac97d221d65d596adbd1c9ddfcb7f9ecdc20:600",MONO 29
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwB7Bqnl0ZueOI88LXF9Ov9tGa7jhNFai1LRWw9G7EhQ&s" group-title="SPORT FOR YOU", StarSports Select 1 HD
 http://tv.cloudcdn.me:80/live.ts?channelId=299&uid=15301&deviceMac=00:1A:79:0E:F8:A1
